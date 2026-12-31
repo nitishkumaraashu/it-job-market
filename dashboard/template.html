@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IT job market in India</title>
+<style>
+:root{color-scheme:light;--plane:#f9f9f9;--card:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--ring:rgba(11,11,11,.1);--bar:#257de0;--wash:#eef4fc;
+--h0:#f3f6fa;--h1:#cce3fd;--h2:#9dc8f7;--h3:#6aabf1;--h4:#2370cd;--h5:#0f4a96;--hd:#191919;--hl:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--plane:#0b0b0b;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ring:rgba(255,255,255,.1);--bar:#338ced;--wash:#1d2836;
+--h0:#20242a;--h1:#0e3d7e;--h2:#1757ac;--h3:#2370cd;--h4:#84b9f3;--h5:#cce3fd;--hd:#fff;--hl:#0b0b0b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1200px;margin:0 auto;padding:24px 20px 40px}
+h1{font-size:22px;margin:0}h2{font-size:15px;margin:0}
+.sub{color:var(--ink2);margin:2px 0 0}
+nav{display:flex;gap:4px;margin:18px 0 14px;border-bottom:1px solid var(--grid)}
+nav button{font:inherit;color:var(--ink2);background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--bar)}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:16px}
+.filters label{font-size:12px;color:var(--ink2);display:grid;gap:3px}
+select,.reset{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--axis);border-radius:6px;padding:6px 8px;max-width:100%}
+.reset{cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--ring);border-radius:10px;padding:16px;grid-column:span 6;min-width:0}
+.w3{grid-column:span 3}.w5{grid-column:span 5}.w7{grid-column:span 7}.w12{grid-column:span 12}
+.tile .v{font-size:32px;font-weight:600;line-height:1.2}
+.tile .l{color:var(--ink2)}
+.head{grid-column:span 12;font-size:20px;font-weight:600;margin:2px 0}
+.head small{display:block;font-size:14px;font-weight:400;color:var(--ink2)}
+.bars{margin-top:12px;display:grid;gap:2px}
+.row{display:grid;grid-template-columns:minmax(90px,34%) 1fr;gap:10px;align-items:center;min-height:26px;border-radius:4px;outline-offset:-2px}
+.row:hover,.row:focus{background:var(--wash)}
+.row .n{text-align:right;overflow-wrap:anywhere;font-size:13px}
+.track{display:flex;align-items:center;gap:6px;border-left:1px solid var(--axis);padding-right:44px}
+.fill{height:16px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.val{font-size:13px;font-variant-numeric:tabular-nums;margin-right:-44px}
+.pick{display:flex;gap:8px;align-items:center;margin-top:8px}
+.note{color:var(--ink2);font-size:12.5px;margin:4px 0 0}
+details{margin-top:12px;font-size:13px}summary{cursor:pointer;color:var(--ink2)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--ink2);font-weight:500}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+a{color:inherit}
+.heat{border-collapse:separate;border-spacing:2px;margin-top:10px;min-width:640px;table-layout:fixed}
+.heat th,.heat td{border:0;padding:6px 4px;text-align:center;border-radius:3px;font-size:12.5px;vertical-align:bottom}
+.heat th:first-child{text-align:right;width:130px;vertical-align:middle;color:var(--ink)}
+.heat td{font-variant-numeric:tabular-nums}.heat td:hover,.heat td:focus{outline:2px solid var(--ink)}
+.scale{display:flex;gap:2px;align-items:center;font-size:12px;color:var(--ink2);margin-top:8px}.scale i{width:26px;height:10px;border-radius:2px}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--axis);border-radius:6px;padding:6px 10px;font-size:13px;display:none;max-width:280px;z-index:9;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+#tip b{display:block;font-size:15px}
+footer{margin-top:20px;color:var(--ink2);font-size:12.5px;max-width:110ch}
+@media(max-width:800px){.card{grid-column:span 12}.w3{grid-column:span 6}.head{font-size:18px}}
+</style></head><body><main>
+<h1>IT job market in India</h1><p class="sub" id="sub"></p>
+<nav role="tablist"><button role="tab" data-p="market">Market</button><button role="tab" data-p="skills">Skills</button><button role="tab" data-p="places">Companies and cities</button></nav>
+<div class="filters" id="filters"></div>
+<div class="grid" id="page"></div>
+<footer>Source: public job boards (Greenhouse, Lever) of selected tech companies. This is not the whole Indian market: large IT service companies such as TCS and Infosys are not included. Categories, skills and experience are read from the job text by rules, so some are wrong. A role advertised in several cities counts once in totals and once in each city.</footer>
+</main><div id="tip" role="status"></div>
+<script>
+const D=/*DATA*/;
+const jobs=D.jobs, F={city:'',category:'',level:''}; let base='SQL';
+const LV=['Fresher / Intern','Junior (1-2 yrs)','Mid (3-5 yrs)','Senior (6+ yrs)','Senior (from title)','Not stated'];
+const $=s=>document.querySelector(s), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const pct=(a,b)=>b?Math.round(100*a/b):0;
+const count=(rows,f)=>{const m=new Map();for(const r of rows)for(const k of [].concat(f(r)))m.set(k,(m.get(k)||0)+1);return [...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))};
+const rowsNow=()=>jobs.filter(j=>(!F.city||j.cities.includes(F.city))&&(!F.category||j.category===F.category)&&(!F.level||j.level===F.level));
+const tip=$('#tip');
+function hover(e,v,l){e.tabIndex=0;e.setAttribute('aria-label',l+': '+v);
+ const show=(x,y)=>{tip.replaceChildren(el('b','',v),el('span','',l));tip.style.display='block';tip.style.left=Math.min(x+14,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.min(y+14,innerHeight-tip.offsetHeight-8)+'px'};
+ e.onpointermove=p=>show(p.clientX,p.clientY);e.onfocus=()=>{const r=e.getBoundingClientRect();show(r.left+r.width/2,r.bottom-8)};e.onpointerleave=e.onblur=()=>tip.style.display='none'}
+function table(h,rows){const t=el('table'),a=el('tr');h.forEach((x,i)=>a.append(el('th',i?'num':'',x)));t.append(a);for(const r of rows){const q=el('tr');r.forEach((x,i)=>q.append(el('td',i?'num':'',x)));t.append(q)}return t}
+function asTable(c,h,rows){const d=el('details');d.append(el('summary','','Show as table'),table(h,rows));c.append(d)}
+function card(w,t,n){const c=el('section','card '+w);c.append(el('h2','',t));if(n)c.append(el('p','note',n));$('#page').append(c);return c}
+function bars(c,data,total,suffix,name){const isP=suffix==='%',b=el('div','bars'),vals=data.map(d=>isP?pct(d[1],total):d[1]),mx=Math.max(1,...vals);
+ data.forEach((d,i)=>{const r=el('div','row'),t=el('div','track'),f=el('div','fill');f.style.width=vals[i]?100*vals[i]/mx+'%':'0';if(!vals[i])f.style.minWidth=0;t.append(f,el('span','val',vals[i]+(isP?'%':'')));r.append(el('div','n',d[0]),t);hover(r,d[1]+' roles',d[0]+' ('+pct(d[1],total)+'% of '+total+')');b.append(r)});
+ c.append(b);asTable(c,[name,'Roles','Share'],data.map(d=>[d[0],d[1],pct(d[1],total)+'%']))}
+function tile(v,l){const c=el('section','card w3 tile');c.append(el('div','l',l),el('div','v',v));$('#page').append(c)}
+function head(t,s){const h=el('div','head',t);h.append(el('small','',s));$('#page').append(h)}
+const pick=(...a)=>{const l=select(...a);l.className='pick';return l};
+function select(label,opts,val,on){const l=el('label','',label),s=el('select');for(const [v,t] of opts)s.append(new Option(t,v));s.value=val;s.onchange=()=>on(s.value);l.append(s);return l}
+
+const P={
+market(R){const n=R.length,lv=count(R,j=>j.level),get=k=>(lv.find(x=>x[0]===k)||[0,0])[1],known=R.filter(j=>j.level!=='Not stated').length,sen=get(LV[3])+get(LV[4]),jun=R.filter(j=>LV.indexOf(j.level)<2).length;
+ head(pct(sen,known)+'% of roles that state a level are senior','Based on '+known+' of '+n+' roles; the other '+(n-known)+' state neither years nor seniority.');
+ tile(n,'Open IT roles');tile(new Set(R.map(j=>j.company)).size,'Companies hiring');tile(R.filter(j=>j.days!=null&&j.days<=30).length,'Posted in the last 30 days');tile(jun,'Roles for under 3 years');
+ bars(card('w7','Roles by category'),count(R,j=>j.category),n,'','Category');
+ const right=el('div','w5');right.style.cssText='display:grid;gap:16px;align-content:start;min-width:0';$('#page').append(right);
+ const a=card('','Roles by experience','“From title” means the post gives no years, but the title says senior, lead or similar.');right.append(a);bars(a,LV.map(k=>[k,get(k)]),n,'','Level');
+ const t=card('','Open roles over time','All roles; the filters above do not apply here.');right.append(t);trend(t)},
+skills(R){const n=R.length,sk=count(R,j=>j.skills);
+ if(sk.length)head(sk[0][0]+' is asked for in '+pct(sk[0][1],n)+'% of roles'+(sk[1]?', then '+sk[1][0]+' in '+pct(sk[1][1],n)+'%':''),'Share of '+n+' open roles that mention the skill.');
+ bars(card('','Most wanted skills'),sk.slice(0,15),n,'%','Skill');
+ const c=card('','If you know this skill, what else is asked for?'),w=R.filter(j=>j.skills.includes(base));
+ c.append(pick('Skill you know',count(jobs,j=>j.skills).filter(x=>x[1]>=15).map(x=>x[0]).sort().map(x=>[x,x]),base,v=>{base=v;draw()}));
+ c.append(el('p','note','Share of the '+w.length+' '+base+' roles that also ask for each skill.'));
+ if(w.length)bars(c,count(w,j=>j.skills).filter(x=>x[0]!==base).slice(0,12),w.length,'%','Skill');
+ heat(R,sk.slice(0,12).map(x=>x[0]))},
+places(R){const n=R.length,ci=count(R,j=>j.cities),co=count(R,j=>j.company),top=ci.find(x=>!x[0].startsWith('India'));
+ head(top?top[0]+' has '+pct(top[1],n)+'% of the roles':'No city stated','Based on '+n+' open roles at '+co.length+' companies.');
+ bars(card('','Roles by city'),ci,n,'','City');
+ bars(card('','Companies with the most roles',co.length>12?'Top 12 of '+co.length+' companies.':''),co.slice(0,12),n,'','Company');
+ const c=card('w12','Newest roles','The 15 most recent of '+n+'. The title opens the original post.'),s=el('div','scroll'),t=el('table'),h=el('tr');['Role','Company','City','Experience','Posted'].forEach(x=>h.append(el('th','',x)));t.append(h);
+ [...R].sort((a,b)=>(b.posted||'').localeCompare(a.posted||'')).slice(0,15).forEach(j=>{const r=el('tr'),d=el('td'),a=el('a','',j.title);if(j.url.startsWith('https://'))a.href=j.url;a.target='_blank';a.rel='noopener noreferrer';d.append(a);r.append(d,el('td','',j.company),el('td','',j.cities.join(', ')),el('td','',j.level),el('td','',j.posted));t.append(r)});
+ s.append(t);c.append(s)}};
+function heat(R,S){const cats=count(R,j=>j.category).filter(x=>x[1]>=15).map(x=>x[0]);const c=card('w12','Which skill for which kind of job?','Share of roles in each category that ask for the skill. Categories with fewer than 15 roles are left out.');
+ if(!cats.length){c.append(el('p','','No category has 15 roles with these filters.'));return}
+ const s=el('div','scroll'),t=el('table','heat'),h=el('tr');h.append(el('th'));cats.forEach(k=>h.append(el('th','',k)));t.append(h);
+ const cut=[5,15,30,45,65];
+ for(const k of S){const r=el('tr');r.append(el('th','',k));for(const g of cats){const q=R.filter(j=>j.category===g),m=q.filter(j=>j.skills.includes(k)).length,p=pct(m,q.length),b=cut.filter(x=>p>=x).length,d=el('td','',p+'%');d.style.background='var(--h'+b+')';d.style.color=b>=4?'var(--hl)':'var(--hd)';if(b===0)d.style.color='var(--ink)';hover(d,p+'%',k+' in '+g+' ('+m+' of '+q.length+' roles)');r.append(d)}t.append(r)}
+ s.append(t);c.append(s);const z=el('div','scale','0%');for(let i=0;i<6;i++){const x=el('i');x.style.background='var(--h'+i+')';z.append(x)}z.append('65% or more');c.append(z)}
+function trend(c){const m=new Map();for(const r of D.trend)m.set(r[0],(m.get(r[0])||0)+r[1]);const T=[...m].sort();
+ if(T.length<2){c.append(el('p','','First day: '+T[0][1]+' roles on '+T[0][0]+'. A line appears here from the second day of data.'));return}
+ const W=420,H=150,mx=Math.max(...T.map(x=>x[1]))*1.1,X=i=>40+i*(W-60)/(T.length-1),Y=v=>H-24-v/mx*(H-40);
+ const ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg');s.setAttribute('viewBox','0 0 '+W+' '+H);s.setAttribute('width','100%');
+ const add=(t,a,x)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;s.append(e);return e};
+ add('line',{x1:40,x2:W-10,y1:Y(0),y2:Y(0),stroke:'var(--axis)'});add('polyline',{points:T.map((x,i)=>X(i)+','+Y(x[1])).join(' '),fill:'none',stroke:'var(--bar)','stroke-width':2});
+ T.forEach((x,i)=>hover(add('circle',{cx:X(i),cy:Y(x[1]),r:12,fill:'transparent'}),x[1]+' roles',x[0]));
+ add('text',{x:40,y:H-6,fill:'var(--ink2)','font-size':11},T[0][0]);add('text',{x:W-10,y:H-6,fill:'var(--ink2)','font-size':11,'text-anchor':'end'},T.at(-1)[0]);c.append(s);asTable(c,['Day','Roles'],T)}
+function draw(){const p=P[location.hash.slice(1)]?location.hash.slice(1):'market';tip.style.display='none';
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===p));
+ const f=$('#filters');f.replaceChildren(...[['city','City',count(jobs,j=>j.cities).map(x=>x[0])],['category','Category',count(jobs,j=>j.category).map(x=>x[0])],['level','Experience',LV]].map(([k,l,o])=>select(l,[['','All'],...o.map(x=>[x,x])],F[k],v=>{F[k]=v;draw()})));
+ if(F.city||F.category||F.level){const b=el('button','reset','Clear filters');b.onclick=()=>{F.city=F.category=F.level='';draw()};f.append(b)}
+ $('#page').replaceChildren();const R=rowsNow();if(R.length)P[p](R);else $('#page').append(el('p','head','No roles match these filters. Clear a filter to see more.'))}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.p});addEventListener('hashchange',draw);
+$('#sub').textContent='Skills, companies and cities in '+jobs.length+' open roles. Data of '+D.date+'.';draw();
+</script></body></html>
