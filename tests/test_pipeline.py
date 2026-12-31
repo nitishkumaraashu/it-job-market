@@ -1,8 +1,12 @@
+import csv
+import tempfile
 import unittest
+from pathlib import Path
 
 from jobmarket.clean import (boilerplate, categorise, clean_company, find_cities, find_experience,
                              find_level, find_skills, to_lines)
 from jobmarket.database import connect, save_day
+from jobmarket.export import export_csv
 
 LEVER = {"source": "lever", "slug": "acme", "name": "Acme"}
 
@@ -113,6 +117,23 @@ class DatabaseTest(unittest.TestCase):
         self.save("2026-01-02", fetched(status="failed"))
         self.save("2026-01-03", fetched(status="empty"))
         self.assertEqual(self.closed(), {"lever:acme:1": None})
+
+    def test_export_has_one_row_per_open_it_role(self):
+        self.save("2026-12-31", fetched(job("1"), job("2", city="Mumbai"), job("3", title="Tech Recruiter"),
+                                        job("4", title="Data Analyst")))
+        self.save("2027-01-01", fetched(job("1"), job("2", city="Mumbai"), job("3", title="Tech Recruiter")))
+        with tempfile.TemporaryDirectory() as tmp:
+            export_csv(self.db, Path(tmp))
+            files = {}
+            for path in Path(tmp).iterdir():
+                with open(path, encoding="utf-8-sig", newline="") as f:
+                    files[path.stem] = list(csv.DictReader(f))
+        self.assertEqual([(r["title"], r["level"], r["level_order"]) for r in files["jobs"]],
+                         [("Data Engineer", "Mid (3-5 yrs)", "3")])
+        self.assertEqual(sorted(r["city"] for r in files["job_cities"]), ["Mumbai", "Pune"])
+        self.assertEqual([r["skill"] for r in files["job_skills"]], ["Python"])
+        self.assertEqual([(r["day"], r["open_roles"]) for r in files["daily_trend"]],
+                         [("2026-12-31", "1"), ("2026-12-31", "1"), ("2027-01-01", "1")])
 
     def test_same_day_twice(self):
         for _ in range(2):
