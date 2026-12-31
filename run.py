@@ -4,6 +4,7 @@ python run.py              fetch today's jobs and save them
 python run.py --from-raw   clean today's already downloaded data again (after changing the rules)
 python run.py --report     only print the results of sql/analysis.sql
 python run.py --export     only write the CSV files for Tableau to data/tableau
+python run.py --page       only build the web page site/index.html
 """
 import argparse
 import json
@@ -15,6 +16,7 @@ from jobmarket.clean import IST
 from jobmarket.database import SQL_DIR, connect, save_day
 from jobmarket.export import export_csv
 from jobmarket.fetch import fetch_all, load_raw
+from jobmarket.page import build_page
 
 ROOT = Path(__file__).parent
 
@@ -37,6 +39,7 @@ def main():
     ap.add_argument("--from-raw", action="store_true")
     ap.add_argument("--report", action="store_true")
     ap.add_argument("--export", action="store_true")
+    ap.add_argument("--page", action="store_true")
     ap.add_argument("--out", type=Path, default=ROOT / "data" / "tableau", help="folder for --export")
     ap.add_argument("--db", type=Path, default=ROOT / "data" / "jobs.db", help="database file")
     args = ap.parse_args()
@@ -48,6 +51,10 @@ def main():
     if args.export:
         for name, rows in export_csv(db, args.out).items():
             print(f"{name}: {rows} rows")
+        return
+    if args.page:
+        file = ROOT / "site" / "index.html"
+        print(f"Web page: {build_page(db, file)} roles")
         return
 
     companies = json.loads((ROOT / "config" / "companies.json").read_text(encoding="utf-8"))
