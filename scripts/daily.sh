@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Daily run for GitHub Actions: take the database from the "data" branch,
-# add today's jobs and push it back. Nothing is pushed if any step fails.
+# add today's jobs, write the CSV files for Tableau and push both back. Nothing is pushed if any step fails.
 # Options such as --from-raw are passed on to run.py.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -25,8 +25,9 @@ case $code in
 esac
 
 python run.py --db "$work/jobs.db" "$@"
+python run.py --db "$work/jobs.db" --export --out "$work/csv"
 
-git -C "$work" add jobs.db
+git -C "$work" add jobs.db csv
 if git -C "$work" diff --cached --quiet; then
   echo "Nothing changed"
   exit 0
@@ -35,4 +36,4 @@ git -C "$work" -c user.name="github-actions[bot]" \
   -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
   commit --quiet -m "Jobs of $(TZ=Asia/Kolkata date +%F 2>/dev/null || date +%F)"
 git -C "$work" push --quiet origin HEAD:refs/heads/data
-echo "Database saved to the data branch"
+echo "Database and CSV files saved to the data branch"
