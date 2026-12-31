@@ -26,6 +26,7 @@ esac
 
 python run.py --db "$work/jobs.db" "$@"
 python run.py --db "$work/jobs.db" --export --out "$work/csv"
+python run.py --db "$work/jobs.db" --page # site/index.html, published by the workflow
 
 git -C "$work" add jobs.db csv
 if git -C "$work" diff --cached --quiet; then
