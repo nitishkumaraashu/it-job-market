@@ -1,0 +1,27 @@
+name: Daily job data
+
+on:
+  schedule:
+    - cron: "53 3 * * *" # 09:23 in India; GitHub may start it later
+  workflow_dispatch: # "Run workflow" button
+
+permissions:
+  contents: write # to push the database to the data branch
+
+concurrency:
+  group: daily-job-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Test
+        run: python -m unittest
+      - name: Fetch, clean and save
+        shell: bash
+        run: bash scripts/daily.sh | tee -a "$GITHUB_STEP_SUMMARY"
