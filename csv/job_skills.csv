@@ -1,0 +1,4267 @@
+﻿role_id,skill,skill_type
+003f16b6eb7f748a,AWS,Cloud & DevOps
+003f16b6eb7f748a,BigQuery,Data
+003f16b6eb7f748a,Elasticsearch,Database
+003f16b6eb7f748a,Java,Language
+003f16b6eb7f748a,PostgreSQL,Database
+003f16b6eb7f748a,Redis,Database
+003f16b6eb7f748a,Spring,Web
+006cac7dfecbe650,AWS,Cloud & DevOps
+006cac7dfecbe650,Ansible,Cloud & DevOps
+006cac7dfecbe650,Azure,Cloud & DevOps
+006cac7dfecbe650,CI/CD,Cloud & DevOps
+006cac7dfecbe650,Docker,Cloud & DevOps
+006cac7dfecbe650,GCP,Cloud & DevOps
+006cac7dfecbe650,Git,Cloud & DevOps
+006cac7dfecbe650,Go,Language
+006cac7dfecbe650,Grafana / Prometheus,Cloud & DevOps
+006cac7dfecbe650,Kubernetes,Cloud & DevOps
+006cac7dfecbe650,Python,Language
+006cac7dfecbe650,Shell / Bash,Language
+006cac7dfecbe650,Terraform,Cloud & DevOps
+00a66b431b3d0c2c,AWS,Cloud & DevOps
+00a66b431b3d0c2c,Azure,Cloud & DevOps
+00a66b431b3d0c2c,CI/CD,Cloud & DevOps
+00a66b431b3d0c2c,GCP,Cloud & DevOps
+00a66b431b3d0c2c,Go,Language
+00a66b431b3d0c2c,Java,Language
+00a66b431b3d0c2c,Jenkins,Cloud & DevOps
+00a66b431b3d0c2c,Machine Learning,AI
+00a66b431b3d0c2c,Python,Language
+00a66b431b3d0c2c,Scala,Language
+00a66b431b3d0c2c,Shell / Bash,Language
+00a66b431b3d0c2c,Terraform,Cloud & DevOps
+00d3bea8d9e15703,AWS,Cloud & DevOps
+00d3bea8d9e15703,Azure,Cloud & DevOps
+00d3bea8d9e15703,CI/CD,Cloud & DevOps
+00d3bea8d9e15703,GCP,Cloud & DevOps
+00d3bea8d9e15703,Kubernetes,Cloud & DevOps
+00d3bea8d9e15703,LLM / GenAI,AI
+00d3bea8d9e15703,Machine Learning,AI
+00d3bea8d9e15703,Python,Language
+00d3bea8d9e15703,SQL,Data
+00d3bea8d9e15703,Salesforce,ITSM & Business
+00d3bea8d9e15703,Shell / Bash,Language
+00f780489339882a,HTML/CSS,Web
+00f780489339882a,React,Web
+00f780489339882a,TypeScript,Language
+0110768a03021339,Databricks,Data
+0110768a03021339,Docker,Cloud & DevOps
+0110768a03021339,Kubernetes,Cloud & DevOps
+0110768a03021339,LLM / GenAI,AI
+0110768a03021339,Looker,Data
+0110768a03021339,Machine Learning,AI
+0110768a03021339,Pandas,Data
+0110768a03021339,Power BI,Data
+0110768a03021339,PyTorch / TensorFlow,AI
+0110768a03021339,Python,Language
+0110768a03021339,SQL,Data
+0110768a03021339,Spark,Data
+0110768a03021339,Tableau,Data
+0113181af87560fd,C++,Language
+0113181af87560fd,Go,Language
+0113181af87560fd,Java,Language
+0113181af87560fd,Kafka,Data
+0113181af87560fd,Linux,Cloud & DevOps
+0113181af87560fd,Python,Language
+0113181af87560fd,Spark,Data
+0113181af87560fd,Splunk,Cloud & DevOps
+011a6d728bf32422,LLM / GenAI,AI
+011a6d728bf32422,Machine Learning,AI
+015afd6b7fd0364b,Elasticsearch,Database
+015afd6b7fd0364b,Java,Language
+015afd6b7fd0364b,Linux,Cloud & DevOps
+015afd6b7fd0364b,MongoDB,Database
+015afd6b7fd0364b,MySQL,Database
+015afd6b7fd0364b,PostgreSQL,Database
+015afd6b7fd0364b,Python,Language
+015afd6b7fd0364b,SQL,Data
+015afd6b7fd0364b,Shell / Bash,Language
+019d8379fd658e4f,AWS,Cloud & DevOps
+019d8379fd658e4f,Azure,Cloud & DevOps
+019d8379fd658e4f,GCP,Cloud & DevOps
+019d8379fd658e4f,Java,Language
+019d8379fd658e4f,LLM / GenAI,AI
+019d8379fd658e4f,Machine Learning,AI
+019d8379fd658e4f,Python,Language
+019d8379fd658e4f,Scala,Language
+019d8379fd658e4f,Spark,Data
+0282aef202b9c788,C++,Language
+0282aef202b9c788,LLM / GenAI,AI
+0282aef202b9c788,Linux,Cloud & DevOps
+0282aef202b9c788,Machine Learning,AI
+0282aef202b9c788,Networking (TCP/IP),ITSM & Business
+0282aef202b9c788,PowerShell,Language
+0282aef202b9c788,Python,Language
+0282aef202b9c788,Shell / Bash,Language
+02e54ae9abf75db1,Jira,ITSM & Business
+02e54ae9abf75db1,Linux,Cloud & DevOps
+02e54ae9abf75db1,Networking (TCP/IP),ITSM & Business
+02e54ae9abf75db1,PowerShell,Language
+02e54ae9abf75db1,Python,Language
+0354050abe10e7cc,Java,Language
+0354050abe10e7cc,Python,Language
+0369cd9947ff0fb5,C#,Language
+0369cd9947ff0fb5,C++,Language
+0369cd9947ff0fb5,Java,Language
+0369cd9947ff0fb5,Kafka,Data
+0369cd9947ff0fb5,Kubernetes,Cloud & DevOps
+0369cd9947ff0fb5,LLM / GenAI,AI
+0369cd9947ff0fb5,Machine Learning,AI
+0369cd9947ff0fb5,Node.js,Web
+0369cd9947ff0fb5,Python,Language
+0369cd9947ff0fb5,SQL,Data
+03c388056ce41bab,AWS,Cloud & DevOps
+03c388056ce41bab,Azure,Cloud & DevOps
+03c388056ce41bab,Docker,Cloud & DevOps
+03c388056ce41bab,GCP,Cloud & DevOps
+03c388056ce41bab,Kafka,Data
+03c388056ce41bab,Kubernetes,Cloud & DevOps
+03c388056ce41bab,LLM / GenAI,AI
+03c388056ce41bab,Machine Learning,AI
+03c388056ce41bab,PyTorch / TensorFlow,AI
+03c388056ce41bab,Python,Language
+03c388056ce41bab,REST APIs,Web
+042808fd370efb21,AWS,Cloud & DevOps
+042808fd370efb21,HTML/CSS,Web
+042808fd370efb21,Java,Language
+042808fd370efb21,JavaScript,Language
+042808fd370efb21,React,Web
+0493a5c132a6a9fc,C#,Language
+0493a5c132a6a9fc,C++,Language
+0493a5c132a6a9fc,Go,Language
+0493a5c132a6a9fc,Java,Language
+0493a5c132a6a9fc,JavaScript,Language
+0493a5c132a6a9fc,Node.js,Web
+0493a5c132a6a9fc,PHP,Language
+0493a5c132a6a9fc,Python,Language
+0493a5c132a6a9fc,Ruby,Language
+050cb18848a6fbf1,LLM / GenAI,AI
+05ad19cbd70f668e,AWS,Cloud & DevOps
+05ad19cbd70f668e,CI/CD,Cloud & DevOps
+05ad19cbd70f668e,GCP,Cloud & DevOps
+05ad19cbd70f668e,Java,Language
+05ad19cbd70f668e,JavaScript,Language
+05ad19cbd70f668e,MySQL,Database
+05ad19cbd70f668e,PostgreSQL,Database
+05b47597ab974d19,Azure,Cloud & DevOps
+05b47597ab974d19,CI/CD,Cloud & DevOps
+05b47597ab974d19,Power BI,Data
+05b47597ab974d19,REST APIs,Web
+0651f6a2021b8f0c,AWS,Cloud & DevOps
+0651f6a2021b8f0c,CI/CD,Cloud & DevOps
+0651f6a2021b8f0c,GCP,Cloud & DevOps
+0651f6a2021b8f0c,Go,Language
+0651f6a2021b8f0c,Grafana / Prometheus,Cloud & DevOps
+0651f6a2021b8f0c,Jenkins,Cloud & DevOps
+0651f6a2021b8f0c,Kubernetes,Cloud & DevOps
+0651f6a2021b8f0c,Linux,Cloud & DevOps
+0651f6a2021b8f0c,MySQL,Database
+0651f6a2021b8f0c,PostgreSQL,Database
+0651f6a2021b8f0c,Python,Language
+06e3e876e2595604,Airflow,Data
+06e3e876e2595604,CI/CD,Cloud & DevOps
+06e3e876e2595604,Git,Cloud & DevOps
+06e3e876e2595604,Jira,ITSM & Business
+06e3e876e2595604,Okta,ITSM & Business
+074727acaf29ff6a,SAP,ITSM & Business
+077bfb7c3413086c,AWS,Cloud & DevOps
+077bfb7c3413086c,C++,Language
+077bfb7c3413086c,Go,Language
+077bfb7c3413086c,Java,Language
+077bfb7c3413086c,Kubernetes,Cloud & DevOps
+077bfb7c3413086c,LLM / GenAI,AI
+077bfb7c3413086c,Linux,Cloud & DevOps
+077bfb7c3413086c,Python,Language
+07c2857e08efcd67,CI/CD,Cloud & DevOps
+07c2857e08efcd67,REST APIs,Web
+07c2857e08efcd67,SQL,Data
+07c2857e08efcd67,Snowflake,Data
+080248accf61b658,AWS,Cloud & DevOps
+080248accf61b658,GraphQL,Web
+080248accf61b658,HTML/CSS,Web
+080248accf61b658,JavaScript,Language
+080248accf61b658,Linux,Cloud & DevOps
+080248accf61b658,MySQL,Database
+080248accf61b658,PHP,Language
+080248accf61b658,REST APIs,Web
+080248accf61b658,React,Web
+080248accf61b658,SQL,Data
+0818c79323f4853e,CI/CD,Cloud & DevOps
+0818c79323f4853e,GCP,Cloud & DevOps
+0818c79323f4853e,Git,Cloud & DevOps
+0818c79323f4853e,Python,Language
+086a59da30a67419,Java,Language
+086a59da30a67419,REST APIs,Web
+08a873a4669e8e06,ITIL,ITSM & Business
+08a873a4669e8e06,ServiceNow,ITSM & Business
+08d008dcce6d349f,CI/CD,Cloud & DevOps
+08d008dcce6d349f,Git,Cloud & DevOps
+08d008dcce6d349f,Java,Language
+08d008dcce6d349f,Jenkins,Cloud & DevOps
+08d008dcce6d349f,Jira,ITSM & Business
+08d008dcce6d349f,Selenium,Testing
+08d1bdd1ed11b2da,AWS,Cloud & DevOps
+08d1bdd1ed11b2da,Azure,Cloud & DevOps
+08d1bdd1ed11b2da,GCP,Cloud & DevOps
+08d1bdd1ed11b2da,Java,Language
+08d1bdd1ed11b2da,JavaScript,Language
+08d1bdd1ed11b2da,LLM / GenAI,AI
+08d1bdd1ed11b2da,Python,Language
+08d1bdd1ed11b2da,TypeScript,Language
+0ae31d6999ae043e,Ansible,Cloud & DevOps
+0ae31d6999ae043e,Docker,Cloud & DevOps
+0ae31d6999ae043e,Go,Language
+0ae31d6999ae043e,Kubernetes,Cloud & DevOps
+0ae31d6999ae043e,Linux,Cloud & DevOps
+0ae31d6999ae043e,Python,Language
+0ae31d6999ae043e,Terraform,Cloud & DevOps
+0b0176f1992ff098,ITIL,ITSM & Business
+0b0176f1992ff098,Jira,ITSM & Business
+0b0176f1992ff098,Okta,ITSM & Business
+0b0176f1992ff098,Python,Language
+0b0176f1992ff098,Shell / Bash,Language
+0c2499dae9a4db76,AWS,Cloud & DevOps
+0c2499dae9a4db76,Ansible,Cloud & DevOps
+0c2499dae9a4db76,Azure,Cloud & DevOps
+0c2499dae9a4db76,C++,Language
+0c2499dae9a4db76,GCP,Cloud & DevOps
+0c2499dae9a4db76,Go,Language
+0c2499dae9a4db76,Grafana / Prometheus,Cloud & DevOps
+0c2499dae9a4db76,ITIL,ITSM & Business
+0c2499dae9a4db76,Linux,Cloud & DevOps
+0c2499dae9a4db76,Machine Learning,AI
+0c2499dae9a4db76,Networking (TCP/IP),ITSM & Business
+0c2499dae9a4db76,Python,Language
+0c2499dae9a4db76,Terraform,Cloud & DevOps
+0cb17d185fc352c3,LLM / GenAI,AI
+0cb17d185fc352c3,Salesforce,ITSM & Business
+0cf070b2001f9a51,Python,Language
+0d54c9f9bf0c2d5d,AWS,Cloud & DevOps
+0d54c9f9bf0c2d5d,Azure,Cloud & DevOps
+0d54c9f9bf0c2d5d,Go,Language
+0d54c9f9bf0c2d5d,Kubernetes,Cloud & DevOps
+0d54c9f9bf0c2d5d,MongoDB,Database
+0d54c9f9bf0c2d5d,PostgreSQL,Database
+0d54c9f9bf0c2d5d,Redis,Database
+0d54c9f9bf0c2d5d,Terraform,Cloud & DevOps
+0d65e9528a5b19ce,Excel,Data
+0d65e9528a5b19ce,Power BI,Data
+0d65e9528a5b19ce,Python,Language
+0d65e9528a5b19ce,SQL,Data
+0d65e9528a5b19ce,Tableau,Data
+0d710384e577d872,AWS,Cloud & DevOps
+0d710384e577d872,Docker,Cloud & DevOps
+0d710384e577d872,Elasticsearch,Database
+0d710384e577d872,Java,Language
+0d710384e577d872,Kubernetes,Cloud & DevOps
+0d710384e577d872,MySQL,Database
+0d710384e577d872,Redis,Database
+0d710384e577d872,Spring,Web
+0d710384e577d872,Terraform,Cloud & DevOps
+0db11cfbc963f751,Machine Learning,AI
+0db11cfbc963f751,Pandas,Data
+0db11cfbc963f751,Python,Language
+0db11cfbc963f751,SQL,Data
+0dce27b083925e8f,SQL,Data
+0ee8cd4e73bacb6a,CI/CD,Cloud & DevOps
+0ee8cd4e73bacb6a,Jenkins,Cloud & DevOps
+0ee8cd4e73bacb6a,Linux,Cloud & DevOps
+0ee8cd4e73bacb6a,Python,Language
+0fd6048cdbb3f272,AWS,Cloud & DevOps
+0fd6048cdbb3f272,GCP,Cloud & DevOps
+0fd6048cdbb3f272,Jira,ITSM & Business
+1101025e0e3066b1,AWS,Cloud & DevOps
+1101025e0e3066b1,Azure,Cloud & DevOps
+1101025e0e3066b1,Docker,Cloud & DevOps
+1101025e0e3066b1,JavaScript,Language
+1101025e0e3066b1,MongoDB,Database
+1101025e0e3066b1,Node.js,Web
+1101025e0e3066b1,PostgreSQL,Database
+1101025e0e3066b1,React,Web
+1101025e0e3066b1,SQL,Data
+1101025e0e3066b1,TypeScript,Language
+12d3cfabfc028016,AWS,Cloud & DevOps
+12d3cfabfc028016,Azure,Cloud & DevOps
+12d3cfabfc028016,GCP,Cloud & DevOps
+12d3cfabfc028016,LLM / GenAI,AI
+12d3cfabfc028016,Machine Learning,AI
+12d3cfabfc028016,Python,Language
+1481bd36621a78dd,AWS,Cloud & DevOps
+1481bd36621a78dd,Airflow,Data
+1481bd36621a78dd,CI/CD,Cloud & DevOps
+1481bd36621a78dd,Kafka,Data
+1481bd36621a78dd,Machine Learning,AI
+1481bd36621a78dd,MySQL,Database
+1481bd36621a78dd,Python,Language
+1481bd36621a78dd,SQL,Data
+1481bd36621a78dd,dbt,Data
+148444693a6d9dd1,AWS,Cloud & DevOps
+148444693a6d9dd1,Azure,Cloud & DevOps
+148444693a6d9dd1,CI/CD,Cloud & DevOps
+148444693a6d9dd1,Docker,Cloud & DevOps
+148444693a6d9dd1,Go,Language
+148444693a6d9dd1,Java,Language
+148444693a6d9dd1,Kafka,Data
+148444693a6d9dd1,Kubernetes,Cloud & DevOps
+148444693a6d9dd1,MongoDB,Database
+148444693a6d9dd1,Node.js,Web
+148444693a6d9dd1,PostgreSQL,Database
+148444693a6d9dd1,TypeScript,Language
+154a19a97c840ff0,Elasticsearch,Database
+154a19a97c840ff0,Go,Language
+154a19a97c840ff0,MySQL,Database
+154a19a97c840ff0,PostgreSQL,Database
+154a19a97c840ff0,Python,Language
+154a19a97c840ff0,Redis,Database
+154a19a97c840ff0,Ruby,Language
+154a19a97c840ff0,Rust,Language
+154a19a97c840ff0,Scala,Language
+1628617510afc6dd,AWS,Cloud & DevOps
+1628617510afc6dd,Azure,Cloud & DevOps
+1628617510afc6dd,Docker,Cloud & DevOps
+1628617510afc6dd,Go,Language
+1628617510afc6dd,Kubernetes,Cloud & DevOps
+1628617510afc6dd,Linux,Cloud & DevOps
+1628617510afc6dd,Machine Learning,AI
+1628617510afc6dd,Networking (TCP/IP),ITSM & Business
+1628617510afc6dd,Python,Language
+166f376624f50f22,AWS,Cloud & DevOps
+166f376624f50f22,CI/CD,Cloud & DevOps
+166f376624f50f22,Docker,Cloud & DevOps
+166f376624f50f22,GCP,Cloud & DevOps
+166f376624f50f22,Go,Language
+166f376624f50f22,Java,Language
+166f376624f50f22,Kubernetes,Cloud & DevOps
+166f376624f50f22,Linux,Cloud & DevOps
+166f376624f50f22,MongoDB,Database
+166f376624f50f22,MySQL,Database
+166f376624f50f22,Python,Language
+166f376624f50f22,Terraform,Cloud & DevOps
+1675b269c0887c5b,Android,Mobile
+1675b269c0887c5b,C++,Language
+1675b269c0887c5b,LLM / GenAI,AI
+1675b269c0887c5b,Linux,Cloud & DevOps
+1675b269c0887c5b,MySQL,Database
+1675b269c0887c5b,Python,Language
+168a2a0a24d6f63a,AWS,Cloud & DevOps
+168a2a0a24d6f63a,Azure,Cloud & DevOps
+168a2a0a24d6f63a,CI/CD,Cloud & DevOps
+168a2a0a24d6f63a,GCP,Cloud & DevOps
+168a2a0a24d6f63a,Git,Cloud & DevOps
+168a2a0a24d6f63a,Go,Language
+168a2a0a24d6f63a,Jenkins,Cloud & DevOps
+168a2a0a24d6f63a,Jira,ITSM & Business
+168a2a0a24d6f63a,Kubernetes,Cloud & DevOps
+168a2a0a24d6f63a,Linux,Cloud & DevOps
+168a2a0a24d6f63a,Machine Learning,AI
+168a2a0a24d6f63a,Python,Language
+16e58dc9e01d9447,AWS,Cloud & DevOps
+16e58dc9e01d9447,CI/CD,Cloud & DevOps
+16e58dc9e01d9447,Django / Flask,Web
+16e58dc9e01d9447,Docker,Cloud & DevOps
+16e58dc9e01d9447,GraphQL,Web
+16e58dc9e01d9447,LLM / GenAI,AI
+16e58dc9e01d9447,Python,Language
+16e58dc9e01d9447,SQL,Data
+16e58dc9e01d9447,Snowflake,Data
+16e58dc9e01d9447,TypeScript,Language
+16f9708b63069754,AWS,Cloud & DevOps
+16f9708b63069754,Ansible,Cloud & DevOps
+16f9708b63069754,Azure,Cloud & DevOps
+16f9708b63069754,Docker,Cloud & DevOps
+16f9708b63069754,GCP,Cloud & DevOps
+16f9708b63069754,Kubernetes,Cloud & DevOps
+16f9708b63069754,Terraform,Cloud & DevOps
+17285fcbacd480ff,AWS,Cloud & DevOps
+17285fcbacd480ff,Azure,Cloud & DevOps
+17285fcbacd480ff,Databricks,Data
+17285fcbacd480ff,Docker,Cloud & DevOps
+17285fcbacd480ff,GCP,Cloud & DevOps
+17285fcbacd480ff,Kafka,Data
+17285fcbacd480ff,LLM / GenAI,AI
+17285fcbacd480ff,Linux,Cloud & DevOps
+17285fcbacd480ff,Okta,ITSM & Business
+17285fcbacd480ff,Python,Language
+17285fcbacd480ff,REST APIs,Web
+17285fcbacd480ff,SAP,ITSM & Business
+17285fcbacd480ff,SQL,Data
+17285fcbacd480ff,Salesforce,ITSM & Business
+17285fcbacd480ff,Snowflake,Data
+17603ec303593c82,Go,Language
+17603ec303593c82,Ruby,Language
+18b9299be3ffe499,ITIL,ITSM & Business
+18b9299be3ffe499,ServiceNow,ITSM & Business
+193da4e70d269bfa,LLM / GenAI,AI
+19abf70f967f63f7,LLM / GenAI,AI
+19abf70f967f63f7,Machine Learning,AI
+19abf70f967f63f7,Python,Language
+19abf70f967f63f7,SQL,Data
+19d10127d0cfc9a1,AWS,Cloud & DevOps
+19d10127d0cfc9a1,Azure,Cloud & DevOps
+19d10127d0cfc9a1,GCP,Cloud & DevOps
+19d10127d0cfc9a1,Kubernetes,Cloud & DevOps
+1ab8913e6a8bceb1,Machine Learning,AI
+1ab8913e6a8bceb1,Python,Language
+1ab8913e6a8bceb1,SQL,Data
+1b65868da401de83,AWS,Cloud & DevOps
+1b65868da401de83,Angular,Web
+1b65868da401de83,Azure,Cloud & DevOps
+1b65868da401de83,CI/CD,Cloud & DevOps
+1b65868da401de83,Docker,Cloud & DevOps
+1b65868da401de83,Git,Cloud & DevOps
+1b65868da401de83,HTML/CSS,Web
+1b65868da401de83,Java,Language
+1b65868da401de83,JavaScript,Language
+1b65868da401de83,LLM / GenAI,AI
+1b65868da401de83,Node.js,Web
+1b65868da401de83,Python,Language
+1b65868da401de83,REST APIs,Web
+1b65868da401de83,React,Web
+1b65868da401de83,SQL,Data
+1b65868da401de83,Salesforce,ITSM & Business
+1b65868da401de83,TypeScript,Language
+1bccc29c76027112,CI/CD,Cloud & DevOps
+1bccc29c76027112,Docker,Cloud & DevOps
+1bccc29c76027112,GraphQL,Web
+1bccc29c76027112,JavaScript,Language
+1bccc29c76027112,Kubernetes,Cloud & DevOps
+1bccc29c76027112,Node.js,Web
+1bccc29c76027112,Playwright / Cypress,Testing
+1bccc29c76027112,PostgreSQL,Database
+1bccc29c76027112,REST APIs,Web
+1bccc29c76027112,React,Web
+1bccc29c76027112,Terraform,Cloud & DevOps
+1bccc29c76027112,TypeScript,Language
+1bdad1539f06ba99,AWS,Cloud & DevOps
+1bdad1539f06ba99,Azure,Cloud & DevOps
+1bdad1539f06ba99,GCP,Cloud & DevOps
+1bdad1539f06ba99,Machine Learning,AI
+1bdad1539f06ba99,Pandas,Data
+1bdad1539f06ba99,Python,Language
+1bdad1539f06ba99,R,Language
+1bdad1539f06ba99,SQL,Data
+1bdad1539f06ba99,Spark,Data
+1cbf73e77e9cf6e9,Jira,ITSM & Business
+1cbf73e77e9cf6e9,SAP,ITSM & Business
+1cbf73e77e9cf6e9,SQL,Data
+1cbf73e77e9cf6e9,Salesforce,ITSM & Business
+1ccefcb230fb2100,Excel,Data
+1ccefcb230fb2100,HTML/CSS,Web
+1ccefcb230fb2100,JavaScript,Language
+1ccefcb230fb2100,LLM / GenAI,AI
+1ccefcb230fb2100,Looker,Data
+1ccefcb230fb2100,MySQL,Database
+1ccefcb230fb2100,PHP,Language
+1ccefcb230fb2100,Python,Language
+1ccefcb230fb2100,SQL,Data
+1ccefcb230fb2100,Snowflake,Data
+1d4ccddecfd364e4,GCP,Cloud & DevOps
+1d4ccddecfd364e4,Machine Learning,AI
+1d4ccddecfd364e4,Python,Language
+1d5c60bf078b47fe,BigQuery,Data
+1d5c60bf078b47fe,GCP,Cloud & DevOps
+1d5c60bf078b47fe,Go,Language
+1d5c60bf078b47fe,Grafana / Prometheus,Cloud & DevOps
+1d5c60bf078b47fe,Kafka,Data
+1d5c60bf078b47fe,Linux,Cloud & DevOps
+1d5c60bf078b47fe,MySQL,Database
+1d5c60bf078b47fe,PostgreSQL,Database
+1d5c60bf078b47fe,Python,Language
+1d5c60bf078b47fe,Terraform,Cloud & DevOps
+1f057e112ae9fb61,CI/CD,Cloud & DevOps
+1f057e112ae9fb61,LLM / GenAI,AI
+1f057e112ae9fb61,Machine Learning,AI
+1fb6f3a58ac7022e,AWS,Cloud & DevOps
+1fb6f3a58ac7022e,Ansible,Cloud & DevOps
+1fb6f3a58ac7022e,Azure,Cloud & DevOps
+1fb6f3a58ac7022e,GCP,Cloud & DevOps
+1fb6f3a58ac7022e,Java,Language
+1fb6f3a58ac7022e,Kubernetes,Cloud & DevOps
+1fb6f3a58ac7022e,Linux,Cloud & DevOps
+1fb6f3a58ac7022e,PostgreSQL,Database
+1fb6f3a58ac7022e,Python,Language
+1fb6f3a58ac7022e,Shell / Bash,Language
+1fb6f3a58ac7022e,Terraform,Cloud & DevOps
+20734bbf87261fa7,C++,Language
+20734bbf87261fa7,CI/CD,Cloud & DevOps
+20734bbf87261fa7,Linux,Cloud & DevOps
+20734bbf87261fa7,Pandas,Data
+20734bbf87261fa7,Python,Language
+20d50ed03be1a96b,AWS,Cloud & DevOps
+20d50ed03be1a96b,Azure,Cloud & DevOps
+20d50ed03be1a96b,C++,Language
+20d50ed03be1a96b,GCP,Cloud & DevOps
+20d50ed03be1a96b,Go,Language
+20d50ed03be1a96b,Kubernetes,Cloud & DevOps
+20d50ed03be1a96b,REST APIs,Web
+20fca8abe007db65,AWS,Cloud & DevOps
+20fca8abe007db65,Azure,Cloud & DevOps
+20fca8abe007db65,CI/CD,Cloud & DevOps
+20fca8abe007db65,Databricks,Data
+20fca8abe007db65,GCP,Cloud & DevOps
+20fca8abe007db65,Java,Language
+20fca8abe007db65,Kubernetes,Cloud & DevOps
+20fca8abe007db65,Linux,Cloud & DevOps
+20fca8abe007db65,Python,Language
+20fca8abe007db65,Spark,Data
+20fca8abe007db65,Terraform,Cloud & DevOps
+2145261f95be1d0a,AWS,Cloud & DevOps
+2145261f95be1d0a,Azure,Cloud & DevOps
+2145261f95be1d0a,C++,Language
+2145261f95be1d0a,GCP,Cloud & DevOps
+2145261f95be1d0a,Go,Language
+2145261f95be1d0a,Java,Language
+2145261f95be1d0a,Python,Language
+214c501e7934cd45,AWS,Cloud & DevOps
+214c501e7934cd45,Azure,Cloud & DevOps
+214c501e7934cd45,GCP,Cloud & DevOps
+214c501e7934cd45,LLM / GenAI,AI
+214c501e7934cd45,Linux,Cloud & DevOps
+214c501e7934cd45,Okta,ITSM & Business
+214c501e7934cd45,PowerShell,Language
+214c501e7934cd45,Python,Language
+214c501e7934cd45,Shell / Bash,Language
+2166a8eb8e4f7fee,JavaScript,Language
+2166a8eb8e4f7fee,SAP,ITSM & Business
+2166a8eb8e4f7fee,ServiceNow,ITSM & Business
+220deb39471e3510,AWS,Cloud & DevOps
+220deb39471e3510,Azure,Cloud & DevOps
+220deb39471e3510,CI/CD,Cloud & DevOps
+220deb39471e3510,GCP,Cloud & DevOps
+220deb39471e3510,Hadoop,Data
+220deb39471e3510,Kafka,Data
+220deb39471e3510,Linux,Cloud & DevOps
+220deb39471e3510,Spark,Data
+22522b185367d005,AWS,Cloud & DevOps
+22522b185367d005,Azure,Cloud & DevOps
+22522b185367d005,BigQuery,Data
+22522b185367d005,C++,Language
+22522b185367d005,Docker,Cloud & DevOps
+22522b185367d005,GCP,Cloud & DevOps
+22522b185367d005,Go,Language
+22522b185367d005,Kafka,Data
+22522b185367d005,Kubernetes,Cloud & DevOps
+22522b185367d005,LLM / GenAI,AI
+22522b185367d005,Machine Learning,AI
+22522b185367d005,PostgreSQL,Database
+22522b185367d005,SQL,Data
+22522b185367d005,Snowflake,Data
+22522b185367d005,Spark,Data
+229710e82cba0384,CI/CD,Cloud & DevOps
+229710e82cba0384,GraphQL,Web
+229710e82cba0384,LLM / GenAI,AI
+229710e82cba0384,Node.js,Web
+229710e82cba0384,Python,Language
+229710e82cba0384,REST APIs,Web
+229710e82cba0384,React,Web
+229710e82cba0384,Salesforce,ITSM & Business
+22ff0379a5dad510,AWS,Cloud & DevOps
+22ff0379a5dad510,Android,Mobile
+22ff0379a5dad510,Azure,Cloud & DevOps
+22ff0379a5dad510,GCP,Cloud & DevOps
+22ff0379a5dad510,Machine Learning,AI
+22ff0379a5dad510,Python,Language
+22ff0379a5dad510,Spark,Data
+22ff0379a5dad510,iOS,Mobile
+23431aab7f6c57ba,C#,Language
+23431aab7f6c57ba,C++,Language
+23431aab7f6c57ba,Java,Language
+23431aab7f6c57ba,Kafka,Data
+23431aab7f6c57ba,Kubernetes,Cloud & DevOps
+23431aab7f6c57ba,LLM / GenAI,AI
+23431aab7f6c57ba,Machine Learning,AI
+23431aab7f6c57ba,Node.js,Web
+23431aab7f6c57ba,Python,Language
+23431aab7f6c57ba,SQL,Data
+239b844d635b9b75,Airflow,Data
+239b844d635b9b75,LLM / GenAI,AI
+239b844d635b9b75,Python,Language
+239b844d635b9b75,SQL,Data
+24e2cd55cdb8d5e2,AWS,Cloud & DevOps
+24e2cd55cdb8d5e2,Datadog,Cloud & DevOps
+24e2cd55cdb8d5e2,Jira,ITSM & Business
+24e2cd55cdb8d5e2,Linux,Cloud & DevOps
+24e2cd55cdb8d5e2,Networking (TCP/IP),ITSM & Business
+24e2cd55cdb8d5e2,Python,Language
+24e2cd55cdb8d5e2,Shell / Bash,Language
+24e2cd55cdb8d5e2,Terraform,Cloud & DevOps
+2532f3c134739c48,AWS,Cloud & DevOps
+2532f3c134739c48,Ansible,Cloud & DevOps
+2532f3c134739c48,Go,Language
+2532f3c134739c48,Grafana / Prometheus,Cloud & DevOps
+2532f3c134739c48,Networking (TCP/IP),ITSM & Business
+2532f3c134739c48,Python,Language
+2532f3c134739c48,Terraform,Cloud & DevOps
+257e765f670b6e47,Python,Language
+257e765f670b6e47,SQL,Data
+257e765f670b6e47,Scala,Language
+25b1f862a88fd958,AWS,Cloud & DevOps
+25b1f862a88fd958,Azure,Cloud & DevOps
+25b1f862a88fd958,GCP,Cloud & DevOps
+25b1f862a88fd958,Java,Language
+25b1f862a88fd958,JavaScript,Language
+25b1f862a88fd958,MySQL,Database
+25b1f862a88fd958,PostgreSQL,Database
+25b1f862a88fd958,REST APIs,Web
+25b1f862a88fd958,Splunk,Cloud & DevOps
+25b1f862a88fd958,Spring,Web
+25c5d771f3cb2d79,Android,Mobile
+25c5d771f3cb2d79,LLM / GenAI,AI
+25c5d771f3cb2d79,Machine Learning,AI
+25f2f99606e5c27a,AWS,Cloud & DevOps
+25f2f99606e5c27a,Airflow,Data
+25f2f99606e5c27a,Azure,Cloud & DevOps
+25f2f99606e5c27a,BigQuery,Data
+25f2f99606e5c27a,CI/CD,Cloud & DevOps
+25f2f99606e5c27a,Databricks,Data
+25f2f99606e5c27a,Django / Flask,Web
+25f2f99606e5c27a,GCP,Cloud & DevOps
+25f2f99606e5c27a,Kafka,Data
+25f2f99606e5c27a,LLM / GenAI,AI
+25f2f99606e5c27a,MongoDB,Database
+25f2f99606e5c27a,PostgreSQL,Database
+25f2f99606e5c27a,Python,Language
+25f2f99606e5c27a,Redis,Database
+25f2f99606e5c27a,SQL,Data
+25f2f99606e5c27a,Snowflake,Data
+25f2f99606e5c27a,Spark,Data
+25f2f99606e5c27a,dbt,Data
+261b46bfc623b702,AWS,Cloud & DevOps
+261b46bfc623b702,Azure,Cloud & DevOps
+261b46bfc623b702,Docker,Cloud & DevOps
+261b46bfc623b702,GCP,Cloud & DevOps
+261b46bfc623b702,Kubernetes,Cloud & DevOps
+261b46bfc623b702,LLM / GenAI,AI
+261b46bfc623b702,Machine Learning,AI
+261b46bfc623b702,PyTorch / TensorFlow,AI
+261b46bfc623b702,Python,Language
+262ab0c10ad5bdc5,Docker,Cloud & DevOps
+262ab0c10ad5bdc5,Java,Language
+262ab0c10ad5bdc5,Kubernetes,Cloud & DevOps
+262ab0c10ad5bdc5,REST APIs,Web
+263ace9305c53f3c,Python,Language
+263ace9305c53f3c,R,Language
+263ace9305c53f3c,SQL,Data
+2662f1ec559d841d,Docker,Cloud & DevOps
+2662f1ec559d841d,Kubernetes,Cloud & DevOps
+2662f1ec559d841d,LLM / GenAI,AI
+2662f1ec559d841d,REST APIs,Web
+284877584d8e9538,Docker,Cloud & DevOps
+284877584d8e9538,Kubernetes,Cloud & DevOps
+284877584d8e9538,Linux,Cloud & DevOps
+284877584d8e9538,Python,Language
+284877584d8e9538,SQL,Data
+284877584d8e9538,Shell / Bash,Language
+2850bde6e428e24f,AWS,Cloud & DevOps
+2850bde6e428e24f,Azure,Cloud & DevOps
+2850bde6e428e24f,Linux,Cloud & DevOps
+2850bde6e428e24f,Machine Learning,AI
+28bb396f25dcd87f,Git,Cloud & DevOps
+28bb396f25dcd87f,Linux,Cloud & DevOps
+294fe8f8bdc0a8de,.NET,Web
+294fe8f8bdc0a8de,AWS,Cloud & DevOps
+294fe8f8bdc0a8de,Azure,Cloud & DevOps
+294fe8f8bdc0a8de,C#,Language
+294fe8f8bdc0a8de,GCP,Cloud & DevOps
+294fe8f8bdc0a8de,Java,Language
+294fe8f8bdc0a8de,Node.js,Web
+294fe8f8bdc0a8de,Python,Language
+294fe8f8bdc0a8de,React,Web
+29bd6f62f7838b34,AWS,Cloud & DevOps
+29bd6f62f7838b34,Go,Language
+29bd6f62f7838b34,Java,Language
+29bd6f62f7838b34,Kubernetes,Cloud & DevOps
+29bd6f62f7838b34,Ruby,Language
+2a6213041f75cbb7,AWS,Cloud & DevOps
+2a6213041f75cbb7,CI/CD,Cloud & DevOps
+2a6213041f75cbb7,Docker,Cloud & DevOps
+2a6213041f75cbb7,Elasticsearch,Database
+2a6213041f75cbb7,GCP,Cloud & DevOps
+2a6213041f75cbb7,Grafana / Prometheus,Cloud & DevOps
+2a6213041f75cbb7,Java,Language
+2a6213041f75cbb7,Jenkins,Cloud & DevOps
+2a6213041f75cbb7,Kafka,Data
+2a6213041f75cbb7,Kubernetes,Cloud & DevOps
+2a6213041f75cbb7,Linux,Cloud & DevOps
+2a6213041f75cbb7,Python,Language
+2a6213041f75cbb7,Redis,Database
+2a6213041f75cbb7,Terraform,Cloud & DevOps
+2b128998030100d2,AWS,Cloud & DevOps
+2b128998030100d2,Azure,Cloud & DevOps
+2b128998030100d2,BigQuery,Data
+2b128998030100d2,CI/CD,Cloud & DevOps
+2b128998030100d2,Datadog,Cloud & DevOps
+2b128998030100d2,Docker,Cloud & DevOps
+2b128998030100d2,GCP,Cloud & DevOps
+2b128998030100d2,Grafana / Prometheus,Cloud & DevOps
+2b128998030100d2,Java,Language
+2b128998030100d2,Jenkins,Cloud & DevOps
+2b128998030100d2,Kubernetes,Cloud & DevOps
+2b128998030100d2,LLM / GenAI,AI
+2b128998030100d2,MySQL,Database
+2b128998030100d2,PostgreSQL,Database
+2b128998030100d2,Python,Language
+2b128998030100d2,REST APIs,Web
+2b128998030100d2,SAP,ITSM & Business
+2b128998030100d2,SQL,Data
+2b128998030100d2,Shell / Bash,Language
+2b128998030100d2,Snowflake,Data
+2b128998030100d2,Terraform,Cloud & DevOps
+2c574e6dc4b7a965,AWS,Cloud & DevOps
+2c574e6dc4b7a965,Azure,Cloud & DevOps
+2c574e6dc4b7a965,GCP,Cloud & DevOps
+2c574e6dc4b7a965,JavaScript,Language
+2c574e6dc4b7a965,MySQL,Database
+2c574e6dc4b7a965,Node.js,Web
+2c574e6dc4b7a965,PostgreSQL,Database
+2c574e6dc4b7a965,React,Web
+2c574e6dc4b7a965,Redis,Database
+2c574e6dc4b7a965,TypeScript,Language
+2ca64887805afc5a,C++,Language
+2ca64887805afc5a,Linux,Cloud & DevOps
+2cf04548f46cd93c,Python,Language
+2cf04548f46cd93c,SQL,Data
+2d20748dea8375c3,AWS,Cloud & DevOps
+2d20748dea8375c3,Azure,Cloud & DevOps
+2d20748dea8375c3,BigQuery,Data
+2d20748dea8375c3,Databricks,Data
+2d20748dea8375c3,GCP,Cloud & DevOps
+2d20748dea8375c3,Java,Language
+2d20748dea8375c3,LLM / GenAI,AI
+2d20748dea8375c3,Python,Language
+2d20748dea8375c3,SQL,Data
+2d20748dea8375c3,Snowflake,Data
+2d20748dea8375c3,Spring,Web
+2d61972b58361e63,Java,Language
+2d61972b58361e63,Python,Language
+2d6a305ff8235b3c,Azure,Cloud & DevOps
+2d6a305ff8235b3c,CI/CD,Cloud & DevOps
+2d6a305ff8235b3c,Databricks,Data
+2d6a305ff8235b3c,PowerShell,Language
+2d6a305ff8235b3c,Python,Language
+2d6a305ff8235b3c,Shell / Bash,Language
+2d6a305ff8235b3c,Terraform,Cloud & DevOps
+2e51232421684e8a,Go,Language
+2e51232421684e8a,Java,Language
+2e51232421684e8a,LLM / GenAI,AI
+2e51232421684e8a,Python,Language
+2e51232421684e8a,Rust,Language
+2f06f51bdf8c382b,Python,Language
+2f26a88c30bc086d,AWS,Cloud & DevOps
+2f26a88c30bc086d,Ansible,Cloud & DevOps
+2f26a88c30bc086d,Azure,Cloud & DevOps
+2f26a88c30bc086d,C++,Language
+2f26a88c30bc086d,GCP,Cloud & DevOps
+2f26a88c30bc086d,Go,Language
+2f26a88c30bc086d,Grafana / Prometheus,Cloud & DevOps
+2f26a88c30bc086d,ITIL,ITSM & Business
+2f26a88c30bc086d,Linux,Cloud & DevOps
+2f26a88c30bc086d,Machine Learning,AI
+2f26a88c30bc086d,Networking (TCP/IP),ITSM & Business
+2f26a88c30bc086d,Python,Language
+2f26a88c30bc086d,Terraform,Cloud & DevOps
+2f48f926a67b9b74,AWS,Cloud & DevOps
+2f48f926a67b9b74,Azure,Cloud & DevOps
+2f48f926a67b9b74,BigQuery,Data
+2f48f926a67b9b74,Databricks,Data
+2f48f926a67b9b74,Elasticsearch,Database
+2f48f926a67b9b74,GCP,Cloud & DevOps
+2f48f926a67b9b74,Jira,ITSM & Business
+2f48f926a67b9b74,LLM / GenAI,AI
+2f48f926a67b9b74,MySQL,Database
+2f48f926a67b9b74,Networking (TCP/IP),ITSM & Business
+2f48f926a67b9b74,Python,Language
+2f48f926a67b9b74,REST APIs,Web
+2f48f926a67b9b74,Redis,Database
+2f48f926a67b9b74,SQL,Data
+2f48f926a67b9b74,Salesforce,ITSM & Business
+2f48f926a67b9b74,ServiceNow,ITSM & Business
+2f48f926a67b9b74,Snowflake,Data
+2f48f926a67b9b74,Splunk,Cloud & DevOps
+2f93791a8217e1bd,BigQuery,Data
+2f93791a8217e1bd,Databricks,Data
+2f93791a8217e1bd,GraphQL,Web
+2f93791a8217e1bd,Java,Language
+2f93791a8217e1bd,Kafka,Data
+2f93791a8217e1bd,Kubernetes,Cloud & DevOps
+2f93791a8217e1bd,LLM / GenAI,AI
+2f93791a8217e1bd,REST APIs,Web
+2f93791a8217e1bd,Snowflake,Data
+2fadab7a91cac169,C++,Language
+2fadab7a91cac169,Go,Language
+2fadab7a91cac169,Java,Language
+2fadab7a91cac169,Kafka,Data
+2fadab7a91cac169,Linux,Cloud & DevOps
+2fadab7a91cac169,Python,Language
+2fadab7a91cac169,Spark,Data
+2fadab7a91cac169,Splunk,Cloud & DevOps
+30b4eef48b24cd76,C++,Language
+30b4eef48b24cd76,Kubernetes,Cloud & DevOps
+30b4eef48b24cd76,Linux,Cloud & DevOps
+30d1e3ad798fad9f,AWS,Cloud & DevOps
+30d1e3ad798fad9f,Azure,Cloud & DevOps
+30d1e3ad798fad9f,GCP,Cloud & DevOps
+30d1e3ad798fad9f,Go,Language
+30d1e3ad798fad9f,Java,Language
+30d1e3ad798fad9f,REST APIs,Web
+3208c88c4c99f809,AWS,Cloud & DevOps
+3208c88c4c99f809,Android,Mobile
+3208c88c4c99f809,Azure,Cloud & DevOps
+3208c88c4c99f809,GCP,Cloud & DevOps
+3208c88c4c99f809,Hadoop,Data
+3208c88c4c99f809,LLM / GenAI,AI
+3208c88c4c99f809,Machine Learning,AI
+3208c88c4c99f809,PyTorch / TensorFlow,AI
+3208c88c4c99f809,Python,Language
+3208c88c4c99f809,R,Language
+3208c88c4c99f809,Spark,Data
+3208c88c4c99f809,iOS,Mobile
+327629aa08f3309a,Elasticsearch,Database
+327629aa08f3309a,Go,Language
+327629aa08f3309a,PostgreSQL,Database
+327629aa08f3309a,Python,Language
+327629aa08f3309a,Redis,Database
+327629aa08f3309a,Ruby,Language
+327629aa08f3309a,Rust,Language
+327629aa08f3309a,Scala,Language
+32da1e8d672dace7,BigQuery,Data
+32da1e8d672dace7,Databricks,Data
+32da1e8d672dace7,Looker,Data
+32da1e8d672dace7,Machine Learning,AI
+32da1e8d672dace7,Power BI,Data
+32da1e8d672dace7,Python,Language
+32da1e8d672dace7,SQL,Data
+32da1e8d672dace7,Snowflake,Data
+32da1e8d672dace7,Tableau,Data
+34a0d38c60f8a750,C++,Language
+34a0d38c60f8a750,Machine Learning,AI
+351897140158875e,Linux,Cloud & DevOps
+35277f9b8262645a,LLM / GenAI,AI
+35277f9b8262645a,Python,Language
+355605358e444e36,C#,Language
+355605358e444e36,C++,Language
+355605358e444e36,Java,Language
+355605358e444e36,Kafka,Data
+355605358e444e36,Kubernetes,Cloud & DevOps
+355605358e444e36,LLM / GenAI,AI
+355605358e444e36,Machine Learning,AI
+355605358e444e36,Node.js,Web
+355605358e444e36,Python,Language
+355605358e444e36,SQL,Data
+356c124f53d93da2,AWS,Cloud & DevOps
+356c124f53d93da2,Docker,Cloud & DevOps
+356c124f53d93da2,HTML/CSS,Web
+356c124f53d93da2,Java,Language
+356c124f53d93da2,JavaScript,Language
+356c124f53d93da2,Kubernetes,Cloud & DevOps
+356c124f53d93da2,Linux,Cloud & DevOps
+356c124f53d93da2,MySQL,Database
+356c124f53d93da2,React,Web
+3596c6e021bfeb4c,AWS,Cloud & DevOps
+3596c6e021bfeb4c,Azure,Cloud & DevOps
+3596c6e021bfeb4c,GCP,Cloud & DevOps
+3596c6e021bfeb4c,Machine Learning,AI
+3596c6e021bfeb4c,Pandas,Data
+3596c6e021bfeb4c,Python,Language
+3596c6e021bfeb4c,R,Language
+3596c6e021bfeb4c,SQL,Data
+3596c6e021bfeb4c,Spark,Data
+360eb0d86080e6c5,LLM / GenAI,AI
+360eb0d86080e6c5,Machine Learning,AI
+360eb0d86080e6c5,PyTorch / TensorFlow,AI
+36c9efb73af02a06,C++,Language
+36c9efb73af02a06,Go,Language
+36c9efb73af02a06,Java,Language
+36c9efb73af02a06,Kafka,Data
+36c9efb73af02a06,Linux,Cloud & DevOps
+36c9efb73af02a06,Python,Language
+36c9efb73af02a06,Spark,Data
+36c9efb73af02a06,Splunk,Cloud & DevOps
+371d31a13f555068,Go,Language
+371d31a13f555068,Java,Language
+371d31a13f555068,Kubernetes,Cloud & DevOps
+371d31a13f555068,Python,Language
+3781442380245b85,AWS,Cloud & DevOps
+3781442380245b85,Azure,Cloud & DevOps
+3781442380245b85,Docker,Cloud & DevOps
+3781442380245b85,GCP,Cloud & DevOps
+3781442380245b85,Go,Language
+3781442380245b85,Java,Language
+3781442380245b85,JavaScript,Language
+3781442380245b85,Kubernetes,Cloud & DevOps
+3781442380245b85,Python,Language
+3781442380245b85,React,Web
+379b983024193e74,C#,Language
+379b983024193e74,Java,Language
+379b983024193e74,JavaScript,Language
+379b983024193e74,Node.js,Web
+379b983024193e74,Python,Language
+379b983024193e74,REST APIs,Web
+379b983024193e74,React,Web
+379b983024193e74,SQL,Data
+37a94be3d8dcb109,C#,Language
+37a94be3d8dcb109,Java,Language
+37ee71df04612365,Python,Language
+37ee71df04612365,SQL,Data
+385a4576de0baa4e,AWS,Cloud & DevOps
+385a4576de0baa4e,Angular,Web
+385a4576de0baa4e,Azure,Cloud & DevOps
+385a4576de0baa4e,BigQuery,Data
+385a4576de0baa4e,CI/CD,Cloud & DevOps
+385a4576de0baa4e,Databricks,Data
+385a4576de0baa4e,Docker,Cloud & DevOps
+385a4576de0baa4e,GCP,Cloud & DevOps
+385a4576de0baa4e,GraphQL,Web
+385a4576de0baa4e,Java,Language
+385a4576de0baa4e,Kafka,Data
+385a4576de0baa4e,Kubernetes,Cloud & DevOps
+385a4576de0baa4e,Python,Language
+385a4576de0baa4e,REST APIs,Web
+385a4576de0baa4e,React,Web
+385a4576de0baa4e,Salesforce,ITSM & Business
+385a4576de0baa4e,Snowflake,Data
+385a4576de0baa4e,Terraform,Cloud & DevOps
+38e7b079a3216e06,Hadoop,Data
+38e7b079a3216e06,Kafka,Data
+38e7b079a3216e06,Machine Learning,AI
+38e7b079a3216e06,Spark,Data
+39b19e5a2ab49a24,AWS,Cloud & DevOps
+39b19e5a2ab49a24,Azure,Cloud & DevOps
+39b19e5a2ab49a24,CI/CD,Cloud & DevOps
+39b19e5a2ab49a24,GCP,Cloud & DevOps
+39b19e5a2ab49a24,Java,Language
+39b19e5a2ab49a24,Jira,ITSM & Business
+39b19e5a2ab49a24,Kubernetes,Cloud & DevOps
+39b19e5a2ab49a24,LLM / GenAI,AI
+39b19e5a2ab49a24,Linux,Cloud & DevOps
+39b19e5a2ab49a24,Python,Language
+39b19e5a2ab49a24,REST APIs,Web
+39b19e5a2ab49a24,SQL,Data
+39b19e5a2ab49a24,Terraform,Cloud & DevOps
+39f1dc95bc969057,C++,Language
+39f1dc95bc969057,Linux,Cloud & DevOps
+39f1dc95bc969057,Networking (TCP/IP),ITSM & Business
+39f1dc95bc969057,Python,Language
+3a089c033e8ac532,AWS,Cloud & DevOps
+3a089c033e8ac532,Azure,Cloud & DevOps
+3a089c033e8ac532,C#,Language
+3a089c033e8ac532,CI/CD,Cloud & DevOps
+3a089c033e8ac532,Django / Flask,Web
+3a089c033e8ac532,Docker,Cloud & DevOps
+3a089c033e8ac532,GCP,Cloud & DevOps
+3a089c033e8ac532,Go,Language
+3a089c033e8ac532,Grafana / Prometheus,Cloud & DevOps
+3a089c033e8ac532,GraphQL,Web
+3a089c033e8ac532,Java,Language
+3a089c033e8ac532,Kubernetes,Cloud & DevOps
+3a089c033e8ac532,MongoDB,Database
+3a089c033e8ac532,MySQL,Database
+3a089c033e8ac532,Node.js,Web
+3a089c033e8ac532,PostgreSQL,Database
+3a089c033e8ac532,Python,Language
+3a089c033e8ac532,REST APIs,Web
+3a089c033e8ac532,Redis,Database
+3a089c033e8ac532,Ruby,Language
+3a089c033e8ac532,Splunk,Cloud & DevOps
+3a089c033e8ac532,Spring,Web
+3a2bed7e94bfb061,AWS,Cloud & DevOps
+3a2bed7e94bfb061,Angular,Web
+3a2bed7e94bfb061,Ansible,Cloud & DevOps
+3a2bed7e94bfb061,CI/CD,Cloud & DevOps
+3a2bed7e94bfb061,Docker,Cloud & DevOps
+3a2bed7e94bfb061,Go,Language
+3a2bed7e94bfb061,Java,Language
+3a2bed7e94bfb061,Kafka,Data
+3a2bed7e94bfb061,MySQL,Database
+3a2bed7e94bfb061,Networking (TCP/IP),ITSM & Business
+3a2bed7e94bfb061,Python,Language
+3a2bed7e94bfb061,React,Web
+3a2bed7e94bfb061,Redis,Database
+3a2bed7e94bfb061,Shell / Bash,Language
+3a2bed7e94bfb061,Terraform,Cloud & DevOps
+3a2bed7e94bfb061,TypeScript,Language
+3cc4bd1785a0bdb2,C++,Language
+3cc4bd1785a0bdb2,Go,Language
+3cc4bd1785a0bdb2,Rust,Language
+3cc4bd1785a0bdb2,Spark,Data
+3cc4bd1785a0bdb2,dbt,Data
+3cf829a969dc0ff7,AWS,Cloud & DevOps
+3cf829a969dc0ff7,Azure,Cloud & DevOps
+3cf829a969dc0ff7,CI/CD,Cloud & DevOps
+3cf829a969dc0ff7,GCP,Cloud & DevOps
+3cf829a969dc0ff7,Networking (TCP/IP),ITSM & Business
+3cf829a969dc0ff7,PowerShell,Language
+3cf829a969dc0ff7,Python,Language
+3cf829a969dc0ff7,REST APIs,Web
+3cf829a969dc0ff7,Splunk,Cloud & DevOps
+3d28739b82c1e137,C++,Language
+3d28739b82c1e137,Hadoop,Data
+3d28739b82c1e137,Java,Language
+3d28739b82c1e137,Python,Language
+3d28739b82c1e137,Scala,Language
+3d28739b82c1e137,Snowflake,Data
+3d28739b82c1e137,Spark,Data
+3da6a36c0edcbc4f,AWS,Cloud & DevOps
+3da6a36c0edcbc4f,Azure,Cloud & DevOps
+3da6a36c0edcbc4f,GCP,Cloud & DevOps
+3da6a36c0edcbc4f,LLM / GenAI,AI
+3da6a36c0edcbc4f,Machine Learning,AI
+3dfa035d0fe3c60c,Linux,Cloud & DevOps
+3dffbc0b7e3ec0ab,AWS,Cloud & DevOps
+3dffbc0b7e3ec0ab,Azure,Cloud & DevOps
+3dffbc0b7e3ec0ab,Databricks,Data
+3dffbc0b7e3ec0ab,GCP,Cloud & DevOps
+3dffbc0b7e3ec0ab,LLM / GenAI,AI
+3dffbc0b7e3ec0ab,Machine Learning,AI
+3dffbc0b7e3ec0ab,Pandas,Data
+3dffbc0b7e3ec0ab,PyTorch / TensorFlow,AI
+3dffbc0b7e3ec0ab,Python,Language
+3ee24f6c73d99492,AWS,Cloud & DevOps
+3ee24f6c73d99492,Airflow,Data
+3ee24f6c73d99492,CI/CD,Cloud & DevOps
+3ee24f6c73d99492,Databricks,Data
+3ee24f6c73d99492,GitLab,Cloud & DevOps
+3ee24f6c73d99492,Kubernetes,Cloud & DevOps
+3ee24f6c73d99492,LLM / GenAI,AI
+3ee24f6c73d99492,Machine Learning,AI
+3ee24f6c73d99492,Snowflake,Data
+3ee24f6c73d99492,Terraform,Cloud & DevOps
+3ee24f6c73d99492,dbt,Data
+3f18711155ad332f,Machine Learning,AI
+3f18711155ad332f,PyTorch / TensorFlow,AI
+3f18711155ad332f,Python,Language
+3f18711155ad332f,Spark,Data
+3f4dfce84cbef6cc,AWS,Cloud & DevOps
+3f4dfce84cbef6cc,Airflow,Data
+3f4dfce84cbef6cc,CI/CD,Cloud & DevOps
+3f4dfce84cbef6cc,Databricks,Data
+3f4dfce84cbef6cc,Git,Cloud & DevOps
+3f4dfce84cbef6cc,Java,Language
+3f4dfce84cbef6cc,Jenkins,Cloud & DevOps
+3f4dfce84cbef6cc,Kafka,Data
+3f4dfce84cbef6cc,Python,Language
+3f4dfce84cbef6cc,SQL,Data
+3f4dfce84cbef6cc,Scala,Language
+3f4dfce84cbef6cc,Spark,Data
+40871c94bddb2e70,AWS,Cloud & DevOps
+40871c94bddb2e70,Ansible,Cloud & DevOps
+40871c94bddb2e70,CI/CD,Cloud & DevOps
+40871c94bddb2e70,GCP,Cloud & DevOps
+40871c94bddb2e70,Go,Language
+40871c94bddb2e70,Grafana / Prometheus,Cloud & DevOps
+40871c94bddb2e70,Jenkins,Cloud & DevOps
+40871c94bddb2e70,Kubernetes,Cloud & DevOps
+40871c94bddb2e70,Networking (TCP/IP),ITSM & Business
+40871c94bddb2e70,Python,Language
+40871c94bddb2e70,Shell / Bash,Language
+40871c94bddb2e70,Terraform,Cloud & DevOps
+40e30980ec2525ed,AWS,Cloud & DevOps
+40e30980ec2525ed,Android,Mobile
+40e30980ec2525ed,Azure,Cloud & DevOps
+40e30980ec2525ed,Docker,Cloud & DevOps
+40e30980ec2525ed,GCP,Cloud & DevOps
+40e30980ec2525ed,Java,Language
+40e30980ec2525ed,Kafka,Data
+40e30980ec2525ed,Kotlin,Language
+40e30980ec2525ed,LLM / GenAI,AI
+40e30980ec2525ed,REST APIs,Web
+40e30980ec2525ed,SQL,Data
+40e30980ec2525ed,Salesforce,ITSM & Business
+40e30980ec2525ed,Spring,Web
+415313c331bd2d66,AWS,Cloud & DevOps
+415313c331bd2d66,Databricks,Data
+415313c331bd2d66,LLM / GenAI,AI
+426c4ec8420c5c91,C++,Language
+426c4ec8420c5c91,Python,Language
+4575ffb849e1a3e5,LLM / GenAI,AI
+4575ffb849e1a3e5,PowerShell,Language
+4575ffb849e1a3e5,Python,Language
+4575ffb849e1a3e5,Shell / Bash,Language
+46732b78799b9dfb,CI/CD,Cloud & DevOps
+46732b78799b9dfb,Git,Cloud & DevOps
+46732b78799b9dfb,Salesforce,ITSM & Business
+46aca5b4d6959b4f,Machine Learning,AI
+46b3cd5c0aa82bcc,AWS,Cloud & DevOps
+46b3cd5c0aa82bcc,CI/CD,Cloud & DevOps
+46b3cd5c0aa82bcc,Docker,Cloud & DevOps
+46b3cd5c0aa82bcc,GCP,Cloud & DevOps
+46b3cd5c0aa82bcc,Go,Language
+46b3cd5c0aa82bcc,Java,Language
+46b3cd5c0aa82bcc,Kubernetes,Cloud & DevOps
+46b3cd5c0aa82bcc,Linux,Cloud & DevOps
+46b3cd5c0aa82bcc,MongoDB,Database
+46b3cd5c0aa82bcc,MySQL,Database
+46b3cd5c0aa82bcc,Python,Language
+46b3cd5c0aa82bcc,Terraform,Cloud & DevOps
+46c96594d8869810,AWS,Cloud & DevOps
+46c96594d8869810,Airflow,Data
+46c96594d8869810,CI/CD,Cloud & DevOps
+46c96594d8869810,Databricks,Data
+46c96594d8869810,Kubernetes,Cloud & DevOps
+46c96594d8869810,LLM / GenAI,AI
+46c96594d8869810,Snowflake,Data
+46c96594d8869810,Terraform,Cloud & DevOps
+46c96594d8869810,dbt,Data
+474f443d4b0e5fc0,AWS,Cloud & DevOps
+474f443d4b0e5fc0,Azure,Cloud & DevOps
+474f443d4b0e5fc0,GCP,Cloud & DevOps
+474f443d4b0e5fc0,Go,Language
+474f443d4b0e5fc0,Kubernetes,Cloud & DevOps
+474f443d4b0e5fc0,MongoDB,Database
+474f443d4b0e5fc0,MySQL,Database
+474f443d4b0e5fc0,Python,Language
+47a664e35ba2eaad,C++,Language
+47a664e35ba2eaad,Linux,Cloud & DevOps
+47a664e35ba2eaad,Python,Language
+47a6fde97a9aa759,AWS,Cloud & DevOps
+47a6fde97a9aa759,Angular,Web
+47a6fde97a9aa759,Ansible,Cloud & DevOps
+47a6fde97a9aa759,CI/CD,Cloud & DevOps
+47a6fde97a9aa759,Docker,Cloud & DevOps
+47a6fde97a9aa759,Go,Language
+47a6fde97a9aa759,Java,Language
+47a6fde97a9aa759,Kafka,Data
+47a6fde97a9aa759,MySQL,Database
+47a6fde97a9aa759,Networking (TCP/IP),ITSM & Business
+47a6fde97a9aa759,Python,Language
+47a6fde97a9aa759,React,Web
+47a6fde97a9aa759,Redis,Database
+47a6fde97a9aa759,Ruby,Language
+47a6fde97a9aa759,Shell / Bash,Language
+47a6fde97a9aa759,Terraform,Cloud & DevOps
+47a6fde97a9aa759,TypeScript,Language
+4841d377ee1b291c,AWS,Cloud & DevOps
+4841d377ee1b291c,Airflow,Data
+4841d377ee1b291c,Azure,Cloud & DevOps
+4841d377ee1b291c,BigQuery,Data
+4841d377ee1b291c,GCP,Cloud & DevOps
+4841d377ee1b291c,Grafana / Prometheus,Cloud & DevOps
+4841d377ee1b291c,Jira,ITSM & Business
+4841d377ee1b291c,Kafka,Data
+4841d377ee1b291c,LLM / GenAI,AI
+4841d377ee1b291c,Looker,Data
+4841d377ee1b291c,Snowflake,Data
+4841d377ee1b291c,Spark,Data
+4845746ff16321c1,AWS,Cloud & DevOps
+4845746ff16321c1,Ansible,Cloud & DevOps
+4845746ff16321c1,Azure,Cloud & DevOps
+4845746ff16321c1,CI/CD,Cloud & DevOps
+4845746ff16321c1,Docker,Cloud & DevOps
+4845746ff16321c1,GCP,Cloud & DevOps
+4845746ff16321c1,Git,Cloud & DevOps
+4845746ff16321c1,Go,Language
+4845746ff16321c1,Grafana / Prometheus,Cloud & DevOps
+4845746ff16321c1,Kubernetes,Cloud & DevOps
+4845746ff16321c1,Python,Language
+4845746ff16321c1,Shell / Bash,Language
+4845746ff16321c1,Terraform,Cloud & DevOps
+48597de1bb8a38f6,BigQuery,Data
+48597de1bb8a38f6,Java,Language
+48597de1bb8a38f6,JavaScript,Language
+48597de1bb8a38f6,Machine Learning,AI
+48597de1bb8a38f6,Python,Language
+48597de1bb8a38f6,Snowflake,Data
+48597de1bb8a38f6,TypeScript,Language
+488d1969b9ddd9ef,AWS,Cloud & DevOps
+488d1969b9ddd9ef,Azure,Cloud & DevOps
+488d1969b9ddd9ef,CI/CD,Cloud & DevOps
+488d1969b9ddd9ef,Databricks,Data
+488d1969b9ddd9ef,Docker,Cloud & DevOps
+488d1969b9ddd9ef,GCP,Cloud & DevOps
+488d1969b9ddd9ef,Kubernetes,Cloud & DevOps
+488d1969b9ddd9ef,Machine Learning,AI
+488d1969b9ddd9ef,Python,Language
+488d1969b9ddd9ef,SQL,Data
+488d1969b9ddd9ef,Terraform,Cloud & DevOps
+489f443e5a943467,AWS,Cloud & DevOps
+489f443e5a943467,CI/CD,Cloud & DevOps
+489f443e5a943467,GCP,Cloud & DevOps
+489f443e5a943467,Java,Language
+489f443e5a943467,Kubernetes,Cloud & DevOps
+489f443e5a943467,Linux,Cloud & DevOps
+489f443e5a943467,Terraform,Cloud & DevOps
+493b9f4174fcfb2f,AWS,Cloud & DevOps
+493b9f4174fcfb2f,Airflow,Data
+493b9f4174fcfb2f,Azure,Cloud & DevOps
+493b9f4174fcfb2f,CI/CD,Cloud & DevOps
+493b9f4174fcfb2f,Databricks,Data
+493b9f4174fcfb2f,Django / Flask,Web
+493b9f4174fcfb2f,Docker,Cloud & DevOps
+493b9f4174fcfb2f,GCP,Cloud & DevOps
+493b9f4174fcfb2f,Git,Cloud & DevOps
+493b9f4174fcfb2f,GitLab,Cloud & DevOps
+493b9f4174fcfb2f,Grafana / Prometheus,Cloud & DevOps
+493b9f4174fcfb2f,Kubernetes,Cloud & DevOps
+493b9f4174fcfb2f,LLM / GenAI,AI
+493b9f4174fcfb2f,Machine Learning,AI
+493b9f4174fcfb2f,PyTorch / TensorFlow,AI
+493b9f4174fcfb2f,Python,Language
+493b9f4174fcfb2f,Terraform,Cloud & DevOps
+495c62253c17aa57,AWS,Cloud & DevOps
+495c62253c17aa57,Azure,Cloud & DevOps
+495c62253c17aa57,CI/CD,Cloud & DevOps
+495c62253c17aa57,Databricks,Data
+495c62253c17aa57,GCP,Cloud & DevOps
+495c62253c17aa57,Machine Learning,AI
+495c62253c17aa57,Networking (TCP/IP),ITSM & Business
+495c62253c17aa57,REST APIs,Web
+495c62253c17aa57,Terraform,Cloud & DevOps
+49aea26d4f1d2165,AWS,Cloud & DevOps
+49aea26d4f1d2165,Azure,Cloud & DevOps
+49aea26d4f1d2165,SQL,Data
+49cb60ec42309fce,BigQuery,Data
+49cb60ec42309fce,Excel,Data
+49cb60ec42309fce,Pandas,Data
+49cb60ec42309fce,Power BI,Data
+49cb60ec42309fce,Python,Language
+49cb60ec42309fce,SQL,Data
+49cb60ec42309fce,Snowflake,Data
+49cb60ec42309fce,Tableau,Data
+49f4fdfd5a638703,AWS,Cloud & DevOps
+49f4fdfd5a638703,GCP,Cloud & DevOps
+49f4fdfd5a638703,LLM / GenAI,AI
+49f4fdfd5a638703,Salesforce,ITSM & Business
+4aeca1bfd6454206,BigQuery,Data
+4aeca1bfd6454206,Excel,Data
+4aeca1bfd6454206,Looker,Data
+4aeca1bfd6454206,Python,Language
+4aeca1bfd6454206,SQL,Data
+4bd05bae714fae31,HTML/CSS,Web
+4bd05bae714fae31,JavaScript,Language
+4bd05bae714fae31,LLM / GenAI,AI
+4bd05bae714fae31,REST APIs,Web
+4bd05bae714fae31,React,Web
+4bd05bae714fae31,TypeScript,Language
+4c19759d1e85f614,Excel,Data
+4c19759d1e85f614,LLM / GenAI,AI
+4c19759d1e85f614,Looker,Data
+4c19759d1e85f614,Machine Learning,AI
+4c19759d1e85f614,MySQL,Database
+4c19759d1e85f614,Python,Language
+4c4ce56fb2457f99,AWS,Cloud & DevOps
+4c4ce56fb2457f99,Azure,Cloud & DevOps
+4c4ce56fb2457f99,CI/CD,Cloud & DevOps
+4c4ce56fb2457f99,Docker,Cloud & DevOps
+4c4ce56fb2457f99,GCP,Cloud & DevOps
+4c4ce56fb2457f99,Java,Language
+4c4ce56fb2457f99,Jenkins,Cloud & DevOps
+4c4ce56fb2457f99,Kubernetes,Cloud & DevOps
+4c4ce56fb2457f99,LLM / GenAI,AI
+4c4ce56fb2457f99,Terraform,Cloud & DevOps
+4c89baa2e3ce2cc3,AWS,Cloud & DevOps
+4c89baa2e3ce2cc3,Azure,Cloud & DevOps
+4c89baa2e3ce2cc3,CI/CD,Cloud & DevOps
+4c89baa2e3ce2cc3,GCP,Cloud & DevOps
+4c89baa2e3ce2cc3,Kubernetes,Cloud & DevOps
+4d9a30f9a3d4341f,AWS,Cloud & DevOps
+4d9a30f9a3d4341f,Ansible,Cloud & DevOps
+4d9a30f9a3d4341f,Azure,Cloud & DevOps
+4d9a30f9a3d4341f,CI/CD,Cloud & DevOps
+4d9a30f9a3d4341f,Go,Language
+4d9a30f9a3d4341f,GraphQL,Web
+4d9a30f9a3d4341f,Java,Language
+4d9a30f9a3d4341f,LLM / GenAI,AI
+4d9a30f9a3d4341f,Machine Learning,AI
+4d9a30f9a3d4341f,Okta,ITSM & Business
+4d9a30f9a3d4341f,PostgreSQL,Database
+4d9a30f9a3d4341f,Python,Language
+4d9a30f9a3d4341f,Redis,Database
+4d9a30f9a3d4341f,SQL,Data
+4d9a30f9a3d4341f,Terraform,Cloud & DevOps
+4dcc8eb94caf357b,AWS,Cloud & DevOps
+4dcc8eb94caf357b,Azure,Cloud & DevOps
+4dcc8eb94caf357b,Docker,Cloud & DevOps
+4dcc8eb94caf357b,GCP,Cloud & DevOps
+4dcc8eb94caf357b,Kubernetes,Cloud & DevOps
+4dcc8eb94caf357b,LLM / GenAI,AI
+4dcc8eb94caf357b,Machine Learning,AI
+4dcc8eb94caf357b,PyTorch / TensorFlow,AI
+4dcc8eb94caf357b,Python,Language
+4e18625451b496b3,Docker,Cloud & DevOps
+4e18625451b496b3,JavaScript,Language
+4e18625451b496b3,Kubernetes,Cloud & DevOps
+4e18625451b496b3,Node.js,Web
+4e18625451b496b3,PostgreSQL,Database
+4e18625451b496b3,React,Web
+4e18625451b496b3,TypeScript,Language
+4ecab9b1c3b914fb,C++,Language
+4ecab9b1c3b914fb,Go,Language
+4ecab9b1c3b914fb,Java,Language
+4ecab9b1c3b914fb,LLM / GenAI,AI
+4ecab9b1c3b914fb,Python,Language
+4ecab9b1c3b914fb,Scala,Language
+4f040cf6cc698780,AWS,Cloud & DevOps
+4f040cf6cc698780,LLM / GenAI,AI
+4f040cf6cc698780,Machine Learning,AI
+4f040cf6cc698780,Node.js,Web
+4f040cf6cc698780,Pandas,Data
+4f040cf6cc698780,Python,Language
+4f040cf6cc698780,REST APIs,Web
+4f040cf6cc698780,React,Web
+4f040cf6cc698780,Terraform,Cloud & DevOps
+4f040cf6cc698780,TypeScript,Language
+4f2d664863b1b1b3,AWS,Cloud & DevOps
+4f2d664863b1b1b3,CI/CD,Cloud & DevOps
+4f2d664863b1b1b3,GCP,Cloud & DevOps
+4f2d664863b1b1b3,Go,Language
+4f2d664863b1b1b3,Kubernetes,Cloud & DevOps
+4f2d664863b1b1b3,Linux,Cloud & DevOps
+4f2d664863b1b1b3,Python,Language
+4f2d664863b1b1b3,Ruby,Language
+4f2d664863b1b1b3,Splunk,Cloud & DevOps
+4f2d664863b1b1b3,Terraform,Cloud & DevOps
+4f6972dd3c6ad391,AWS,Cloud & DevOps
+4f6972dd3c6ad391,Datadog,Cloud & DevOps
+4f6972dd3c6ad391,JavaScript,Language
+4f6972dd3c6ad391,LLM / GenAI,AI
+4f6972dd3c6ad391,Node.js,Web
+4f6972dd3c6ad391,Python,Language
+4f6972dd3c6ad391,REST APIs,Web
+4f6972dd3c6ad391,TypeScript,Language
+4f77dee3e6abb245,AWS,Cloud & DevOps
+4f77dee3e6abb245,Azure,Cloud & DevOps
+4f77dee3e6abb245,CI/CD,Cloud & DevOps
+4f77dee3e6abb245,Docker,Cloud & DevOps
+4f77dee3e6abb245,GCP,Cloud & DevOps
+4f77dee3e6abb245,GitLab,Cloud & DevOps
+4f77dee3e6abb245,Go,Language
+4f77dee3e6abb245,Java,Language
+4f77dee3e6abb245,Kubernetes,Cloud & DevOps
+4f77dee3e6abb245,Python,Language
+4f77dee3e6abb245,REST APIs,Web
+4f77dee3e6abb245,Rust,Language
+4fc515a76cde712e,C++,Language
+4fc515a76cde712e,LLM / GenAI,AI
+4fc515a76cde712e,Linux,Cloud & DevOps
+4fc515a76cde712e,Machine Learning,AI
+4fc515a76cde712e,Python,Language
+4fe0afbe535135d1,Databricks,Data
+4fe0afbe535135d1,Snowflake,Data
+4fe0afbe535135d1,dbt,Data
+4fe629f63e7102a9,BigQuery,Data
+4fe629f63e7102a9,Looker,Data
+4fe629f63e7102a9,Python,Language
+4fe629f63e7102a9,SQL,Data
+4fe629f63e7102a9,Snowflake,Data
+5165656874a51121,LLM / GenAI,AI
+5165656874a51121,Machine Learning,AI
+5165656874a51121,Networking (TCP/IP),ITSM & Business
+5165656874a51121,Python,Language
+5165656874a51121,Ruby,Language
+522c1d20e1a7b498,Go,Language
+522c1d20e1a7b498,Java,Language
+52efd42b648dc32b,LLM / GenAI,AI
+5319e54c2f628162,AWS,Cloud & DevOps
+5319e54c2f628162,CI/CD,Cloud & DevOps
+5319e54c2f628162,GCP,Cloud & DevOps
+5319e54c2f628162,Java,Language
+5319e54c2f628162,Kafka,Data
+5319e54c2f628162,Kubernetes,Cloud & DevOps
+5319e54c2f628162,MongoDB,Database
+5319e54c2f628162,MySQL,Database
+5319e54c2f628162,PostgreSQL,Database
+5319e54c2f628162,Python,Language
+5319e54c2f628162,Redis,Database
+5319e54c2f628162,Terraform,Cloud & DevOps
+536d3b00cfd12615,Salesforce,ITSM & Business
+5563b2dbeba5c7d2,Django / Flask,Web
+5563b2dbeba5c7d2,GCP,Cloud & DevOps
+5563b2dbeba5c7d2,Machine Learning,AI
+5563b2dbeba5c7d2,PostgreSQL,Database
+5563b2dbeba5c7d2,Redis,Database
+55c4c4a947a1a4ae,C#,Language
+55c4c4a947a1a4ae,Java,Language
+55c4c4a947a1a4ae,JavaScript,Language
+55c4c4a947a1a4ae,Node.js,Web
+55c4c4a947a1a4ae,Python,Language
+55c4c4a947a1a4ae,REST APIs,Web
+55c4c4a947a1a4ae,React,Web
+55c4c4a947a1a4ae,SQL,Data
+56673794db0d10fc,AWS,Cloud & DevOps
+56673794db0d10fc,Azure,Cloud & DevOps
+56673794db0d10fc,CI/CD,Cloud & DevOps
+56673794db0d10fc,Databricks,Data
+56673794db0d10fc,Docker,Cloud & DevOps
+56673794db0d10fc,GCP,Cloud & DevOps
+56673794db0d10fc,Kubernetes,Cloud & DevOps
+56673794db0d10fc,Machine Learning,AI
+56673794db0d10fc,Python,Language
+56673794db0d10fc,SQL,Data
+56673794db0d10fc,Terraform,Cloud & DevOps
+56c04df5a2e7a91c,AWS,Cloud & DevOps
+56c04df5a2e7a91c,Airflow,Data
+56c04df5a2e7a91c,Azure,Cloud & DevOps
+56c04df5a2e7a91c,BigQuery,Data
+56c04df5a2e7a91c,GCP,Cloud & DevOps
+56c04df5a2e7a91c,Jira,ITSM & Business
+56c04df5a2e7a91c,Kafka,Data
+56c04df5a2e7a91c,MySQL,Database
+56c04df5a2e7a91c,PostgreSQL,Database
+56c04df5a2e7a91c,SQL,Data
+56c04df5a2e7a91c,Salesforce,ITSM & Business
+56c04df5a2e7a91c,Snowflake,Data
+56c04df5a2e7a91c,dbt,Data
+56d0751e2d687dfc,CI/CD,Cloud & DevOps
+56d0751e2d687dfc,JavaScript,Language
+56d0751e2d687dfc,REST APIs,Web
+56d0751e2d687dfc,SQL,Data
+56d0751e2d687dfc,Salesforce,ITSM & Business
+56f8927b7182b2a5,AWS,Cloud & DevOps
+56f8927b7182b2a5,Ansible,Cloud & DevOps
+56f8927b7182b2a5,CI/CD,Cloud & DevOps
+56f8927b7182b2a5,GCP,Cloud & DevOps
+56f8927b7182b2a5,GitLab,Cloud & DevOps
+56f8927b7182b2a5,Go,Language
+56f8927b7182b2a5,Grafana / Prometheus,Cloud & DevOps
+56f8927b7182b2a5,Kubernetes,Cloud & DevOps
+56f8927b7182b2a5,Linux,Cloud & DevOps
+56f8927b7182b2a5,MySQL,Database
+56f8927b7182b2a5,Networking (TCP/IP),ITSM & Business
+56f8927b7182b2a5,PostgreSQL,Database
+56f8927b7182b2a5,Python,Language
+56f8927b7182b2a5,Redis,Database
+56f8927b7182b2a5,SQL,Data
+56f8927b7182b2a5,Terraform,Cloud & DevOps
+573250cbf65c9d9a,AWS,Cloud & DevOps
+573250cbf65c9d9a,Android,Mobile
+573250cbf65c9d9a,Azure,Cloud & DevOps
+573250cbf65c9d9a,GCP,Cloud & DevOps
+573250cbf65c9d9a,Hadoop,Data
+573250cbf65c9d9a,LLM / GenAI,AI
+573250cbf65c9d9a,Machine Learning,AI
+573250cbf65c9d9a,PyTorch / TensorFlow,AI
+573250cbf65c9d9a,Python,Language
+573250cbf65c9d9a,R,Language
+573250cbf65c9d9a,Spark,Data
+573250cbf65c9d9a,iOS,Mobile
+58e879b43860f6ec,AWS,Cloud & DevOps
+58e879b43860f6ec,Android,Mobile
+58e879b43860f6ec,CI/CD,Cloud & DevOps
+58e879b43860f6ec,Git,Cloud & DevOps
+58e879b43860f6ec,Java,Language
+58e879b43860f6ec,Jenkins,Cloud & DevOps
+58e879b43860f6ec,Jira,ITSM & Business
+58e879b43860f6ec,Kotlin,Language
+58e879b43860f6ec,React,Web
+58e879b43860f6ec,Selenium,Testing
+58e879b43860f6ec,Swift,Language
+58e879b43860f6ec,iOS,Mobile
+592f1ccd7d7bceaf,C#,Language
+592f1ccd7d7bceaf,CI/CD,Cloud & DevOps
+592f1ccd7d7bceaf,Docker,Cloud & DevOps
+592f1ccd7d7bceaf,Go,Language
+592f1ccd7d7bceaf,Java,Language
+592f1ccd7d7bceaf,Jira,ITSM & Business
+592f1ccd7d7bceaf,Kubernetes,Cloud & DevOps
+592f1ccd7d7bceaf,Python,Language
+592f1ccd7d7bceaf,Rust,Language
+592f1ccd7d7bceaf,TypeScript,Language
+59aada7b59313e3a,AWS,Cloud & DevOps
+59aada7b59313e3a,Android,Mobile
+59aada7b59313e3a,Azure,Cloud & DevOps
+59aada7b59313e3a,CI/CD,Cloud & DevOps
+59aada7b59313e3a,Docker,Cloud & DevOps
+59aada7b59313e3a,GCP,Cloud & DevOps
+59aada7b59313e3a,Java,Language
+59aada7b59313e3a,Jira,ITSM & Business
+59aada7b59313e3a,Kubernetes,Cloud & DevOps
+59aada7b59313e3a,LLM / GenAI,AI
+59aada7b59313e3a,Linux,Cloud & DevOps
+59aada7b59313e3a,Okta,ITSM & Business
+59aada7b59313e3a,Python,Language
+59aada7b59313e3a,Selenium,Testing
+59aada7b59313e3a,iOS,Mobile
+59c8913e2989213b,CI/CD,Cloud & DevOps
+59c8913e2989213b,Git,Cloud & DevOps
+59c8913e2989213b,Salesforce,ITSM & Business
+59c8f5846388f1c6,REST APIs,Web
+59ce7ffba8925a94,AWS,Cloud & DevOps
+59ce7ffba8925a94,Azure,Cloud & DevOps
+59ce7ffba8925a94,Cassandra,Database
+59ce7ffba8925a94,GCP,Cloud & DevOps
+59ce7ffba8925a94,Hadoop,Data
+59ce7ffba8925a94,Java,Language
+59ce7ffba8925a94,Machine Learning,AI
+59ce7ffba8925a94,Python,Language
+59ce7ffba8925a94,R,Language
+59ce7ffba8925a94,SQL,Data
+59ce7ffba8925a94,Scala,Language
+59ce7ffba8925a94,Spark,Data
+59e1149410fcde92,AWS,Cloud & DevOps
+59e1149410fcde92,Azure,Cloud & DevOps
+59e1149410fcde92,Docker,Cloud & DevOps
+59e1149410fcde92,GCP,Cloud & DevOps
+59e1149410fcde92,Java,Language
+59e1149410fcde92,Kubernetes,Cloud & DevOps
+59e1149410fcde92,LLM / GenAI,AI
+59e1149410fcde92,Machine Learning,AI
+59e1149410fcde92,Scala,Language
+5bf88c85f188840a,AWS,Cloud & DevOps
+5bf88c85f188840a,Azure,Cloud & DevOps
+5bf88c85f188840a,Linux,Cloud & DevOps
+5bf88c85f188840a,MySQL,Database
+5bf88c85f188840a,Networking (TCP/IP),ITSM & Business
+5bf88c85f188840a,PowerShell,Language
+5bf88c85f188840a,Python,Language
+5bf88c85f188840a,SAP,ITSM & Business
+5bf88c85f188840a,Salesforce,ITSM & Business
+5d49b4e524b17fe7,AWS,Cloud & DevOps
+5d49b4e524b17fe7,Azure,Cloud & DevOps
+5d49b4e524b17fe7,Cassandra,Database
+5d49b4e524b17fe7,GCP,Cloud & DevOps
+5d49b4e524b17fe7,Hadoop,Data
+5d49b4e524b17fe7,Java,Language
+5d49b4e524b17fe7,Machine Learning,AI
+5d49b4e524b17fe7,Python,Language
+5d49b4e524b17fe7,R,Language
+5d49b4e524b17fe7,SQL,Data
+5d49b4e524b17fe7,Scala,Language
+5d49b4e524b17fe7,Spark,Data
+5d8d5f575ef1ea85,AWS,Cloud & DevOps
+5d8d5f575ef1ea85,Cassandra,Database
+5d8d5f575ef1ea85,Linux,Cloud & DevOps
+5d8d5f575ef1ea85,Machine Learning,AI
+5d8d5f575ef1ea85,MongoDB,Database
+5d8d5f575ef1ea85,MySQL,Database
+5d8d5f575ef1ea85,PostgreSQL,Database
+5d8d5f575ef1ea85,Shell / Bash,Language
+5dc219b702f34896,Grafana / Prometheus,Cloud & DevOps
+5dc219b702f34896,Linux,Cloud & DevOps
+5dc219b702f34896,PostgreSQL,Database
+5dc219b702f34896,SQL,Data
+5dc219b702f34896,Splunk,Cloud & DevOps
+5df007ac019ccc71,Excel,Data
+5df007ac019ccc71,SQL,Data
+5e6a9a46f22a9a1c,Networking (TCP/IP),ITSM & Business
+5f5434d47404d950,Docker,Cloud & DevOps
+5f5434d47404d950,Kubernetes,Cloud & DevOps
+5f5434d47404d950,LLM / GenAI,AI
+5f5434d47404d950,Machine Learning,AI
+5f5434d47404d950,PyTorch / TensorFlow,AI
+5f5434d47404d950,Python,Language
+5f5434d47404d950,REST APIs,Web
+60127f58046ee9b4,Java,Language
+60127f58046ee9b4,MySQL,Database
+60127f58046ee9b4,PostgreSQL,Database
+60127f58046ee9b4,REST APIs,Web
+60127f58046ee9b4,SQL,Data
+6015b88719baafc2,Go,Language
+6015b88719baafc2,GraphQL,Web
+6015b88719baafc2,JavaScript,Language
+6015b88719baafc2,LLM / GenAI,AI
+6015b88719baafc2,Python,Language
+6015b88719baafc2,REST APIs,Web
+6015b88719baafc2,Ruby,Language
+605022f35b88fe1a,SQL,Data
+60c692d6fdb96f1b,CI/CD,Cloud & DevOps
+60d90b4e0668fda9,CI/CD,Cloud & DevOps
+60d90b4e0668fda9,Go,Language
+60d90b4e0668fda9,Java,Language
+60d90b4e0668fda9,Kubernetes,Cloud & DevOps
+60d90b4e0668fda9,Machine Learning,AI
+60d90b4e0668fda9,PostgreSQL,Database
+60d90b4e0668fda9,Python,Language
+60d90b4e0668fda9,Redis,Database
+611eb1c34d1de58f,AWS,Cloud & DevOps
+611eb1c34d1de58f,Android,Mobile
+611eb1c34d1de58f,Azure,Cloud & DevOps
+611eb1c34d1de58f,GCP,Cloud & DevOps
+611eb1c34d1de58f,Hadoop,Data
+611eb1c34d1de58f,LLM / GenAI,AI
+611eb1c34d1de58f,Machine Learning,AI
+611eb1c34d1de58f,PyTorch / TensorFlow,AI
+611eb1c34d1de58f,Python,Language
+611eb1c34d1de58f,R,Language
+611eb1c34d1de58f,Spark,Data
+611eb1c34d1de58f,iOS,Mobile
+6185c68f43916f8a,AWS,Cloud & DevOps
+6185c68f43916f8a,CI/CD,Cloud & DevOps
+6185c68f43916f8a,Git,Cloud & DevOps
+6185c68f43916f8a,Java,Language
+6185c68f43916f8a,Jenkins,Cloud & DevOps
+61eaa079f1fa2dbf,AWS,Cloud & DevOps
+61eaa079f1fa2dbf,CI/CD,Cloud & DevOps
+61eaa079f1fa2dbf,Datadog,Cloud & DevOps
+61eaa079f1fa2dbf,Docker,Cloud & DevOps
+61eaa079f1fa2dbf,Grafana / Prometheus,Cloud & DevOps
+61eaa079f1fa2dbf,Hadoop,Data
+61eaa079f1fa2dbf,Java,Language
+61eaa079f1fa2dbf,Kafka,Data
+61eaa079f1fa2dbf,Kubernetes,Cloud & DevOps
+61eaa079f1fa2dbf,LLM / GenAI,AI
+61eaa079f1fa2dbf,Machine Learning,AI
+61eaa079f1fa2dbf,REST APIs,Web
+61eaa079f1fa2dbf,SQL,Data
+61eaa079f1fa2dbf,Scala,Language
+61eaa079f1fa2dbf,Snowflake,Data
+61eaa079f1fa2dbf,Spark,Data
+62527c99d4da597b,AWS,Cloud & DevOps
+62527c99d4da597b,Ansible,Cloud & DevOps
+62527c99d4da597b,CI/CD,Cloud & DevOps
+62527c99d4da597b,Docker,Cloud & DevOps
+62527c99d4da597b,GitLab,Cloud & DevOps
+62527c99d4da597b,Go,Language
+62527c99d4da597b,Grafana / Prometheus,Cloud & DevOps
+62527c99d4da597b,Jenkins,Cloud & DevOps
+62527c99d4da597b,Kubernetes,Cloud & DevOps
+62527c99d4da597b,Python,Language
+62527c99d4da597b,Terraform,Cloud & DevOps
+626a5a1564b60e51,Java,Language
+626a5a1564b60e51,Kafka,Data
+626a5a1564b60e51,MySQL,Database
+626a5a1564b60e51,REST APIs,Web
+626a5a1564b60e51,React,Web
+626a5a1564b60e51,Redis,Database
+626a5a1564b60e51,Spring,Web
+626a5a1564b60e51,TypeScript,Language
+626fa7232071e18c,AWS,Cloud & DevOps
+626fa7232071e18c,Ansible,Cloud & DevOps
+626fa7232071e18c,CI/CD,Cloud & DevOps
+626fa7232071e18c,GCP,Cloud & DevOps
+626fa7232071e18c,MySQL,Database
+626fa7232071e18c,PostgreSQL,Database
+626fa7232071e18c,Python,Language
+626fa7232071e18c,Redis,Database
+626fa7232071e18c,Terraform,Cloud & DevOps
+629d661b7f7efa19,Go,Language
+629d661b7f7efa19,Kubernetes,Cloud & DevOps
+629d661b7f7efa19,LLM / GenAI,AI
+629d661b7f7efa19,Linux,Cloud & DevOps
+629d661b7f7efa19,PostgreSQL,Database
+639d6d6f338dcc2d,Azure,Cloud & DevOps
+639d6d6f338dcc2d,Databricks,Data
+639d6d6f338dcc2d,Docker,Cloud & DevOps
+639d6d6f338dcc2d,Git,Cloud & DevOps
+639d6d6f338dcc2d,MySQL,Database
+639d6d6f338dcc2d,Node.js,Web
+639d6d6f338dcc2d,Power BI,Data
+639d6d6f338dcc2d,PowerShell,Language
+639d6d6f338dcc2d,Python,Language
+639d6d6f338dcc2d,REST APIs,Web
+639d6d6f338dcc2d,React,Web
+639d6d6f338dcc2d,Snowflake,Data
+639d6d6f338dcc2d,Tableau,Data
+64242e0619e61da0,C#,Language
+64242e0619e61da0,Java,Language
+64242e0619e61da0,LLM / GenAI,AI
+64242e0619e61da0,PostgreSQL,Database
+64242e0619e61da0,Python,Language
+64242e0619e61da0,SQL,Data
+649470c8f7334f6d,CI/CD,Cloud & DevOps
+649470c8f7334f6d,JavaScript,Language
+649470c8f7334f6d,Kubernetes,Cloud & DevOps
+649470c8f7334f6d,Node.js,Web
+649470c8f7334f6d,REST APIs,Web
+649470c8f7334f6d,React,Web
+649470c8f7334f6d,Terraform,Cloud & DevOps
+649470c8f7334f6d,TypeScript,Language
+649b88282b4e891d,Android,Mobile
+649b88282b4e891d,iOS,Mobile
+6533fbd59909460f,Excel,Data
+6533fbd59909460f,Power BI,Data
+6533fbd59909460f,SQL,Data
+6533fbd59909460f,Salesforce,ITSM & Business
+6533fbd59909460f,Tableau,Data
+6626c40b2dcfdb7c,LLM / GenAI,AI
+668cba5712666c79,Azure,Cloud & DevOps
+668cba5712666c79,CI/CD,Cloud & DevOps
+668cba5712666c79,Power BI,Data
+668cba5712666c79,REST APIs,Web
+66a50e1de1ec6e7e,AWS,Cloud & DevOps
+66a50e1de1ec6e7e,Ansible,Cloud & DevOps
+66a50e1de1ec6e7e,Azure,Cloud & DevOps
+66a50e1de1ec6e7e,CI/CD,Cloud & DevOps
+66a50e1de1ec6e7e,GCP,Cloud & DevOps
+66a50e1de1ec6e7e,Go,Language
+66a50e1de1ec6e7e,Kubernetes,Cloud & DevOps
+66a50e1de1ec6e7e,Python,Language
+66a50e1de1ec6e7e,Ruby,Language
+66a50e1de1ec6e7e,Terraform,Cloud & DevOps
+66bf0890704ed664,LLM / GenAI,AI
+66bf0890704ed664,Machine Learning,AI
+66bf0890704ed664,SQL,Data
+6757524c2aa964a3,Python,Language
+6757524c2aa964a3,SQL,Data
+67c81a8731b4b730,AWS,Cloud & DevOps
+67c81a8731b4b730,CI/CD,Cloud & DevOps
+67c81a8731b4b730,Django / Flask,Web
+67c81a8731b4b730,Docker,Cloud & DevOps
+67c81a8731b4b730,GitLab,Cloud & DevOps
+67c81a8731b4b730,LLM / GenAI,AI
+67c81a8731b4b730,Okta,ITSM & Business
+67c81a8731b4b730,PostgreSQL,Database
+67c81a8731b4b730,Python,Language
+67c81a8731b4b730,React,Web
+67c81a8731b4b730,Redis,Database
+67c81a8731b4b730,SQL,Data
+67c81a8731b4b730,Snowflake,Data
+67c81a8731b4b730,dbt,Data
+67d745532fa7519d,BigQuery,Data
+67d745532fa7519d,Databricks,Data
+67d745532fa7519d,Snowflake,Data
+68933472424cc5b3,AWS,Cloud & DevOps
+68933472424cc5b3,GCP,Cloud & DevOps
+68933472424cc5b3,Java,Language
+68933472424cc5b3,JavaScript,Language
+68933472424cc5b3,REST APIs,Web
+68933472424cc5b3,Splunk,Cloud & DevOps
+68933472424cc5b3,Spring,Web
+689f25d905aeea98,Kubernetes,Cloud & DevOps
+689f25d905aeea98,Linux,Cloud & DevOps
+689f25d905aeea98,MySQL,Database
+689f25d905aeea98,PostgreSQL,Database
+689f25d905aeea98,SQL,Data
+68d52ed41f16a396,AWS,Cloud & DevOps
+68d52ed41f16a396,Airflow,Data
+68d52ed41f16a396,Azure,Cloud & DevOps
+68d52ed41f16a396,BigQuery,Data
+68d52ed41f16a396,Django / Flask,Web
+68d52ed41f16a396,GCP,Cloud & DevOps
+68d52ed41f16a396,Java,Language
+68d52ed41f16a396,Kafka,Data
+68d52ed41f16a396,LLM / GenAI,AI
+68d52ed41f16a396,PostgreSQL,Database
+68d52ed41f16a396,Python,Language
+68d52ed41f16a396,Redis,Database
+68d52ed41f16a396,SQL,Data
+68d52ed41f16a396,Snowflake,Data
+68d52ed41f16a396,Spark,Data
+68d52ed41f16a396,dbt,Data
+68e2339997b3ac22,.NET,Web
+68e2339997b3ac22,C#,Language
+68e2339997b3ac22,Go,Language
+68e2339997b3ac22,Linux,Cloud & DevOps
+68e2339997b3ac22,Redis,Database
+68e2339997b3ac22,Shell / Bash,Language
+6a3068ded850c3e5,AWS,Cloud & DevOps
+6a3068ded850c3e5,Azure,Cloud & DevOps
+6a3068ded850c3e5,GCP,Cloud & DevOps
+6a3068ded850c3e5,GraphQL,Web
+6a3068ded850c3e5,JavaScript,Language
+6a3068ded850c3e5,Machine Learning,AI
+6c4a66875a84deff,C#,Language
+6c4a66875a84deff,C++,Language
+6c4a66875a84deff,Rust,Language
+6d1b9952dbe9b09b,AWS,Cloud & DevOps
+6d1b9952dbe9b09b,Azure,Cloud & DevOps
+6d1b9952dbe9b09b,CI/CD,Cloud & DevOps
+6d1b9952dbe9b09b,Databricks,Data
+6d1b9952dbe9b09b,Docker,Cloud & DevOps
+6d1b9952dbe9b09b,GCP,Cloud & DevOps
+6d1b9952dbe9b09b,Kubernetes,Cloud & DevOps
+6d1b9952dbe9b09b,Machine Learning,AI
+6d1b9952dbe9b09b,Python,Language
+6d1b9952dbe9b09b,SQL,Data
+6d1b9952dbe9b09b,Terraform,Cloud & DevOps
+6dc0e2547c619678,CI/CD,Cloud & DevOps
+6dc0e2547c619678,Salesforce,ITSM & Business
+6e361005a05bbd1a,CI/CD,Cloud & DevOps
+6e361005a05bbd1a,JavaScript,Language
+6e361005a05bbd1a,LLM / GenAI,AI
+6e361005a05bbd1a,Python,Language
+6e361005a05bbd1a,TypeScript,Language
+6e60b203f6486fda,Machine Learning,AI
+6e60b203f6486fda,Python,Language
+6e60b203f6486fda,SQL,Data
+6e60b203f6486fda,Spark,Data
+6ef5facafab8c7ad,BigQuery,Data
+6ef5facafab8c7ad,Excel,Data
+6ef5facafab8c7ad,Python,Language
+6ef5facafab8c7ad,SQL,Data
+6f551d24f963ea9a,AWS,Cloud & DevOps
+6f551d24f963ea9a,Azure,Cloud & DevOps
+6f551d24f963ea9a,CI/CD,Cloud & DevOps
+6f551d24f963ea9a,Databricks,Data
+6f551d24f963ea9a,Docker,Cloud & DevOps
+6f551d24f963ea9a,GCP,Cloud & DevOps
+6f551d24f963ea9a,Kubernetes,Cloud & DevOps
+6f551d24f963ea9a,Machine Learning,AI
+6f551d24f963ea9a,Python,Language
+6f551d24f963ea9a,SQL,Data
+6f551d24f963ea9a,Terraform,Cloud & DevOps
+70322c9c6391c2e0,LLM / GenAI,AI
+7089994213d84e69,AWS,Cloud & DevOps
+7089994213d84e69,Azure,Cloud & DevOps
+7089994213d84e69,CI/CD,Cloud & DevOps
+7089994213d84e69,Datadog,Cloud & DevOps
+7089994213d84e69,GCP,Cloud & DevOps
+7089994213d84e69,Go,Language
+7089994213d84e69,GraphQL,Web
+7089994213d84e69,Jenkins,Cloud & DevOps
+7089994213d84e69,Networking (TCP/IP),ITSM & Business
+7089994213d84e69,Python,Language
+7089994213d84e69,REST APIs,Web
+7089994213d84e69,React,Web
+7089994213d84e69,Salesforce,ITSM & Business
+7089994213d84e69,Shell / Bash,Language
+7089994213d84e69,Splunk,Cloud & DevOps
+7089994213d84e69,Terraform,Cloud & DevOps
+710121b7e168970c,Airflow,Data
+710121b7e168970c,BigQuery,Data
+710121b7e168970c,CI/CD,Cloud & DevOps
+710121b7e168970c,Databricks,Data
+710121b7e168970c,GCP,Cloud & DevOps
+710121b7e168970c,Java,Language
+710121b7e168970c,Kafka,Data
+710121b7e168970c,LLM / GenAI,AI
+710121b7e168970c,Machine Learning,AI
+710121b7e168970c,Python,Language
+710121b7e168970c,SQL,Data
+710121b7e168970c,Scala,Language
+710121b7e168970c,Spark,Data
+714eab83cf30db7f,AWS,Cloud & DevOps
+714eab83cf30db7f,Azure,Cloud & DevOps
+714eab83cf30db7f,Datadog,Cloud & DevOps
+714eab83cf30db7f,Docker,Cloud & DevOps
+714eab83cf30db7f,Java,Language
+714eab83cf30db7f,Kubernetes,Cloud & DevOps
+714eab83cf30db7f,Linux,Cloud & DevOps
+714eab83cf30db7f,Python,Language
+714eab83cf30db7f,SQL,Data
+71bda72fb1173630,AWS,Cloud & DevOps
+71bda72fb1173630,Angular,Web
+71bda72fb1173630,Azure,Cloud & DevOps
+71bda72fb1173630,GCP,Cloud & DevOps
+71bda72fb1173630,Java,Language
+71bda72fb1173630,Machine Learning,AI
+71bda72fb1173630,React,Web
+71bda72fb1173630,Vue,Web
+72a0d6d7a5518cc9,AWS,Cloud & DevOps
+72a0d6d7a5518cc9,CI/CD,Cloud & DevOps
+72a0d6d7a5518cc9,Datadog,Cloud & DevOps
+72a0d6d7a5518cc9,Docker,Cloud & DevOps
+72a0d6d7a5518cc9,Go,Language
+72a0d6d7a5518cc9,Java,Language
+72a0d6d7a5518cc9,JavaScript,Language
+72a0d6d7a5518cc9,Jenkins,Cloud & DevOps
+72a0d6d7a5518cc9,Kafka,Data
+72a0d6d7a5518cc9,Kubernetes,Cloud & DevOps
+72a0d6d7a5518cc9,MySQL,Database
+72a0d6d7a5518cc9,PostgreSQL,Database
+72a0d6d7a5518cc9,REST APIs,Web
+72a0d6d7a5518cc9,React,Web
+72a0d6d7a5518cc9,Redis,Database
+72a0d6d7a5518cc9,Splunk,Cloud & DevOps
+72a0d6d7a5518cc9,Spring,Web
+72a0d6d7a5518cc9,Terraform,Cloud & DevOps
+758cac50ad2cff8d,AWS,Cloud & DevOps
+758cac50ad2cff8d,Azure,Cloud & DevOps
+758cac50ad2cff8d,CI/CD,Cloud & DevOps
+758cac50ad2cff8d,Docker,Cloud & DevOps
+758cac50ad2cff8d,Kubernetes,Cloud & DevOps
+758cac50ad2cff8d,LLM / GenAI,AI
+758cac50ad2cff8d,Linux,Cloud & DevOps
+758cac50ad2cff8d,Looker,Data
+758cac50ad2cff8d,Networking (TCP/IP),ITSM & Business
+758cac50ad2cff8d,Node.js,Web
+758cac50ad2cff8d,Okta,ITSM & Business
+758cac50ad2cff8d,Power BI,Data
+758cac50ad2cff8d,React,Web
+758cac50ad2cff8d,SQL,Data
+758cac50ad2cff8d,Snowflake,Data
+758cac50ad2cff8d,Tableau,Data
+758cac50ad2cff8d,Terraform,Cloud & DevOps
+758cac50ad2cff8d,TypeScript,Language
+758cac50ad2cff8d,dbt,Data
+75c90d8b8851d67e,CI/CD,Cloud & DevOps
+75c90d8b8851d67e,Java,Language
+75c90d8b8851d67e,Machine Learning,AI
+75c90d8b8851d67e,SQL,Data
+75c90d8b8851d67e,Spring,Web
+7728eb1412544ebf,CI/CD,Cloud & DevOps
+7742ac8f47622f3a,C#,Language
+7742ac8f47622f3a,C++,Language
+7742ac8f47622f3a,Java,Language
+7742ac8f47622f3a,Kafka,Data
+7742ac8f47622f3a,Kubernetes,Cloud & DevOps
+7742ac8f47622f3a,LLM / GenAI,AI
+7742ac8f47622f3a,Machine Learning,AI
+7742ac8f47622f3a,Node.js,Web
+7742ac8f47622f3a,Python,Language
+7742ac8f47622f3a,SQL,Data
+774d89db043bb103,AWS,Cloud & DevOps
+774d89db043bb103,Azure,Cloud & DevOps
+774d89db043bb103,GCP,Cloud & DevOps
+774d89db043bb103,Jira,ITSM & Business
+774d89db043bb103,LLM / GenAI,AI
+77f4f508a5ed840f,AWS,Cloud & DevOps
+77f4f508a5ed840f,Datadog,Cloud & DevOps
+77f4f508a5ed840f,LLM / GenAI,AI
+77f4f508a5ed840f,Python,Language
+77f4f508a5ed840f,SQL,Data
+77f4f508a5ed840f,Snowflake,Data
+77f4f508a5ed840f,TypeScript,Language
+799babc711dcbddf,Go,Language
+799babc711dcbddf,LLM / GenAI,AI
+799babc711dcbddf,Linux,Cloud & DevOps
+799babc711dcbddf,Networking (TCP/IP),ITSM & Business
+799babc711dcbddf,Python,Language
+7a20b7016b8b3610,AWS,Cloud & DevOps
+7a20b7016b8b3610,Java,Language
+7a20b7016b8b3610,Linux,Cloud & DevOps
+7a20b7016b8b3610,Machine Learning,AI
+7a20b7016b8b3610,Pandas,Data
+7a20b7016b8b3610,Python,Language
+7a20b7016b8b3610,R,Language
+7a20b7016b8b3610,Spark,Data
+7a698b4c8269a30d,AWS,Cloud & DevOps
+7a698b4c8269a30d,Azure,Cloud & DevOps
+7a698b4c8269a30d,Databricks,Data
+7a698b4c8269a30d,Docker,Cloud & DevOps
+7a698b4c8269a30d,GCP,Cloud & DevOps
+7a698b4c8269a30d,Kafka,Data
+7a698b4c8269a30d,LLM / GenAI,AI
+7a698b4c8269a30d,Linux,Cloud & DevOps
+7a698b4c8269a30d,Okta,ITSM & Business
+7a698b4c8269a30d,Python,Language
+7a698b4c8269a30d,REST APIs,Web
+7a698b4c8269a30d,SAP,ITSM & Business
+7a698b4c8269a30d,SQL,Data
+7a698b4c8269a30d,Salesforce,ITSM & Business
+7a698b4c8269a30d,Snowflake,Data
+7a8e8c9f4a7bfaeb,AWS,Cloud & DevOps
+7a8e8c9f4a7bfaeb,Azure,Cloud & DevOps
+7a8e8c9f4a7bfaeb,CI/CD,Cloud & DevOps
+7a8e8c9f4a7bfaeb,Docker,Cloud & DevOps
+7a8e8c9f4a7bfaeb,GCP,Cloud & DevOps
+7a8e8c9f4a7bfaeb,Git,Cloud & DevOps
+7a8e8c9f4a7bfaeb,Java,Language
+7a8e8c9f4a7bfaeb,Kubernetes,Cloud & DevOps
+7a8e8c9f4a7bfaeb,LLM / GenAI,AI
+7a8e8c9f4a7bfaeb,Python,Language
+7a8e8c9f4a7bfaeb,SQL,Data
+7a8e8c9f4a7bfaeb,Spring,Web
+7a911cf69e97125c,Git,Cloud & DevOps
+7a911cf69e97125c,Kubernetes,Cloud & DevOps
+7a911cf69e97125c,Linux,Cloud & DevOps
+7a911cf69e97125c,Ruby,Language
+7b435e84db41f750,AWS,Cloud & DevOps
+7b435e84db41f750,Azure,Cloud & DevOps
+7b435e84db41f750,Kubernetes,Cloud & DevOps
+7b435e84db41f750,LLM / GenAI,AI
+7b435e84db41f750,Machine Learning,AI
+7be749a47720857c,LLM / GenAI,AI
+7c0fea12bcf99992,AWS,Cloud & DevOps
+7c0fea12bcf99992,Azure,Cloud & DevOps
+7c0fea12bcf99992,Cassandra,Database
+7c0fea12bcf99992,GCP,Cloud & DevOps
+7c0fea12bcf99992,Hadoop,Data
+7c0fea12bcf99992,Java,Language
+7c0fea12bcf99992,Machine Learning,AI
+7c0fea12bcf99992,Python,Language
+7c0fea12bcf99992,R,Language
+7c0fea12bcf99992,SQL,Data
+7c0fea12bcf99992,Scala,Language
+7c0fea12bcf99992,Spark,Data
+7c1788609064b2d1,C++,Language
+7c1788609064b2d1,Rust,Language
+7c9557116413aa52,AWS,Cloud & DevOps
+7c9557116413aa52,Airflow,Data
+7c9557116413aa52,Azure,Cloud & DevOps
+7c9557116413aa52,CI/CD,Cloud & DevOps
+7c9557116413aa52,Databricks,Data
+7c9557116413aa52,Datadog,Cloud & DevOps
+7c9557116413aa52,GitLab,Cloud & DevOps
+7c9557116413aa52,Grafana / Prometheus,Cloud & DevOps
+7c9557116413aa52,Hadoop,Data
+7c9557116413aa52,Kafka,Data
+7c9557116413aa52,Kubernetes,Cloud & DevOps
+7c9557116413aa52,Python,Language
+7c9557116413aa52,SQL,Data
+7c9557116413aa52,Shell / Bash,Language
+7c9557116413aa52,Snowflake,Data
+7c9557116413aa52,Spark,Data
+7c9557116413aa52,Terraform,Cloud & DevOps
+7c9557116413aa52,dbt,Data
+7d0f5c1b422830bd,CI/CD,Cloud & DevOps
+7d0f5c1b422830bd,Go,Language
+7d0f5c1b422830bd,JavaScript,Language
+7d0f5c1b422830bd,LLM / GenAI,AI
+7d0f5c1b422830bd,Python,Language
+7d84cd49b5983082,LLM / GenAI,AI
+7d84cd49b5983082,Machine Learning,AI
+7db4fbc197154a2d,Django / Flask,Web
+7db4fbc197154a2d,Java,Language
+7db4fbc197154a2d,JavaScript,Language
+7db4fbc197154a2d,Machine Learning,AI
+7db4fbc197154a2d,MongoDB,Database
+7db4fbc197154a2d,Node.js,Web
+7db4fbc197154a2d,PostgreSQL,Database
+7db4fbc197154a2d,Python,Language
+7db4fbc197154a2d,React,Web
+7e26275434265418,.NET,Web
+7e26275434265418,C#,Language
+7e26275434265418,Go,Language
+7e26275434265418,Linux,Cloud & DevOps
+7e26275434265418,Redis,Database
+7e26275434265418,Shell / Bash,Language
+7ec7dc0e135c76a6,AWS,Cloud & DevOps
+7ec7dc0e135c76a6,Android,Mobile
+7ec7dc0e135c76a6,CI/CD,Cloud & DevOps
+7ec7dc0e135c76a6,Docker,Cloud & DevOps
+7ec7dc0e135c76a6,GCP,Cloud & DevOps
+7ec7dc0e135c76a6,Git,Cloud & DevOps
+7ec7dc0e135c76a6,Java,Language
+7ec7dc0e135c76a6,Jenkins,Cloud & DevOps
+7ec7dc0e135c76a6,Node.js,Web
+7ec7dc0e135c76a6,Python,Language
+7ec7dc0e135c76a6,React,Web
+7ec7dc0e135c76a6,iOS,Mobile
+7f36f4311b88467b,AWS,Cloud & DevOps
+7f36f4311b88467b,Azure,Cloud & DevOps
+7f36f4311b88467b,CI/CD,Cloud & DevOps
+7f36f4311b88467b,GCP,Cloud & DevOps
+7f36f4311b88467b,JavaScript,Language
+7f36f4311b88467b,Jenkins,Cloud & DevOps
+7f36f4311b88467b,Kubernetes,Cloud & DevOps
+7f36f4311b88467b,LLM / GenAI,AI
+7f36f4311b88467b,Playwright / Cypress,Testing
+7f36f4311b88467b,Python,Language
+7f36f4311b88467b,SQL,Data
+7f36f4311b88467b,Selenium,Testing
+7f36f4311b88467b,TypeScript,Language
+7fb4154c437d17fa,AWS,Cloud & DevOps
+7fb4154c437d17fa,Ansible,Cloud & DevOps
+7fb4154c437d17fa,CI/CD,Cloud & DevOps
+7fb4154c437d17fa,GitLab,Cloud & DevOps
+7fb4154c437d17fa,Grafana / Prometheus,Cloud & DevOps
+7fb4154c437d17fa,Jenkins,Cloud & DevOps
+7fb4154c437d17fa,Kafka,Data
+7fb4154c437d17fa,Kubernetes,Cloud & DevOps
+7fb4154c437d17fa,Redis,Database
+7fb4154c437d17fa,Terraform,Cloud & DevOps
+7fc71dc853cda8d6,Python,Language
+7fc71dc853cda8d6,SQL,Data
+7fcefaf5f98b1e1c,CI/CD,Cloud & DevOps
+7fcefaf5f98b1e1c,GCP,Cloud & DevOps
+7fcefaf5f98b1e1c,Git,Cloud & DevOps
+7fcefaf5f98b1e1c,GitLab,Cloud & DevOps
+7fcefaf5f98b1e1c,Kubernetes,Cloud & DevOps
+7fcefaf5f98b1e1c,Machine Learning,AI
+7fcefaf5f98b1e1c,Python,Language
+7fcefaf5f98b1e1c,Terraform,Cloud & DevOps
+803e9a1e33d020f9,LLM / GenAI,AI
+803e9a1e33d020f9,Linux,Cloud & DevOps
+803e9a1e33d020f9,Machine Learning,AI
+803e9a1e33d020f9,Networking (TCP/IP),ITSM & Business
+8070144523b6e929,AWS,Cloud & DevOps
+8070144523b6e929,Azure,Cloud & DevOps
+8070144523b6e929,GCP,Cloud & DevOps
+8070144523b6e929,Hadoop,Data
+8070144523b6e929,LLM / GenAI,AI
+8070144523b6e929,Machine Learning,AI
+8070144523b6e929,PyTorch / TensorFlow,AI
+8070144523b6e929,Python,Language
+8070144523b6e929,REST APIs,Web
+8070144523b6e929,Spark,Data
+811d1ded413f0700,Python,Language
+811d1ded413f0700,R,Language
+811d1ded413f0700,SQL,Data
+811d1ded413f0700,Tableau,Data
+816147936fdc2fb2,Python,Language
+816147936fdc2fb2,SQL,Data
+81a0b6946c666f7d,Jira,ITSM & Business
+81a0b6946c666f7d,SAP,ITSM & Business
+81a0b6946c666f7d,SQL,Data
+81a0b6946c666f7d,Salesforce,ITSM & Business
+81ed221d32217d68,Java,Language
+81ed221d32217d68,Python,Language
+81ed221d32217d68,REST APIs,Web
+81ed221d32217d68,TypeScript,Language
+82e8a77de2fec6e2,AWS,Cloud & DevOps
+82e8a77de2fec6e2,CI/CD,Cloud & DevOps
+82e8a77de2fec6e2,Java,Language
+82e8a77de2fec6e2,JavaScript,Language
+82e8a77de2fec6e2,LLM / GenAI,AI
+82e8a77de2fec6e2,Machine Learning,AI
+82e8a77de2fec6e2,Python,Language
+82e8a77de2fec6e2,REST APIs,Web
+82e8a77de2fec6e2,Salesforce,ITSM & Business
+830c96b6b485a2f9,AWS,Cloud & DevOps
+830c96b6b485a2f9,GCP,Cloud & DevOps
+830c96b6b485a2f9,Java,Language
+830c96b6b485a2f9,MySQL,Database
+830c96b6b485a2f9,PostgreSQL,Database
+830c96b6b485a2f9,Spring,Web
+8341bef15f94fefd,AWS,Cloud & DevOps
+8341bef15f94fefd,C++,Language
+8341bef15f94fefd,Java,Language
+83642d8f39ec976c,C++,Language
+83642d8f39ec976c,CI/CD,Cloud & DevOps
+83642d8f39ec976c,GitLab,Cloud & DevOps
+83642d8f39ec976c,Go,Language
+83642d8f39ec976c,Jenkins,Cloud & DevOps
+83642d8f39ec976c,Linux,Cloud & DevOps
+83642d8f39ec976c,Python,Language
+83ad9cd49795709a,AWS,Cloud & DevOps
+83ad9cd49795709a,CI/CD,Cloud & DevOps
+83ad9cd49795709a,Go,Language
+83ad9cd49795709a,Grafana / Prometheus,Cloud & DevOps
+83ad9cd49795709a,Kubernetes,Cloud & DevOps
+83ad9cd49795709a,Linux,Cloud & DevOps
+83ad9cd49795709a,Networking (TCP/IP),ITSM & Business
+83ad9cd49795709a,Terraform,Cloud & DevOps
+84554b265ba7019a,AWS,Cloud & DevOps
+84554b265ba7019a,GraphQL,Web
+84554b265ba7019a,Node.js,Web
+84554b265ba7019a,REST APIs,Web
+84554b265ba7019a,React,Web
+8511fbef202fefc0,AWS,Cloud & DevOps
+8511fbef202fefc0,GCP,Cloud & DevOps
+8511fbef202fefc0,Go,Language
+8511fbef202fefc0,Java,Language
+8511fbef202fefc0,Kafka,Data
+8511fbef202fefc0,MySQL,Database
+8511fbef202fefc0,Python,Language
+8511fbef202fefc0,Redis,Database
+85768f1a07a61cba,Go,Language
+85768f1a07a61cba,Java,Language
+85768f1a07a61cba,LLM / GenAI,AI
+85768f1a07a61cba,Machine Learning,AI
+85768f1a07a61cba,PostgreSQL,Database
+85768f1a07a61cba,REST APIs,Web
+85ad0332c5d4a84f,AWS,Cloud & DevOps
+85ad0332c5d4a84f,JavaScript,Language
+85ad0332c5d4a84f,LLM / GenAI,AI
+85ad0332c5d4a84f,Machine Learning,AI
+85ad0332c5d4a84f,REST APIs,Web
+85ad0332c5d4a84f,SQL,Data
+85e180ed9a837f1c,AWS,Cloud & DevOps
+85e180ed9a837f1c,Azure,Cloud & DevOps
+85e180ed9a837f1c,Cassandra,Database
+85e180ed9a837f1c,Docker,Cloud & DevOps
+85e180ed9a837f1c,GCP,Cloud & DevOps
+85e180ed9a837f1c,Go,Language
+85e180ed9a837f1c,Grafana / Prometheus,Cloud & DevOps
+85e180ed9a837f1c,Java,Language
+85e180ed9a837f1c,Kafka,Data
+85e180ed9a837f1c,Kubernetes,Cloud & DevOps
+85e180ed9a837f1c,MongoDB,Database
+85e180ed9a837f1c,MySQL,Database
+85e180ed9a837f1c,PostgreSQL,Database
+85e180ed9a837f1c,Rust,Language
+85e180ed9a837f1c,SQL,Data
+85e6162e5f576f79,Azure,Cloud & DevOps
+85e6162e5f576f79,CI/CD,Cloud & DevOps
+85e6162e5f576f79,Databricks,Data
+85e6162e5f576f79,LLM / GenAI,AI
+85e6162e5f576f79,Machine Learning,AI
+85e6162e5f576f79,Power BI,Data
+85e6162e5f576f79,SQL,Data
+862e54baa0c56f56,Git,Cloud & DevOps
+862e54baa0c56f56,Jira,ITSM & Business
+862e54baa0c56f56,Python,Language
+862e54baa0c56f56,REST APIs,Web
+862e54baa0c56f56,SQL,Data
+862e54baa0c56f56,Terraform,Cloud & DevOps
+872710873aafb176,C++,Language
+872710873aafb176,Jira,ITSM & Business
+872710873aafb176,Linux,Cloud & DevOps
+872710873aafb176,Python,Language
+872710873aafb176,SQL,Data
+872710873aafb176,Shell / Bash,Language
+875aabe946d9a14a,C++,Language
+875aabe946d9a14a,Git,Cloud & DevOps
+875aabe946d9a14a,Linux,Cloud & DevOps
+87b839e341086f59,AWS,Cloud & DevOps
+87b839e341086f59,Azure,Cloud & DevOps
+87b839e341086f59,CI/CD,Cloud & DevOps
+87b839e341086f59,Docker,Cloud & DevOps
+87b839e341086f59,GCP,Cloud & DevOps
+87b839e341086f59,LLM / GenAI,AI
+87b839e341086f59,Machine Learning,AI
+87b839e341086f59,PyTorch / TensorFlow,AI
+87b839e341086f59,Python,Language
+87b839e341086f59,REST APIs,Web
+87b839e341086f59,Scala,Language
+88857590d4d446c6,AWS,Cloud & DevOps
+88857590d4d446c6,Azure,Cloud & DevOps
+88857590d4d446c6,CI/CD,Cloud & DevOps
+88857590d4d446c6,GCP,Cloud & DevOps
+88857590d4d446c6,Go,Language
+88857590d4d446c6,Kubernetes,Cloud & DevOps
+88857590d4d446c6,LLM / GenAI,AI
+88857590d4d446c6,Linux,Cloud & DevOps
+88857590d4d446c6,Python,Language
+88857590d4d446c6,Terraform,Cloud & DevOps
+88fa3395401a303d,CI/CD,Cloud & DevOps
+88fa3395401a303d,JavaScript,Language
+88fa3395401a303d,Salesforce,ITSM & Business
+899cd4d76a301514,Airflow,Data
+899cd4d76a301514,Docker,Cloud & DevOps
+899cd4d76a301514,Elasticsearch,Database
+899cd4d76a301514,Java,Language
+899cd4d76a301514,Kafka,Data
+899cd4d76a301514,Kubernetes,Cloud & DevOps
+899cd4d76a301514,Looker,Data
+899cd4d76a301514,Machine Learning,AI
+899cd4d76a301514,MySQL,Database
+899cd4d76a301514,Power BI,Data
+899cd4d76a301514,Python,Language
+899cd4d76a301514,Redis,Database
+899cd4d76a301514,SQL,Data
+899cd4d76a301514,Scala,Language
+899cd4d76a301514,Spark,Data
+899cd4d76a301514,Spring,Web
+899cd4d76a301514,Tableau,Data
+899cd4d76a301514,Terraform,Cloud & DevOps
+899cd4d76a301514,dbt,Data
+89fea146efa93032,AWS,Cloud & DevOps
+89fea146efa93032,Azure,Cloud & DevOps
+89fea146efa93032,Cassandra,Database
+89fea146efa93032,GCP,Cloud & DevOps
+89fea146efa93032,Hadoop,Data
+89fea146efa93032,Java,Language
+89fea146efa93032,Machine Learning,AI
+89fea146efa93032,Python,Language
+89fea146efa93032,R,Language
+89fea146efa93032,SQL,Data
+89fea146efa93032,Scala,Language
+89fea146efa93032,Spark,Data
+8a1817ebb58066df,CI/CD,Cloud & DevOps
+8a1817ebb58066df,Swift,Language
+8a1817ebb58066df,iOS,Mobile
+8a1dd3f654c67544,Go,Language
+8a1dd3f654c67544,Python,Language
+8a1dd3f654c67544,Ruby,Language
+8a1dd3f654c67544,Rust,Language
+8a1dd3f654c67544,Scala,Language
+8a7265ffd813a44b,Java,Language
+8a7265ffd813a44b,Python,Language
+8a7265ffd813a44b,REST APIs,Web
+8a95c559451050b4,AWS,Cloud & DevOps
+8a95c559451050b4,Azure,Cloud & DevOps
+8a95c559451050b4,GCP,Cloud & DevOps
+8ac6002c4620d87b,Go,Language
+8ac6002c4620d87b,Linux,Cloud & DevOps
+8ac6002c4620d87b,Networking (TCP/IP),ITSM & Business
+8ac6002c4620d87b,Python,Language
+8af35142d3ed96f7,AWS,Cloud & DevOps
+8af35142d3ed96f7,Azure,Cloud & DevOps
+8af35142d3ed96f7,Docker,Cloud & DevOps
+8af35142d3ed96f7,GCP,Cloud & DevOps
+8af35142d3ed96f7,Go,Language
+8af35142d3ed96f7,Java,Language
+8af35142d3ed96f7,JavaScript,Language
+8af35142d3ed96f7,Kubernetes,Cloud & DevOps
+8af35142d3ed96f7,Python,Language
+8af35142d3ed96f7,React,Web
+8b2a9042661f23ca,AWS,Cloud & DevOps
+8b2a9042661f23ca,Ansible,Cloud & DevOps
+8b2a9042661f23ca,Azure,Cloud & DevOps
+8b2a9042661f23ca,GCP,Cloud & DevOps
+8b2a9042661f23ca,Java,Language
+8b2a9042661f23ca,Kubernetes,Cloud & DevOps
+8b2a9042661f23ca,Linux,Cloud & DevOps
+8b2a9042661f23ca,PostgreSQL,Database
+8b2a9042661f23ca,Python,Language
+8b2a9042661f23ca,Shell / Bash,Language
+8b2a9042661f23ca,Terraform,Cloud & DevOps
+8be2013017954363,LLM / GenAI,AI
+8be2013017954363,Python,Language
+8c07bf92fe1854b8,CI/CD,Cloud & DevOps
+8c07bf92fe1854b8,Kafka,Data
+8c07bf92fe1854b8,Python,Language
+8c07bf92fe1854b8,REST APIs,Web
+8c07bf92fe1854b8,Ruby,Language
+8c07bf92fe1854b8,Salesforce,ITSM & Business
+8d02b3d1e7fa4109,AWS,Cloud & DevOps
+8d02b3d1e7fa4109,Angular,Web
+8d02b3d1e7fa4109,Azure,Cloud & DevOps
+8d02b3d1e7fa4109,GCP,Cloud & DevOps
+8d02b3d1e7fa4109,Java,Language
+8d02b3d1e7fa4109,Machine Learning,AI
+8d02b3d1e7fa4109,React,Web
+8d02b3d1e7fa4109,Vue,Web
+8d3f6a92eb3a9931,REST APIs,Web
+8d3f6a92eb3a9931,Salesforce,ITSM & Business
+8d43f5b4f9941408,AWS,Cloud & DevOps
+8d43f5b4f9941408,GCP,Cloud & DevOps
+8d43f5b4f9941408,Hadoop,Data
+8d43f5b4f9941408,Kafka,Data
+8d43f5b4f9941408,LLM / GenAI,AI
+8d43f5b4f9941408,Python,Language
+8d43f5b4f9941408,Scala,Language
+8d43f5b4f9941408,Spark,Data
+8eae5e566b32fae0,AWS,Cloud & DevOps
+8eae5e566b32fae0,Azure,Cloud & DevOps
+8eae5e566b32fae0,GCP,Cloud & DevOps
+8eae5e566b32fae0,Python,Language
+8eae5e566b32fae0,SAP,ITSM & Business
+8eae5e566b32fae0,SQL,Data
+8eae5e566b32fae0,Salesforce,ITSM & Business
+8eae5e566b32fae0,ServiceNow,ITSM & Business
+8eb4bf570409a03e,AWS,Cloud & DevOps
+8eb4bf570409a03e,Azure,Cloud & DevOps
+8eb4bf570409a03e,GCP,Cloud & DevOps
+8eb4bf570409a03e,ITIL,ITSM & Business
+8eb4bf570409a03e,JavaScript,Language
+8eb4bf570409a03e,Jira,ITSM & Business
+8eb4bf570409a03e,Machine Learning,AI
+8eb4bf570409a03e,Python,Language
+8eb4bf570409a03e,REST APIs,Web
+8eb4bf570409a03e,SQL,Data
+8eb4bf570409a03e,Salesforce,ITSM & Business
+8eb4bf570409a03e,ServiceNow,ITSM & Business
+8eb4bf570409a03e,Terraform,Cloud & DevOps
+8ecbb37b8d8bebc1,C#,Language
+8ecbb37b8d8bebc1,C++,Language
+8ecbb37b8d8bebc1,Java,Language
+8ecbb37b8d8bebc1,Kafka,Data
+8ecbb37b8d8bebc1,Kubernetes,Cloud & DevOps
+8ecbb37b8d8bebc1,LLM / GenAI,AI
+8ecbb37b8d8bebc1,Machine Learning,AI
+8ecbb37b8d8bebc1,Node.js,Web
+8ecbb37b8d8bebc1,Python,Language
+8ecbb37b8d8bebc1,SQL,Data
+8ed77c4429788ed9,AWS,Cloud & DevOps
+8ed77c4429788ed9,Airflow,Data
+8ed77c4429788ed9,CI/CD,Cloud & DevOps
+8ed77c4429788ed9,Databricks,Data
+8ed77c4429788ed9,Docker,Cloud & DevOps
+8ed77c4429788ed9,GCP,Cloud & DevOps
+8ed77c4429788ed9,Git,Cloud & DevOps
+8ed77c4429788ed9,Kubernetes,Cloud & DevOps
+8ed77c4429788ed9,LLM / GenAI,AI
+8ed77c4429788ed9,Python,Language
+8ed77c4429788ed9,SQL,Data
+8ed77c4429788ed9,Snowflake,Data
+8ed77c4429788ed9,Spark,Data
+8ed77c4429788ed9,Terraform,Cloud & DevOps
+9030e634995c997d,AWS,Cloud & DevOps
+9030e634995c997d,Angular,Web
+9030e634995c997d,GCP,Cloud & DevOps
+9030e634995c997d,Go,Language
+9030e634995c997d,Java,Language
+9030e634995c997d,JavaScript,Language
+9030e634995c997d,Jira,ITSM & Business
+9030e634995c997d,REST APIs,Web
+9030e634995c997d,React,Web
+903d59885e0aaf65,AWS,Cloud & DevOps
+903d59885e0aaf65,Azure,Cloud & DevOps
+903d59885e0aaf65,GCP,Cloud & DevOps
+903d59885e0aaf65,Java,Language
+903d59885e0aaf65,LLM / GenAI,AI
+903d59885e0aaf65,Machine Learning,AI
+903d59885e0aaf65,Python,Language
+903d59885e0aaf65,SQL,Data
+903d59885e0aaf65,Scala,Language
+903d59885e0aaf65,Spark,Data
+90a813c41d129d02,AWS,Cloud & DevOps
+90a813c41d129d02,Java,Language
+90a813c41d129d02,Kafka,Data
+90a813c41d129d02,MySQL,Database
+90a813c41d129d02,REST APIs,Web
+90a813c41d129d02,React,Web
+90a813c41d129d02,Redis,Database
+90a813c41d129d02,Salesforce,ITSM & Business
+90a813c41d129d02,ServiceNow,ITSM & Business
+90a813c41d129d02,Spring,Web
+913e2204c9b9f432,AWS,Cloud & DevOps
+913e2204c9b9f432,Elasticsearch,Database
+913e2204c9b9f432,Java,Language
+913e2204c9b9f432,Machine Learning,AI
+913e2204c9b9f432,MySQL,Database
+91fa0395407a1087,AWS,Cloud & DevOps
+91fa0395407a1087,Azure,Cloud & DevOps
+91fa0395407a1087,Cassandra,Database
+91fa0395407a1087,GCP,Cloud & DevOps
+91fa0395407a1087,Hadoop,Data
+91fa0395407a1087,Java,Language
+91fa0395407a1087,Machine Learning,AI
+91fa0395407a1087,Python,Language
+91fa0395407a1087,R,Language
+91fa0395407a1087,SQL,Data
+91fa0395407a1087,Scala,Language
+91fa0395407a1087,Spark,Data
+9228dd74430fb1cc,Kafka,Data
+9228dd74430fb1cc,LLM / GenAI,AI
+9228dd74430fb1cc,Machine Learning,AI
+9228dd74430fb1cc,Snowflake,Data
+9228dd74430fb1cc,Spark,Data
+924cfe16fa1f5e8b,CI/CD,Cloud & DevOps
+924cfe16fa1f5e8b,Salesforce,ITSM & Business
+92eb34214ae18790,AWS,Cloud & DevOps
+92eb34214ae18790,Ansible,Cloud & DevOps
+92eb34214ae18790,Azure,Cloud & DevOps
+92eb34214ae18790,CI/CD,Cloud & DevOps
+92eb34214ae18790,Datadog,Cloud & DevOps
+92eb34214ae18790,Docker,Cloud & DevOps
+92eb34214ae18790,GCP,Cloud & DevOps
+92eb34214ae18790,GitLab,Cloud & DevOps
+92eb34214ae18790,Go,Language
+92eb34214ae18790,Jenkins,Cloud & DevOps
+92eb34214ae18790,Kubernetes,Cloud & DevOps
+92eb34214ae18790,Python,Language
+92eb34214ae18790,Splunk,Cloud & DevOps
+92eb34214ae18790,Terraform,Cloud & DevOps
+9377a0ea5d34414a,C++,Language
+9377a0ea5d34414a,Java,Language
+9377a0ea5d34414a,Rust,Language
+9377a0ea5d34414a,Scala,Language
+957ad2986dfb63b2,AWS,Cloud & DevOps
+957ad2986dfb63b2,Azure,Cloud & DevOps
+957ad2986dfb63b2,GCP,Cloud & DevOps
+957ad2986dfb63b2,LLM / GenAI,AI
+957ad2986dfb63b2,Machine Learning,AI
+957ad2986dfb63b2,Python,Language
+962b8368c5a5e351,AWS,Cloud & DevOps
+962b8368c5a5e351,Azure,Cloud & DevOps
+962b8368c5a5e351,GCP,Cloud & DevOps
+962b8368c5a5e351,Machine Learning,AI
+962b8368c5a5e351,Pandas,Data
+962b8368c5a5e351,Python,Language
+962b8368c5a5e351,R,Language
+962b8368c5a5e351,SQL,Data
+962b8368c5a5e351,Spark,Data
+968c427872745557,AWS,Cloud & DevOps
+968c427872745557,Azure,Cloud & DevOps
+968c427872745557,CI/CD,Cloud & DevOps
+968c427872745557,Django / Flask,Web
+968c427872745557,Docker,Cloud & DevOps
+968c427872745557,GCP,Cloud & DevOps
+968c427872745557,HTML/CSS,Web
+968c427872745557,LLM / GenAI,AI
+968c427872745557,Machine Learning,AI
+968c427872745557,PostgreSQL,Database
+968c427872745557,Python,Language
+968c427872745557,React,Web
+968c427872745557,Redis,Database
+968c427872745557,TypeScript,Language
+96984f2889b1685a,AWS,Cloud & DevOps
+96984f2889b1685a,CI/CD,Cloud & DevOps
+96984f2889b1685a,Docker,Cloud & DevOps
+96984f2889b1685a,Hadoop,Data
+96984f2889b1685a,Kubernetes,Cloud & DevOps
+96984f2889b1685a,LLM / GenAI,AI
+96984f2889b1685a,Linux,Cloud & DevOps
+96984f2889b1685a,Machine Learning,AI
+96984f2889b1685a,PyTorch / TensorFlow,AI
+96984f2889b1685a,Python,Language
+96984f2889b1685a,Spark,Data
+969a74735f1d23a7,C++,Language
+969a74735f1d23a7,Go,Language
+969a74735f1d23a7,Java,Language
+969a74735f1d23a7,Kafka,Data
+969a74735f1d23a7,Linux,Cloud & DevOps
+969a74735f1d23a7,Python,Language
+969a74735f1d23a7,Spark,Data
+969a74735f1d23a7,Splunk,Cloud & DevOps
+96cfc89720727249,AWS,Cloud & DevOps
+96cfc89720727249,GCP,Cloud & DevOps
+96cfc89720727249,Jira,ITSM & Business
+96cfc89720727249,Networking (TCP/IP),ITSM & Business
+96cfc89720727249,Splunk,Cloud & DevOps
+9747b476395e71a1,AWS,Cloud & DevOps
+9747b476395e71a1,Azure,Cloud & DevOps
+9747b476395e71a1,CI/CD,Cloud & DevOps
+9747b476395e71a1,GCP,Cloud & DevOps
+9747b476395e71a1,GitLab,Cloud & DevOps
+9747b476395e71a1,Jenkins,Cloud & DevOps
+989572049ea9d31e,LLM / GenAI,AI
+989572049ea9d31e,Machine Learning,AI
+98ace10147c26117,AWS,Cloud & DevOps
+98ace10147c26117,CI/CD,Cloud & DevOps
+98ace10147c26117,Go,Language
+98ace10147c26117,LLM / GenAI,AI
+98ace10147c26117,Python,Language
+98ace10147c26117,Terraform,Cloud & DevOps
+991aa5ff6665930d,SQL,Data
+9968e0ee90aed11c,Java,Language
+9968e0ee90aed11c,JavaScript,Language
+9968e0ee90aed11c,Jira,ITSM & Business
+9968e0ee90aed11c,Playwright / Cypress,Testing
+9968e0ee90aed11c,Python,Language
+9968e0ee90aed11c,SQL,Data
+9968e0ee90aed11c,Selenium,Testing
+9b1a322f19284ef9,AWS,Cloud & DevOps
+9b1a322f19284ef9,JavaScript,Language
+9b1a322f19284ef9,Python,Language
+9b1a322f19284ef9,REST APIs,Web
+9b1b3df12a51a627,AWS,Cloud & DevOps
+9b1b3df12a51a627,Airflow,Data
+9b1b3df12a51a627,CI/CD,Cloud & DevOps
+9b1b3df12a51a627,Databricks,Data
+9b1b3df12a51a627,GCP,Cloud & DevOps
+9b1b3df12a51a627,Java,Language
+9b1b3df12a51a627,Kubernetes,Cloud & DevOps
+9b1b3df12a51a627,Python,Language
+9b1b3df12a51a627,SQL,Data
+9b1b3df12a51a627,Scala,Language
+9b1b3df12a51a627,Snowflake,Data
+9b1b3df12a51a627,Terraform,Cloud & DevOps
+9bda1b3c5aed7ab3,Python,Language
+9bda1b3c5aed7ab3,SAP,ITSM & Business
+9bda1b3c5aed7ab3,SQL,Data
+9bf85deef7e94dd9,AWS,Cloud & DevOps
+9bf85deef7e94dd9,Ansible,Cloud & DevOps
+9bf85deef7e94dd9,Azure,Cloud & DevOps
+9bf85deef7e94dd9,CI/CD,Cloud & DevOps
+9bf85deef7e94dd9,Go,Language
+9bf85deef7e94dd9,GraphQL,Web
+9bf85deef7e94dd9,Java,Language
+9bf85deef7e94dd9,LLM / GenAI,AI
+9bf85deef7e94dd9,Machine Learning,AI
+9bf85deef7e94dd9,Okta,ITSM & Business
+9bf85deef7e94dd9,PostgreSQL,Database
+9bf85deef7e94dd9,Python,Language
+9bf85deef7e94dd9,Redis,Database
+9bf85deef7e94dd9,SQL,Data
+9bf85deef7e94dd9,Terraform,Cloud & DevOps
+9c03f6ad3b065a32,AWS,Cloud & DevOps
+9c03f6ad3b065a32,Airflow,Data
+9c03f6ad3b065a32,Ansible,Cloud & DevOps
+9c03f6ad3b065a32,CI/CD,Cloud & DevOps
+9c03f6ad3b065a32,Docker,Cloud & DevOps
+9c03f6ad3b065a32,Kafka,Data
+9c03f6ad3b065a32,Kubernetes,Cloud & DevOps
+9c03f6ad3b065a32,Looker,Data
+9c03f6ad3b065a32,SQL,Data
+9c03f6ad3b065a32,Spark,Data
+9c03f6ad3b065a32,Terraform,Cloud & DevOps
+9c8e22581121ae9e,AWS,Cloud & DevOps
+9c8e22581121ae9e,SQL,Data
+9c8e22581121ae9e,Splunk,Cloud & DevOps
+9d051ae2cd508bd9,HTML/CSS,Web
+9d051ae2cd508bd9,JavaScript,Language
+9d051ae2cd508bd9,Node.js,Web
+9d051ae2cd508bd9,REST APIs,Web
+9d051ae2cd508bd9,SQL,Data
+9d4fb3b5df1adfe9,AWS,Cloud & DevOps
+9d4fb3b5df1adfe9,CI/CD,Cloud & DevOps
+9d4fb3b5df1adfe9,Docker,Cloud & DevOps
+9d4fb3b5df1adfe9,GCP,Cloud & DevOps
+9d4fb3b5df1adfe9,Hadoop,Data
+9d4fb3b5df1adfe9,Jenkins,Cloud & DevOps
+9d4fb3b5df1adfe9,Kafka,Data
+9d4fb3b5df1adfe9,Kubernetes,Cloud & DevOps
+9d4fb3b5df1adfe9,Linux,Cloud & DevOps
+9d4fb3b5df1adfe9,Python,Language
+9d4fb3b5df1adfe9,Spark,Data
+9d63d3e516d3d5a0,C++,Language
+9d63d3e516d3d5a0,Go,Language
+9d63d3e516d3d5a0,Linux,Cloud & DevOps
+9d63d3e516d3d5a0,Python,Language
+9d84d6ae3913d8cf,Go,Language
+9d84d6ae3913d8cf,Grafana / Prometheus,Cloud & DevOps
+9d84d6ae3913d8cf,Java,Language
+9d84d6ae3913d8cf,LLM / GenAI,AI
+9d84d6ae3913d8cf,Python,Language
+9d84d6ae3913d8cf,Terraform,Cloud & DevOps
+9d986e5e4b3c25cf,LLM / GenAI,AI
+9d986e5e4b3c25cf,Machine Learning,AI
+9d989d1f43bf13e6,Machine Learning,AI
+9d989d1f43bf13e6,PyTorch / TensorFlow,AI
+9d989d1f43bf13e6,Spark,Data
+9de8d219b5b77b40,AWS,Cloud & DevOps
+9de8d219b5b77b40,CI/CD,Cloud & DevOps
+9de8d219b5b77b40,GraphQL,Web
+9de8d219b5b77b40,Java,Language
+9de8d219b5b77b40,LLM / GenAI,AI
+9de8d219b5b77b40,Python,Language
+9de8d219b5b77b40,REST APIs,Web
+9de8d219b5b77b40,React,Web
+9de8d219b5b77b40,Terraform,Cloud & DevOps
+9de8d219b5b77b40,TypeScript,Language
+9e140af848b9cb7a,LLM / GenAI,AI
+9e140af848b9cb7a,Machine Learning,AI
+9e140af848b9cb7a,PyTorch / TensorFlow,AI
+9e140af848b9cb7a,Python,Language
+9e49235ea4bea56b,AWS,Cloud & DevOps
+9e49235ea4bea56b,CI/CD,Cloud & DevOps
+9e49235ea4bea56b,Docker,Cloud & DevOps
+9e49235ea4bea56b,GCP,Cloud & DevOps
+9e49235ea4bea56b,Java,Language
+9e49235ea4bea56b,Jenkins,Cloud & DevOps
+9e49235ea4bea56b,Kafka,Data
+9e49235ea4bea56b,Kubernetes,Cloud & DevOps
+9e49235ea4bea56b,Linux,Cloud & DevOps
+9e49235ea4bea56b,Machine Learning,AI
+9e49235ea4bea56b,Python,Language
+9e49235ea4bea56b,REST APIs,Web
+9e49235ea4bea56b,Redis,Database
+9e49235ea4bea56b,Selenium,Testing
+9eca34a965aeec35,CI/CD,Cloud & DevOps
+9eca34a965aeec35,Kubernetes,Cloud & DevOps
+9eca34a965aeec35,Linux,Cloud & DevOps
+9eca34a965aeec35,Ruby,Language
+9eca34a965aeec35,Shell / Bash,Language
+a0940f742631725d,AWS,Cloud & DevOps
+a0940f742631725d,JavaScript,Language
+a0940f742631725d,LLM / GenAI,AI
+a0940f742631725d,Machine Learning,AI
+a0940f742631725d,REST APIs,Web
+a0940f742631725d,SQL,Data
+a0daf9e4479529e2,C++,Language
+a0daf9e4479529e2,Linux,Cloud & DevOps
+a0daf9e4479529e2,Networking (TCP/IP),ITSM & Business
+a0daf9e4479529e2,Python,Language
+a103efd9b275f45f,AWS,Cloud & DevOps
+a103efd9b275f45f,Azure,Cloud & DevOps
+a103efd9b275f45f,Databricks,Data
+a103efd9b275f45f,GCP,Cloud & DevOps
+a103efd9b275f45f,LLM / GenAI,AI
+a103efd9b275f45f,Machine Learning,AI
+a103efd9b275f45f,Pandas,Data
+a103efd9b275f45f,PyTorch / TensorFlow,AI
+a103efd9b275f45f,Python,Language
+a17c0239326bc1fc,AWS,Cloud & DevOps
+a17c0239326bc1fc,Azure,Cloud & DevOps
+a17c0239326bc1fc,CI/CD,Cloud & DevOps
+a17c0239326bc1fc,Databricks,Data
+a17c0239326bc1fc,GCP,Cloud & DevOps
+a17c0239326bc1fc,Kubernetes,Cloud & DevOps
+a17c0239326bc1fc,LLM / GenAI,AI
+a17c0239326bc1fc,Machine Learning,AI
+a17c0239326bc1fc,Python,Language
+a17c0239326bc1fc,SQL,Data
+a17c0239326bc1fc,Snowflake,Data
+a17c0239326bc1fc,Spark,Data
+a17c0239326bc1fc,Terraform,Cloud & DevOps
+a1b2e762b18d638d,Go,Language
+a1b2e762b18d638d,Ruby,Language
+a1d193c786b50a7a,CI/CD,Cloud & DevOps
+a1d193c786b50a7a,GCP,Cloud & DevOps
+a1d193c786b50a7a,Go,Language
+a1d193c786b50a7a,LLM / GenAI,AI
+a1d193c786b50a7a,Python,Language
+a1d193c786b50a7a,Terraform,Cloud & DevOps
+a20f98c72bb87945,C++,Language
+a20f98c72bb87945,Go,Language
+a20f98c72bb87945,Java,Language
+a20f98c72bb87945,Linux,Cloud & DevOps
+a20f98c72bb87945,Python,Language
+a298a7224e644496,Ansible,Cloud & DevOps
+a298a7224e644496,CI/CD,Cloud & DevOps
+a298a7224e644496,Docker,Cloud & DevOps
+a298a7224e644496,Git,Cloud & DevOps
+a298a7224e644496,Grafana / Prometheus,Cloud & DevOps
+a298a7224e644496,Jenkins,Cloud & DevOps
+a298a7224e644496,Kubernetes,Cloud & DevOps
+a298a7224e644496,Linux,Cloud & DevOps
+a298a7224e644496,Networking (TCP/IP),ITSM & Business
+a298a7224e644496,Python,Language
+a298a7224e644496,Shell / Bash,Language
+a298a7224e644496,Terraform,Cloud & DevOps
+a2cb09d4edfe0241,LLM / GenAI,AI
+a2cb09d4edfe0241,Machine Learning,AI
+a2cb09d4edfe0241,PyTorch / TensorFlow,AI
+a2cf0ab31f45ba37,C++,Language
+a2cf0ab31f45ba37,Linux,Cloud & DevOps
+a2cf0ab31f45ba37,Python,Language
+a2d3061beed3f454,AWS,Cloud & DevOps
+a2d3061beed3f454,Azure,Cloud & DevOps
+a2d3061beed3f454,C++,Language
+a2d3061beed3f454,Docker,Cloud & DevOps
+a2d3061beed3f454,GCP,Cloud & DevOps
+a2d3061beed3f454,Go,Language
+a2d3061beed3f454,Java,Language
+a2d3061beed3f454,Kubernetes,Cloud & DevOps
+a2d3061beed3f454,Python,Language
+a2d3061beed3f454,Scala,Language
+a2f084f98f634530,Docker,Cloud & DevOps
+a2f084f98f634530,Kubernetes,Cloud & DevOps
+a2f084f98f634530,Linux,Cloud & DevOps
+a2f084f98f634530,Python,Language
+a377e66bf8aa182f,AWS,Cloud & DevOps
+a377e66bf8aa182f,CI/CD,Cloud & DevOps
+a377e66bf8aa182f,Databricks,Data
+a377e66bf8aa182f,Git,Cloud & DevOps
+a377e66bf8aa182f,LLM / GenAI,AI
+a377e66bf8aa182f,Machine Learning,AI
+a377e66bf8aa182f,Python,Language
+a377e66bf8aa182f,REST APIs,Web
+a377e66bf8aa182f,SQL,Data
+a377e66bf8aa182f,Spark,Data
+a454a20727b8ff95,Kubernetes,Cloud & DevOps
+a454a20727b8ff95,Linux,Cloud & DevOps
+a454a20727b8ff95,Python,Language
+a475c638b5ac9e9f,LLM / GenAI,AI
+a475c638b5ac9e9f,Python,Language
+a4a249e5ecd367a2,Go,Language
+a4a249e5ecd367a2,Linux,Cloud & DevOps
+a4a249e5ecd367a2,Python,Language
+a4a249e5ecd367a2,Rust,Language
+a4a249e5ecd367a2,dbt,Data
+a4eb20ccbee8ddcf,CI/CD,Cloud & DevOps
+a4eb20ccbee8ddcf,Git,Cloud & DevOps
+a4eb20ccbee8ddcf,REST APIs,Web
+a4eb20ccbee8ddcf,Salesforce,ITSM & Business
+a58e1fc708aea294,Python,Language
+a58e1fc708aea294,SAP,ITSM & Business
+a58e1fc708aea294,SQL,Data
+a5cddbf863ad135e,AWS,Cloud & DevOps
+a5cddbf863ad135e,Azure,Cloud & DevOps
+a5cddbf863ad135e,GCP,Cloud & DevOps
+a5cddbf863ad135e,Jira,ITSM & Business
+a5cddbf863ad135e,LLM / GenAI,AI
+a5cddbf863ad135e,Okta,ITSM & Business
+a5dda1242c8708a8,AWS,Cloud & DevOps
+a5dda1242c8708a8,Docker,Cloud & DevOps
+a5dda1242c8708a8,Elasticsearch,Database
+a5dda1242c8708a8,Java,Language
+a5dda1242c8708a8,Kubernetes,Cloud & DevOps
+a5dda1242c8708a8,MySQL,Database
+a5dda1242c8708a8,Redis,Database
+a5dda1242c8708a8,Spring,Web
+a5dda1242c8708a8,Terraform,Cloud & DevOps
+a90a075e6bce8af2,AWS,Cloud & DevOps
+a90a075e6bce8af2,Azure,Cloud & DevOps
+a90a075e6bce8af2,Docker,Cloud & DevOps
+a90a075e6bce8af2,GCP,Cloud & DevOps
+a90a075e6bce8af2,Java,Language
+a90a075e6bce8af2,Kafka,Data
+a90a075e6bce8af2,Kubernetes,Cloud & DevOps
+a90a075e6bce8af2,MySQL,Database
+a90a075e6bce8af2,PostgreSQL,Database
+a90a075e6bce8af2,REST APIs,Web
+a90a075e6bce8af2,Spring,Web
+aab7c4f15c18af45,AWS,Cloud & DevOps
+aab7c4f15c18af45,CI/CD,Cloud & DevOps
+aab7c4f15c18af45,Datadog,Cloud & DevOps
+aab7c4f15c18af45,Docker,Cloud & DevOps
+aab7c4f15c18af45,Elasticsearch,Database
+aab7c4f15c18af45,Go,Language
+aab7c4f15c18af45,Grafana / Prometheus,Cloud & DevOps
+aab7c4f15c18af45,Kafka,Data
+aab7c4f15c18af45,Kubernetes,Cloud & DevOps
+aab7c4f15c18af45,LLM / GenAI,AI
+aab7c4f15c18af45,MySQL,Database
+aab7c4f15c18af45,PostgreSQL,Database
+aab7c4f15c18af45,Python,Language
+aab7c4f15c18af45,REST APIs,Web
+aab7c4f15c18af45,Redis,Database
+ab9b2b5881c19c81,AWS,Cloud & DevOps
+ab9b2b5881c19c81,Azure,Cloud & DevOps
+ab9b2b5881c19c81,GCP,Cloud & DevOps
+ab9b2b5881c19c81,LLM / GenAI,AI
+ab9b2b5881c19c81,Machine Learning,AI
+ab9b2b5881c19c81,Pandas,Data
+ab9b2b5881c19c81,Python,Language
+ab9b2b5881c19c81,R,Language
+ab9b2b5881c19c81,SQL,Data
+ab9b2b5881c19c81,Spark,Data
+ad01359dc1879915,Go,Language
+ad01359dc1879915,HTML/CSS,Web
+ad01359dc1879915,Java,Language
+ad01359dc1879915,JavaScript,Language
+ad01359dc1879915,MySQL,Database
+ad01359dc1879915,Playwright / Cypress,Testing
+ad01359dc1879915,PostgreSQL,Database
+ad01359dc1879915,REST APIs,Web
+ad01359dc1879915,React,Web
+ad01359dc1879915,SQL,Data
+ad01359dc1879915,Splunk,Cloud & DevOps
+ad01359dc1879915,Spring,Web
+ad01359dc1879915,TypeScript,Language
+ad0de2914ce535e8,AWS,Cloud & DevOps
+ad0de2914ce535e8,Azure,Cloud & DevOps
+ad0de2914ce535e8,BigQuery,Data
+ad0de2914ce535e8,Databricks,Data
+ad0de2914ce535e8,Docker,Cloud & DevOps
+ad0de2914ce535e8,GCP,Cloud & DevOps
+ad0de2914ce535e8,Grafana / Prometheus,Cloud & DevOps
+ad0de2914ce535e8,Java,Language
+ad0de2914ce535e8,Kubernetes,Cloud & DevOps
+ad0de2914ce535e8,PostgreSQL,Database
+ad0de2914ce535e8,SQL,Data
+ad21676ea1c0e22f,CI/CD,Cloud & DevOps
+ad21676ea1c0e22f,Java,Language
+ad21676ea1c0e22f,Kafka,Data
+ad21676ea1c0e22f,MySQL,Database
+ad21676ea1c0e22f,SQL,Data
+ad21676ea1c0e22f,Spark,Data
+ad40d519f136f1ab,AWS,Cloud & DevOps
+ad40d519f136f1ab,Azure,Cloud & DevOps
+ad40d519f136f1ab,Jira,ITSM & Business
+ad40d519f136f1ab,Kubernetes,Cloud & DevOps
+ad40d519f136f1ab,Linux,Cloud & DevOps
+ad40d519f136f1ab,Networking (TCP/IP),ITSM & Business
+ad40d519f136f1ab,Python,Language
+ad40d519f136f1ab,ServiceNow,ITSM & Business
+ad40d519f136f1ab,Shell / Bash,Language
+ad47bff2e10f7a49,LLM / GenAI,AI
+ad47bff2e10f7a49,SQL,Data
+ad47bff2e10f7a49,Salesforce,ITSM & Business
+ad47bff2e10f7a49,Snowflake,Data
+ad9c5a0a13c0812f,AWS,Cloud & DevOps
+ad9c5a0a13c0812f,Hadoop,Data
+ad9c5a0a13c0812f,Java,Language
+ad9c5a0a13c0812f,Jira,ITSM & Business
+ad9c5a0a13c0812f,Kafka,Data
+ad9c5a0a13c0812f,LLM / GenAI,AI
+ad9c5a0a13c0812f,Python,Language
+ad9c5a0a13c0812f,REST APIs,Web
+ad9c5a0a13c0812f,Scala,Language
+ad9c5a0a13c0812f,Snowflake,Data
+ad9c5a0a13c0812f,Spark,Data
+adb74559aa2ed953,AWS,Cloud & DevOps
+adb74559aa2ed953,Azure,Cloud & DevOps
+adb74559aa2ed953,CI/CD,Cloud & DevOps
+adb74559aa2ed953,Databricks,Data
+adb74559aa2ed953,Docker,Cloud & DevOps
+adb74559aa2ed953,GCP,Cloud & DevOps
+adb74559aa2ed953,Kubernetes,Cloud & DevOps
+adb74559aa2ed953,Machine Learning,AI
+adb74559aa2ed953,Python,Language
+adb74559aa2ed953,SQL,Data
+adb74559aa2ed953,Terraform,Cloud & DevOps
+adbf15a49ee33f4a,AWS,Cloud & DevOps
+adbf15a49ee33f4a,CI/CD,Cloud & DevOps
+adbf15a49ee33f4a,Git,Cloud & DevOps
+adbf15a49ee33f4a,Java,Language
+adbf15a49ee33f4a,Jenkins,Cloud & DevOps
+adbf15a49ee33f4a,Jira,ITSM & Business
+adbf15a49ee33f4a,Selenium,Testing
+ae224704c0e2c7c1,Java,Language
+ae224704c0e2c7c1,MySQL,Database
+ae224704c0e2c7c1,PostgreSQL,Database
+ae224704c0e2c7c1,REST APIs,Web
+ae224704c0e2c7c1,SQL,Data
+ae6254527958a00f,AWS,Cloud & DevOps
+ae6254527958a00f,Azure,Cloud & DevOps
+ae6254527958a00f,GCP,Cloud & DevOps
+ae6254527958a00f,ITIL,ITSM & Business
+ae6254527958a00f,JavaScript,Language
+ae6254527958a00f,Jira,ITSM & Business
+ae6254527958a00f,Machine Learning,AI
+ae6254527958a00f,Python,Language
+ae6254527958a00f,REST APIs,Web
+ae6254527958a00f,SQL,Data
+ae6254527958a00f,Salesforce,ITSM & Business
+ae6254527958a00f,ServiceNow,ITSM & Business
+ae836d68b30430aa,C++,Language
+ae836d68b30430aa,Linux,Cloud & DevOps
+ae836d68b30430aa,Networking (TCP/IP),ITSM & Business
+ae836d68b30430aa,Python,Language
+ae85ce2b911871e0,Jira,ITSM & Business
+ae85ce2b911871e0,LLM / GenAI,AI
+ae85ce2b911871e0,SQL,Data
+aec9d7e36ab2dbc8,LLM / GenAI,AI
+aec9d7e36ab2dbc8,Networking (TCP/IP),ITSM & Business
+aed59e3f01affd8b,LLM / GenAI,AI
+aed59e3f01affd8b,Machine Learning,AI
+aed59e3f01affd8b,Pandas,Data
+aed59e3f01affd8b,PyTorch / TensorFlow,AI
+aed59e3f01affd8b,Python,Language
+aed59e3f01affd8b,SQL,Data
+af07d96279d03656,LLM / GenAI,AI
+af07d96279d03656,PowerShell,Language
+af07d96279d03656,Python,Language
+af07d96279d03656,Shell / Bash,Language
+af29b460d2476bba,AWS,Cloud & DevOps
+af29b460d2476bba,Azure,Cloud & DevOps
+af29b460d2476bba,Docker,Cloud & DevOps
+af29b460d2476bba,Go,Language
+af29b460d2476bba,Kubernetes,Cloud & DevOps
+af29b460d2476bba,Linux,Cloud & DevOps
+af29b460d2476bba,Machine Learning,AI
+af29b460d2476bba,Networking (TCP/IP),ITSM & Business
+af29b460d2476bba,Python,Language
+af4520a24c718c9f,AWS,Cloud & DevOps
+af4520a24c718c9f,Azure,Cloud & DevOps
+af4520a24c718c9f,GCP,Cloud & DevOps
+af4520a24c718c9f,Machine Learning,AI
+af4520a24c718c9f,Python,Language
+afe0c60cba04c30e,Go,Language
+afe0c60cba04c30e,Java,Language
+afe0c60cba04c30e,MySQL,Database
+afe0c60cba04c30e,Ruby,Language
+afe2458e0935e307,AWS,Cloud & DevOps
+afe2458e0935e307,Airflow,Data
+afe2458e0935e307,Azure,Cloud & DevOps
+afe2458e0935e307,BigQuery,Data
+afe2458e0935e307,CI/CD,Cloud & DevOps
+afe2458e0935e307,Databricks,Data
+afe2458e0935e307,Django / Flask,Web
+afe2458e0935e307,GCP,Cloud & DevOps
+afe2458e0935e307,Git,Cloud & DevOps
+afe2458e0935e307,GitLab,Cloud & DevOps
+afe2458e0935e307,Kafka,Data
+afe2458e0935e307,Kubernetes,Cloud & DevOps
+afe2458e0935e307,LLM / GenAI,AI
+afe2458e0935e307,MongoDB,Database
+afe2458e0935e307,PostgreSQL,Database
+afe2458e0935e307,Python,Language
+afe2458e0935e307,Redis,Database
+afe2458e0935e307,SQL,Data
+afe2458e0935e307,Snowflake,Data
+afe2458e0935e307,Spark,Data
+afe2458e0935e307,Terraform,Cloud & DevOps
+aff53565f45766c5,AWS,Cloud & DevOps
+aff53565f45766c5,Azure,Cloud & DevOps
+aff53565f45766c5,GCP,Cloud & DevOps
+aff53565f45766c5,LLM / GenAI,AI
+aff53565f45766c5,Machine Learning,AI
+aff53565f45766c5,Networking (TCP/IP),ITSM & Business
+b0e4b6cfef0eacb3,LLM / GenAI,AI
+b0e4b6cfef0eacb3,Machine Learning,AI
+b11ae7c692fd650a,Salesforce,ITSM & Business
+b11ae7c692fd650a,Snowflake,Data
+b1930c0b54029023,LLM / GenAI,AI
+b2a9fabfc1c0ed20,C++,Language
+b2a9fabfc1c0ed20,Go,Language
+b2a9fabfc1c0ed20,Java,Language
+b2a9fabfc1c0ed20,Kubernetes,Cloud & DevOps
+b2a9fabfc1c0ed20,Rust,Language
+b2a9fabfc1c0ed20,Scala,Language
+b3c0e42f3087c549,.NET,Web
+b3c0e42f3087c549,C#,Language
+b3c0e42f3087c549,C++,Language
+b3c0e42f3087c549,CI/CD,Cloud & DevOps
+b3ecec943babf6ac,AWS,Cloud & DevOps
+b3ecec943babf6ac,Azure,Cloud & DevOps
+b3ecec943babf6ac,C#,Language
+b3ecec943babf6ac,GCP,Cloud & DevOps
+b3ecec943babf6ac,Go,Language
+b3ecec943babf6ac,Java,Language
+b4591de33e055d79,AWS,Cloud & DevOps
+b4591de33e055d79,Azure,Cloud & DevOps
+b4591de33e055d79,GCP,Cloud & DevOps
+b4591de33e055d79,Git,Cloud & DevOps
+b4591de33e055d79,Go,Language
+b4591de33e055d79,Kubernetes,Cloud & DevOps
+b4591de33e055d79,LLM / GenAI,AI
+b4591de33e055d79,Python,Language
+b4591de33e055d79,Shell / Bash,Language
+b4591de33e055d79,Splunk,Cloud & DevOps
+b4591de33e055d79,Terraform,Cloud & DevOps
+b51ff16a57a678b1,AWS,Cloud & DevOps
+b51ff16a57a678b1,Azure,Cloud & DevOps
+b51ff16a57a678b1,CI/CD,Cloud & DevOps
+b51ff16a57a678b1,Elasticsearch,Database
+b51ff16a57a678b1,Java,Language
+b51ff16a57a678b1,Jenkins,Cloud & DevOps
+b51ff16a57a678b1,Kubernetes,Cloud & DevOps
+b51ff16a57a678b1,Linux,Cloud & DevOps
+b51ff16a57a678b1,PostgreSQL,Database
+b51ff16a57a678b1,Python,Language
+b51ff16a57a678b1,Ruby,Language
+b51ff16a57a678b1,SQL,Data
+b51ff16a57a678b1,Shell / Bash,Language
+b5642db8baa6207a,C++,Language
+b5642db8baa6207a,LLM / GenAI,AI
+b5642db8baa6207a,Linux,Cloud & DevOps
+b5642db8baa6207a,MySQL,Database
+b5642db8baa6207a,Python,Language
+b57c67b36035575b,AWS,Cloud & DevOps
+b57c67b36035575b,Azure,Cloud & DevOps
+b57c67b36035575b,GCP,Cloud & DevOps
+b57c67b36035575b,Java,Language
+b57c67b36035575b,JavaScript,Language
+b57c67b36035575b,LLM / GenAI,AI
+b57c67b36035575b,Python,Language
+b57c67b36035575b,TypeScript,Language
+b5f7fd0b355154d9,AWS,Cloud & DevOps
+b5f7fd0b355154d9,Ansible,Cloud & DevOps
+b5f7fd0b355154d9,CI/CD,Cloud & DevOps
+b5f7fd0b355154d9,Git,Cloud & DevOps
+b5f7fd0b355154d9,Go,Language
+b5f7fd0b355154d9,Grafana / Prometheus,Cloud & DevOps
+b5f7fd0b355154d9,Java,Language
+b5f7fd0b355154d9,Jenkins,Cloud & DevOps
+b5f7fd0b355154d9,Kubernetes,Cloud & DevOps
+b5f7fd0b355154d9,Linux,Cloud & DevOps
+b5f7fd0b355154d9,Networking (TCP/IP),ITSM & Business
+b5f7fd0b355154d9,Python,Language
+b5f7fd0b355154d9,SQL,Data
+b5f7fd0b355154d9,Terraform,Cloud & DevOps
+b640ca7d9c2234ba,C++,Language
+b640ca7d9c2234ba,Java,Language
+b640ca7d9c2234ba,Python,Language
+b640ca7d9c2234ba,Scala,Language
+b67dadcd6ac59da8,Salesforce,ITSM & Business
+b68c92d3a400febb,Python,Language
+b68c92d3a400febb,SQL,Data
+b68c92d3a400febb,ServiceNow,ITSM & Business
+b693036c0e7f75dc,C++,Language
+b693036c0e7f75dc,GCP,Cloud & DevOps
+b693036c0e7f75dc,Git,Cloud & DevOps
+b693036c0e7f75dc,Java,Language
+b693036c0e7f75dc,Machine Learning,AI
+b693036c0e7f75dc,Python,Language
+b693036c0e7f75dc,SQL,Data
+b693036c0e7f75dc,Spark,Data
+b6a13b0c9a14999b,AWS,Cloud & DevOps
+b6a13b0c9a14999b,Kafka,Data
+b6a13b0c9a14999b,Kubernetes,Cloud & DevOps
+b6a13b0c9a14999b,LLM / GenAI,AI
+b6a13b0c9a14999b,Terraform,Cloud & DevOps
+b6c15d14a544e70b,AWS,Cloud & DevOps
+b6c15d14a544e70b,Azure,Cloud & DevOps
+b6c15d14a544e70b,Docker,Cloud & DevOps
+b6c15d14a544e70b,Go,Language
+b6c15d14a544e70b,Kafka,Data
+b6c15d14a544e70b,Kubernetes,Cloud & DevOps
+b6c15d14a544e70b,Machine Learning,AI
+b6c15d14a544e70b,Node.js,Web
+b6c15d14a544e70b,Python,Language
+b6c15d14a544e70b,Terraform,Cloud & DevOps
+b6cd1c4b01e714be,AWS,Cloud & DevOps
+b6cd1c4b01e714be,Azure,Cloud & DevOps
+b6cd1c4b01e714be,CI/CD,Cloud & DevOps
+b6cd1c4b01e714be,GCP,Cloud & DevOps
+b6cd1c4b01e714be,GitLab,Cloud & DevOps
+b6cd1c4b01e714be,Go,Language
+b6cd1c4b01e714be,LLM / GenAI,AI
+b6cd1c4b01e714be,Python,Language
+b6cd1c4b01e714be,REST APIs,Web
+b70d1742fa00ed8c,AWS,Cloud & DevOps
+b70d1742fa00ed8c,Azure,Cloud & DevOps
+b70d1742fa00ed8c,CI/CD,Cloud & DevOps
+b70d1742fa00ed8c,Docker,Cloud & DevOps
+b70d1742fa00ed8c,GCP,Cloud & DevOps
+b70d1742fa00ed8c,Java,Language
+b70d1742fa00ed8c,JavaScript,Language
+b70d1742fa00ed8c,Jenkins,Cloud & DevOps
+b70d1742fa00ed8c,Kubernetes,Cloud & DevOps
+b70d1742fa00ed8c,Machine Learning,AI
+b70d1742fa00ed8c,Playwright / Cypress,Testing
+b70d1742fa00ed8c,Python,Language
+b70d1742fa00ed8c,SQL,Data
+b70d1742fa00ed8c,Selenium,Testing
+b796a7ead7d0015d,CI/CD,Cloud & DevOps
+b796a7ead7d0015d,Docker,Cloud & DevOps
+b796a7ead7d0015d,Git,Cloud & DevOps
+b796a7ead7d0015d,JavaScript,Language
+b796a7ead7d0015d,Jenkins,Cloud & DevOps
+b796a7ead7d0015d,Kubernetes,Cloud & DevOps
+b796a7ead7d0015d,Playwright / Cypress,Testing
+b796a7ead7d0015d,REST APIs,Web
+b796a7ead7d0015d,TypeScript,Language
+b81d28b262046894,Scala,Language
+b83c892fa7b22696,.NET,Web
+b83c892fa7b22696,C#,Language
+b83c892fa7b22696,Go,Language
+b83c892fa7b22696,Java,Language
+b83c892fa7b22696,Kafka,Data
+b83c892fa7b22696,Kubernetes,Cloud & DevOps
+b83c892fa7b22696,Node.js,Web
+b83c892fa7b22696,Python,Language
+b83c892fa7b22696,TypeScript,Language
+b8474115f3516db8,AWS,Cloud & DevOps
+b8474115f3516db8,Azure,Cloud & DevOps
+b8474115f3516db8,CI/CD,Cloud & DevOps
+b8474115f3516db8,GCP,Cloud & DevOps
+b8474115f3516db8,Hadoop,Data
+b8474115f3516db8,Kafka,Data
+b8474115f3516db8,Linux,Cloud & DevOps
+b8474115f3516db8,Spark,Data
+b87c8c2ea8b558d9,C++,Language
+b87c8c2ea8b558d9,Go,Language
+b87c8c2ea8b558d9,Java,Language
+b87c8c2ea8b558d9,Python,Language
+b87c8c2ea8b558d9,SQL,Data
+b8bd69fa3e8e76b3,AWS,Cloud & DevOps
+b8bd69fa3e8e76b3,CI/CD,Cloud & DevOps
+b8bd69fa3e8e76b3,Java,Language
+b8bd69fa3e8e76b3,REST APIs,Web
+b8ec8606bb9a89bb,C++,Language
+b8ec8606bb9a89bb,Linux,Cloud & DevOps
+b947d8ce4116b1f4,AWS,Cloud & DevOps
+b947d8ce4116b1f4,Azure,Cloud & DevOps
+b947d8ce4116b1f4,GCP,Cloud & DevOps
+b947d8ce4116b1f4,LLM / GenAI,AI
+b947d8ce4116b1f4,Machine Learning,AI
+b947d8ce4116b1f4,Python,Language
+b9825246da3e4fef,AWS,Cloud & DevOps
+b9825246da3e4fef,CI/CD,Cloud & DevOps
+b9825246da3e4fef,GCP,Cloud & DevOps
+b9825246da3e4fef,Java,Language
+b9825246da3e4fef,REST APIs,Web
+ba033e271939bbf7,C#,Language
+ba033e271939bbf7,C++,Language
+ba033e271939bbf7,Go,Language
+ba033e271939bbf7,Java,Language
+ba033e271939bbf7,JavaScript,Language
+ba033e271939bbf7,Linux,Cloud & DevOps
+ba033e271939bbf7,Networking (TCP/IP),ITSM & Business
+ba033e271939bbf7,Node.js,Web
+ba033e271939bbf7,PHP,Language
+ba033e271939bbf7,Python,Language
+ba033e271939bbf7,Ruby,Language
+badcad7739cca0df,AWS,Cloud & DevOps
+badcad7739cca0df,Ansible,Cloud & DevOps
+badcad7739cca0df,Azure,Cloud & DevOps
+badcad7739cca0df,CI/CD,Cloud & DevOps
+badcad7739cca0df,Docker,Cloud & DevOps
+badcad7739cca0df,GCP,Cloud & DevOps
+badcad7739cca0df,Go,Language
+badcad7739cca0df,Java,Language
+badcad7739cca0df,Kubernetes,Cloud & DevOps
+badcad7739cca0df,Python,Language
+badcad7739cca0df,Terraform,Cloud & DevOps
+bb7fcc856e7be410,C#,Language
+bb7fcc856e7be410,Java,Language
+bb7fcc856e7be410,JavaScript,Language
+bb7fcc856e7be410,Playwright / Cypress,Testing
+bb7fcc856e7be410,Python,Language
+bb7fcc856e7be410,Selenium,Testing
+bbe942d3bd108fac,C++,Language
+bbe942d3bd108fac,CI/CD,Cloud & DevOps
+bbe942d3bd108fac,Python,Language
+bbf04b5a5170202d,Python,Language
+bbf04b5a5170202d,SQL,Data
+bc8a3e5a2597f423,Android,Mobile
+bc8a3e5a2597f423,C++,Language
+bc8a3e5a2597f423,CI/CD,Cloud & DevOps
+bc8a3e5a2597f423,Jenkins,Cloud & DevOps
+bc8a3e5a2597f423,Linux,Cloud & DevOps
+bc8a3e5a2597f423,Networking (TCP/IP),ITSM & Business
+bc8a3e5a2597f423,iOS,Mobile
+bd396befe087c5fd,BigQuery,Data
+bd396befe087c5fd,Java,Language
+bd396befe087c5fd,Kubernetes,Cloud & DevOps
+bd396befe087c5fd,LLM / GenAI,AI
+bd396befe087c5fd,Snowflake,Data
+bdb410720a2cd1e8,Excel,Data
+bdb410720a2cd1e8,REST APIs,Web
+bdb410720a2cd1e8,SQL,Data
+be7028fae36973e5,AWS,Cloud & DevOps
+be7028fae36973e5,Azure,Cloud & DevOps
+be7028fae36973e5,CI/CD,Cloud & DevOps
+be7028fae36973e5,GCP,Cloud & DevOps
+be7028fae36973e5,Kubernetes,Cloud & DevOps
+be7028fae36973e5,Linux,Cloud & DevOps
+be7028fae36973e5,MongoDB,Database
+be7028fae36973e5,PostgreSQL,Database
+be7028fae36973e5,Terraform,Cloud & DevOps
+bed40db95e711e23,AWS,Cloud & DevOps
+bed40db95e711e23,Azure,Cloud & DevOps
+bed40db95e711e23,Go,Language
+bed40db95e711e23,Kubernetes,Cloud & DevOps
+bed40db95e711e23,MongoDB,Database
+bed40db95e711e23,PostgreSQL,Database
+bed40db95e711e23,Redis,Database
+bed40db95e711e23,Terraform,Cloud & DevOps
+beeaf97b57bdc581,AWS,Cloud & DevOps
+beeaf97b57bdc581,Azure,Cloud & DevOps
+beeaf97b57bdc581,GCP,Cloud & DevOps
+beeaf97b57bdc581,Hadoop,Data
+beeaf97b57bdc581,Kafka,Data
+beeaf97b57bdc581,Machine Learning,AI
+beeaf97b57bdc581,Python,Language
+beeaf97b57bdc581,SQL,Data
+beeaf97b57bdc581,Spark,Data
+bf21a66701f75f05,Excel,Data
+bf21a66701f75f05,Power BI,Data
+bf21a66701f75f05,Python,Language
+bf21a66701f75f05,SQL,Data
+bf21a66701f75f05,Tableau,Data
+bf2725355c5b5630,Python,Language
+bf6e9de4ede63be0,Go,Language
+bf6e9de4ede63be0,PostgreSQL,Database
+bf6e9de4ede63be0,Ruby,Language
+bf6e9de4ede63be0,Rust,Language
+bf79bac5333abfdb,CI/CD,Cloud & DevOps
+bf79bac5333abfdb,Python,Language
+bf79bac5333abfdb,REST APIs,Web
+bf79bac5333abfdb,Ruby,Language
+bf79bac5333abfdb,Salesforce,ITSM & Business
+c032b667057ba762,C++,Language
+c032b667057ba762,Go,Language
+c032b667057ba762,Java,Language
+c032b667057ba762,JavaScript,Language
+c032b667057ba762,Rust,Language
+c0e7fae2750d280f,ITIL,ITSM & Business
+c0e7fae2750d280f,Jira,ITSM & Business
+c0e7fae2750d280f,LLM / GenAI,AI
+c0e7fae2750d280f,Okta,ITSM & Business
+c0e7fae2750d280f,PowerShell,Language
+c0e7fae2750d280f,Python,Language
+c0e7fae2750d280f,REST APIs,Web
+c0e7fae2750d280f,ServiceNow,ITSM & Business
+c0fec27215ff6141,Docker,Cloud & DevOps
+c0fec27215ff6141,Kubernetes,Cloud & DevOps
+c0fec27215ff6141,Linux,Cloud & DevOps
+c0fec27215ff6141,Python,Language
+c0fec27215ff6141,SQL,Data
+c0fec27215ff6141,Shell / Bash,Language
+c1459bc24ed383d1,.NET,Web
+c1459bc24ed383d1,C#,Language
+c1459bc24ed383d1,CI/CD,Cloud & DevOps
+c1459bc24ed383d1,Linux,Cloud & DevOps
+c152b0364a152270,CI/CD,Cloud & DevOps
+c152b0364a152270,Java,Language
+c152b0364a152270,JavaScript,Language
+c152b0364a152270,Kafka,Data
+c152b0364a152270,MySQL,Database
+c152b0364a152270,PostgreSQL,Database
+c152b0364a152270,React,Web
+c152b0364a152270,SQL,Data
+c152b0364a152270,Spring,Web
+c2338d43442aefe2,AWS,Cloud & DevOps
+c2338d43442aefe2,Azure,Cloud & DevOps
+c2338d43442aefe2,GCP,Cloud & DevOps
+c2338d43442aefe2,Kafka,Data
+c2338d43442aefe2,LLM / GenAI,AI
+c2338d43442aefe2,Python,Language
+c2338d43442aefe2,Scala,Language
+c2338d43442aefe2,Spark,Data
+c2e7a1a6867a6d33,C++,Language
+c2e7a1a6867a6d33,Go,Language
+c2e7a1a6867a6d33,Rust,Language
+c2e7a1a6867a6d33,Spark,Data
+c2e7a1a6867a6d33,dbt,Data
+c2fe0d7488386d17,CI/CD,Cloud & DevOps
+c2fe0d7488386d17,Django / Flask,Web
+c2fe0d7488386d17,Docker,Cloud & DevOps
+c2fe0d7488386d17,GCP,Cloud & DevOps
+c2fe0d7488386d17,GraphQL,Web
+c2fe0d7488386d17,HTML/CSS,Web
+c2fe0d7488386d17,JavaScript,Language
+c2fe0d7488386d17,Kubernetes,Cloud & DevOps
+c2fe0d7488386d17,LLM / GenAI,AI
+c2fe0d7488386d17,MongoDB,Database
+c2fe0d7488386d17,MySQL,Database
+c2fe0d7488386d17,Node.js,Web
+c2fe0d7488386d17,PostgreSQL,Database
+c2fe0d7488386d17,Python,Language
+c2fe0d7488386d17,REST APIs,Web
+c2fe0d7488386d17,React,Web
+c2fe0d7488386d17,Redis,Database
+c2fe0d7488386d17,Snowflake,Data
+c2fe0d7488386d17,TypeScript,Language
+c323e64a4fff52ba,AWS,Cloud & DevOps
+c323e64a4fff52ba,Azure,Cloud & DevOps
+c323e64a4fff52ba,CI/CD,Cloud & DevOps
+c323e64a4fff52ba,Go,Language
+c323e64a4fff52ba,Grafana / Prometheus,Cloud & DevOps
+c323e64a4fff52ba,Jenkins,Cloud & DevOps
+c323e64a4fff52ba,Kubernetes,Cloud & DevOps
+c323e64a4fff52ba,Networking (TCP/IP),ITSM & Business
+c323e64a4fff52ba,Python,Language
+c323e64a4fff52ba,Terraform,Cloud & DevOps
+c33a2ca0928bbd1e,AWS,Cloud & DevOps
+c33a2ca0928bbd1e,Azure,Cloud & DevOps
+c33a2ca0928bbd1e,Databricks,Data
+c33a2ca0928bbd1e,GCP,Cloud & DevOps
+c33a2ca0928bbd1e,REST APIs,Web
+c33a2ca0928bbd1e,Snowflake,Data
+c33a2ca0928bbd1e,dbt,Data
+c36214ac2f2cf8cb,CI/CD,Cloud & DevOps
+c36214ac2f2cf8cb,JavaScript,Language
+c36214ac2f2cf8cb,Salesforce,ITSM & Business
+c41dc0910783c4a5,AWS,Cloud & DevOps
+c41dc0910783c4a5,Airflow,Data
+c41dc0910783c4a5,Azure,Cloud & DevOps
+c41dc0910783c4a5,CI/CD,Cloud & DevOps
+c41dc0910783c4a5,Databricks,Data
+c41dc0910783c4a5,GCP,Cloud & DevOps
+c41dc0910783c4a5,Kubernetes,Cloud & DevOps
+c41dc0910783c4a5,Linux,Cloud & DevOps
+c41dc0910783c4a5,Python,Language
+c41dc0910783c4a5,Terraform,Cloud & DevOps
+c4e01f6c49f48e41,Jira,ITSM & Business
+c4e01f6c49f48e41,ServiceNow,ITSM & Business
+c54f5ba84f181e72,AWS,Cloud & DevOps
+c54f5ba84f181e72,CI/CD,Cloud & DevOps
+c54f5ba84f181e72,Cassandra,Database
+c54f5ba84f181e72,Datadog,Cloud & DevOps
+c54f5ba84f181e72,GCP,Cloud & DevOps
+c54f5ba84f181e72,Git,Cloud & DevOps
+c54f5ba84f181e72,Go,Language
+c54f5ba84f181e72,Kubernetes,Cloud & DevOps
+c54f5ba84f181e72,MySQL,Database
+c54f5ba84f181e72,Networking (TCP/IP),ITSM & Business
+c54f5ba84f181e72,PostgreSQL,Database
+c54f5ba84f181e72,Python,Language
+c54f5ba84f181e72,Redis,Database
+c54f5ba84f181e72,Splunk,Cloud & DevOps
+c54f5ba84f181e72,Terraform,Cloud & DevOps
+c6336ac24a20ab46,AWS,Cloud & DevOps
+c6336ac24a20ab46,Docker,Cloud & DevOps
+c6336ac24a20ab46,Elasticsearch,Database
+c6336ac24a20ab46,GCP,Cloud & DevOps
+c6336ac24a20ab46,Go,Language
+c6336ac24a20ab46,Java,Language
+c6336ac24a20ab46,Kubernetes,Cloud & DevOps
+c6336ac24a20ab46,LLM / GenAI,AI
+c6336ac24a20ab46,MySQL,Database
+c6336ac24a20ab46,Python,Language
+c6336ac24a20ab46,Redis,Database
+c6336ac24a20ab46,Terraform,Cloud & DevOps
+c678f07ed4763e77,AWS,Cloud & DevOps
+c678f07ed4763e77,Java,Language
+c678f07ed4763e77,Kafka,Data
+c678f07ed4763e77,LLM / GenAI,AI
+c79af818afa49d13,AWS,Cloud & DevOps
+c79af818afa49d13,Azure,Cloud & DevOps
+c79af818afa49d13,C#,Language
+c79af818afa49d13,C++,Language
+c79af818afa49d13,Datadog,Cloud & DevOps
+c79af818afa49d13,GCP,Cloud & DevOps
+c79af818afa49d13,Go,Language
+c79af818afa49d13,Grafana / Prometheus,Cloud & DevOps
+c79af818afa49d13,Java,Language
+c79af818afa49d13,JavaScript,Language
+c79af818afa49d13,Linux,Cloud & DevOps
+c79af818afa49d13,Networking (TCP/IP),ITSM & Business
+c79af818afa49d13,Node.js,Web
+c79af818afa49d13,PHP,Language
+c79af818afa49d13,Python,Language
+c79af818afa49d13,Ruby,Language
+c8308396987924d9,AWS,Cloud & DevOps
+c8308396987924d9,Azure,Cloud & DevOps
+c8308396987924d9,C#,Language
+c8308396987924d9,C++,Language
+c8308396987924d9,Datadog,Cloud & DevOps
+c8308396987924d9,GCP,Cloud & DevOps
+c8308396987924d9,Go,Language
+c8308396987924d9,Grafana / Prometheus,Cloud & DevOps
+c8308396987924d9,Java,Language
+c8308396987924d9,JavaScript,Language
+c8308396987924d9,Linux,Cloud & DevOps
+c8308396987924d9,Networking (TCP/IP),ITSM & Business
+c8308396987924d9,Node.js,Web
+c8308396987924d9,PHP,Language
+c8308396987924d9,Python,Language
+c8308396987924d9,Ruby,Language
+c904ff2156098d07,C++,Language
+c904ff2156098d07,Java,Language
+c904ff2156098d07,Python,Language
+c904ff2156098d07,Scala,Language
+c957cc3c436a8d1b,AWS,Cloud & DevOps
+c957cc3c436a8d1b,Ansible,Cloud & DevOps
+c957cc3c436a8d1b,Azure,Cloud & DevOps
+c957cc3c436a8d1b,C++,Language
+c957cc3c436a8d1b,GCP,Cloud & DevOps
+c957cc3c436a8d1b,Go,Language
+c957cc3c436a8d1b,Grafana / Prometheus,Cloud & DevOps
+c957cc3c436a8d1b,ITIL,ITSM & Business
+c957cc3c436a8d1b,Linux,Cloud & DevOps
+c957cc3c436a8d1b,Machine Learning,AI
+c957cc3c436a8d1b,Networking (TCP/IP),ITSM & Business
+c957cc3c436a8d1b,Python,Language
+c957cc3c436a8d1b,Terraform,Cloud & DevOps
+c99a8060ab80cc32,CI/CD,Cloud & DevOps
+c99a8060ab80cc32,Django / Flask,Web
+c99a8060ab80cc32,Docker,Cloud & DevOps
+c99a8060ab80cc32,GCP,Cloud & DevOps
+c99a8060ab80cc32,Kubernetes,Cloud & DevOps
+c99a8060ab80cc32,LLM / GenAI,AI
+c99a8060ab80cc32,Machine Learning,AI
+c99a8060ab80cc32,PostgreSQL,Database
+c99a8060ab80cc32,Python,Language
+c99a8060ab80cc32,REST APIs,Web
+c99a8060ab80cc32,Redis,Database
+c99a8060ab80cc32,SQL,Data
+cab455ba29a276ea,AWS,Cloud & DevOps
+cab455ba29a276ea,Azure,Cloud & DevOps
+cab455ba29a276ea,Databricks,Data
+cab455ba29a276ea,GCP,Cloud & DevOps
+cab455ba29a276ea,LLM / GenAI,AI
+cab455ba29a276ea,Machine Learning,AI
+cab455ba29a276ea,Pandas,Data
+cab455ba29a276ea,PyTorch / TensorFlow,AI
+cab455ba29a276ea,Python,Language
+cbfd6ece8e342ce2,Ansible,Cloud & DevOps
+cbfd6ece8e342ce2,CI/CD,Cloud & DevOps
+cbfd6ece8e342ce2,Git,Cloud & DevOps
+cbfd6ece8e342ce2,Jenkins,Cloud & DevOps
+cbfd6ece8e342ce2,Kubernetes,Cloud & DevOps
+cbfd6ece8e342ce2,LLM / GenAI,AI
+cbfd6ece8e342ce2,Machine Learning,AI
+cbfd6ece8e342ce2,Pandas,Data
+cbfd6ece8e342ce2,PyTorch / TensorFlow,AI
+cbfd6ece8e342ce2,Python,Language
+cbfd6ece8e342ce2,Terraform,Cloud & DevOps
+cc49ea9742e8928b,CI/CD,Cloud & DevOps
+cc49ea9742e8928b,JavaScript,Language
+cc49ea9742e8928b,Python,Language
+cc49ea9742e8928b,REST APIs,Web
+cc49ea9742e8928b,React,Web
+cc49ea9742e8928b,Salesforce,ITSM & Business
+cc712c6ba3ab2d98,Python,Language
+cc712c6ba3ab2d98,R,Language
+cc712c6ba3ab2d98,SQL,Data
+ccde50b6d381807a,Grafana / Prometheus,Cloud & DevOps
+ccde50b6d381807a,Linux,Cloud & DevOps
+ccde50b6d381807a,PostgreSQL,Database
+ccde50b6d381807a,SQL,Data
+ccde50b6d381807a,Splunk,Cloud & DevOps
+cd5b32185040488a,C#,Language
+cd5b32185040488a,C++,Language
+cd5b32185040488a,Go,Language
+cd5b32185040488a,Java,Language
+cd5b32185040488a,JavaScript,Language
+cd5b32185040488a,Node.js,Web
+cd5b32185040488a,PHP,Language
+cd5b32185040488a,Python,Language
+cd5b32185040488a,Ruby,Language
+cd859a1bb1df3c5c,ITIL,ITSM & Business
+cd859a1bb1df3c5c,LLM / GenAI,AI
+cdb8c9d04e7d7335,AWS,Cloud & DevOps
+cdb8c9d04e7d7335,Azure,Cloud & DevOps
+cdb8c9d04e7d7335,GCP,Cloud & DevOps
+cdb8c9d04e7d7335,Machine Learning,AI
+cdb8c9d04e7d7335,Pandas,Data
+cdb8c9d04e7d7335,Python,Language
+cdb8c9d04e7d7335,R,Language
+cdb8c9d04e7d7335,SQL,Data
+cdb8c9d04e7d7335,Spark,Data
+cea96c14b23d34b9,AWS,Cloud & DevOps
+cea96c14b23d34b9,CI/CD,Cloud & DevOps
+cea96c14b23d34b9,Go,Language
+cea96c14b23d34b9,Kafka,Data
+cea96c14b23d34b9,Kubernetes,Cloud & DevOps
+cea96c14b23d34b9,LLM / GenAI,AI
+cea96c14b23d34b9,Linux,Cloud & DevOps
+cea96c14b23d34b9,Machine Learning,AI
+cea96c14b23d34b9,Python,Language
+cea96c14b23d34b9,Terraform,Cloud & DevOps
+ceaf90f0ca4a1a52,AWS,Cloud & DevOps
+ceaf90f0ca4a1a52,Azure,Cloud & DevOps
+ceaf90f0ca4a1a52,Datadog,Cloud & DevOps
+ceaf90f0ca4a1a52,GCP,Cloud & DevOps
+ceaf90f0ca4a1a52,Go,Language
+ceaf90f0ca4a1a52,Kubernetes,Cloud & DevOps
+ceaf90f0ca4a1a52,Python,Language
+ceaf90f0ca4a1a52,Shell / Bash,Language
+ceaf90f0ca4a1a52,Terraform,Cloud & DevOps
+ceaf90f0ca4a1a52,dbt,Data
+cf4ea53799460271,AWS,Cloud & DevOps
+cf4ea53799460271,Azure,Cloud & DevOps
+cf4ea53799460271,C#,Language
+cf4ea53799460271,C++,Language
+cf4ea53799460271,GCP,Cloud & DevOps
+cf4ea53799460271,Go,Language
+cf4ea53799460271,Java,Language
+cf4ea53799460271,JavaScript,Language
+cf4ea53799460271,Linux,Cloud & DevOps
+cf4ea53799460271,Networking (TCP/IP),ITSM & Business
+cf4ea53799460271,Node.js,Web
+cf4ea53799460271,Python,Language
+cf4ea53799460271,Ruby,Language
+cfc93457633f0c43,C++,Language
+cfc93457633f0c43,CI/CD,Cloud & DevOps
+cfc93457633f0c43,Linux,Cloud & DevOps
+cfc93457633f0c43,Machine Learning,AI
+cfc93457633f0c43,Networking (TCP/IP),ITSM & Business
+cfc93457633f0c43,Python,Language
+d0125a1d6e21c265,AWS,Cloud & DevOps
+d0125a1d6e21c265,C++,Language
+d0125a1d6e21c265,Docker,Cloud & DevOps
+d0125a1d6e21c265,Go,Language
+d0125a1d6e21c265,Java,Language
+d0125a1d6e21c265,Kubernetes,Cloud & DevOps
+d0125a1d6e21c265,LLM / GenAI,AI
+d0125a1d6e21c265,Linux,Cloud & DevOps
+d0125a1d6e21c265,Python,Language
+d102c85601159b33,C#,Language
+d102c85601159b33,C++,Language
+d102c85601159b33,Java,Language
+d102c85601159b33,Kafka,Data
+d102c85601159b33,Kubernetes,Cloud & DevOps
+d102c85601159b33,LLM / GenAI,AI
+d102c85601159b33,Machine Learning,AI
+d102c85601159b33,Node.js,Web
+d102c85601159b33,Python,Language
+d102c85601159b33,SQL,Data
+d131858ed4d109f1,.NET,Web
+d131858ed4d109f1,C#,Language
+d131858ed4d109f1,Go,Language
+d131858ed4d109f1,Linux,Cloud & DevOps
+d131858ed4d109f1,Redis,Database
+d131858ed4d109f1,Shell / Bash,Language
+d1648707469b4f3c,Angular,Web
+d1648707469b4f3c,CI/CD,Cloud & DevOps
+d1648707469b4f3c,Docker,Cloud & DevOps
+d1648707469b4f3c,Elasticsearch,Database
+d1648707469b4f3c,Grafana / Prometheus,Cloud & DevOps
+d1648707469b4f3c,Java,Language
+d1648707469b4f3c,Kafka,Data
+d1648707469b4f3c,Kubernetes,Cloud & DevOps
+d1648707469b4f3c,LLM / GenAI,AI
+d1648707469b4f3c,MySQL,Database
+d1648707469b4f3c,PostgreSQL,Database
+d1648707469b4f3c,REST APIs,Web
+d1648707469b4f3c,Redis,Database
+d1648707469b4f3c,Spring,Web
+d18206076ce490aa,LLM / GenAI,AI
+d18206076ce490aa,Linux,Cloud & DevOps
+d18206076ce490aa,Machine Learning,AI
+d18206076ce490aa,Networking (TCP/IP),ITSM & Business
+d1eebef1bab1a168,AWS,Cloud & DevOps
+d1eebef1bab1a168,Ansible,Cloud & DevOps
+d1eebef1bab1a168,Azure,Cloud & DevOps
+d1eebef1bab1a168,Docker,Cloud & DevOps
+d1eebef1bab1a168,GCP,Cloud & DevOps
+d1eebef1bab1a168,Go,Language
+d1eebef1bab1a168,JavaScript,Language
+d1eebef1bab1a168,Kubernetes,Cloud & DevOps
+d1eebef1bab1a168,LLM / GenAI,AI
+d1eebef1bab1a168,Linux,Cloud & DevOps
+d1eebef1bab1a168,Python,Language
+d1eebef1bab1a168,Terraform,Cloud & DevOps
+d207079f3c204919,Machine Learning,AI
+d207079f3c204919,PyTorch / TensorFlow,AI
+d207079f3c204919,Python,Language
+d25dde29b29fe7bf,AWS,Cloud & DevOps
+d25dde29b29fe7bf,Azure,Cloud & DevOps
+d25dde29b29fe7bf,GCP,Cloud & DevOps
+d25dde29b29fe7bf,Java,Language
+d25dde29b29fe7bf,LLM / GenAI,AI
+d25dde29b29fe7bf,Machine Learning,AI
+d25dde29b29fe7bf,Python,Language
+d25dde29b29fe7bf,SQL,Data
+d25dde29b29fe7bf,Scala,Language
+d25dde29b29fe7bf,Spark,Data
+d2739eaf5dd83627,AWS,Cloud & DevOps
+d2739eaf5dd83627,C++,Language
+d2739eaf5dd83627,CI/CD,Cloud & DevOps
+d2739eaf5dd83627,JavaScript,Language
+d2739eaf5dd83627,Kubernetes,Cloud & DevOps
+d2739eaf5dd83627,Machine Learning,AI
+d2739eaf5dd83627,TypeScript,Language
+d37acadc89bc127c,CI/CD,Cloud & DevOps
+d37acadc89bc127c,Git,Cloud & DevOps
+d37acadc89bc127c,Linux,Cloud & DevOps
+d37acadc89bc127c,Machine Learning,AI
+d37acadc89bc127c,PyTorch / TensorFlow,AI
+d37acadc89bc127c,Python,Language
+d37acadc89bc127c,SQL,Data
+d37acadc89bc127c,Shell / Bash,Language
+d393e109fbba67f7,Azure,Cloud & DevOps
+d393e109fbba67f7,Jira,ITSM & Business
+d393e109fbba67f7,Machine Learning,AI
+d393e109fbba67f7,Power BI,Data
+d393e109fbba67f7,Python,Language
+d393e109fbba67f7,SQL,Data
+d393e109fbba67f7,Tableau,Data
+d40df71cbfa4058b,AWS,Cloud & DevOps
+d40df71cbfa4058b,Airflow,Data
+d40df71cbfa4058b,Azure,Cloud & DevOps
+d40df71cbfa4058b,CI/CD,Cloud & DevOps
+d40df71cbfa4058b,Databricks,Data
+d40df71cbfa4058b,GCP,Cloud & DevOps
+d40df71cbfa4058b,Kafka,Data
+d40df71cbfa4058b,Kubernetes,Cloud & DevOps
+d40df71cbfa4058b,LLM / GenAI,AI
+d40df71cbfa4058b,Machine Learning,AI
+d40df71cbfa4058b,SQL,Data
+d40df71cbfa4058b,Spark,Data
+d40df71cbfa4058b,Terraform,Cloud & DevOps
+d40df71cbfa4058b,dbt,Data
+d46263308a52399f,Azure,Cloud & DevOps
+d46263308a52399f,CI/CD,Cloud & DevOps
+d46263308a52399f,GCP,Cloud & DevOps
+d46263308a52399f,Go,Language
+d46263308a52399f,Java,Language
+d46263308a52399f,Kafka,Data
+d46263308a52399f,LLM / GenAI,AI
+d46263308a52399f,Python,Language
+d46263308a52399f,REST APIs,Web
+d46263308a52399f,Salesforce,ITSM & Business
+d46263308a52399f,Spark,Data
+d53eb39579db8f23,AWS,Cloud & DevOps
+d53eb39579db8f23,CI/CD,Cloud & DevOps
+d53eb39579db8f23,Java,Language
+d53eb39579db8f23,REST APIs,Web
+d5b7a5991a212af0,C++,Language
+d5b7a5991a212af0,Go,Language
+d5b7a5991a212af0,Java,Language
+d5b7a5991a212af0,LLM / GenAI,AI
+d5b7a5991a212af0,Machine Learning,AI
+d5b7a5991a212af0,Python,Language
+d6148dea7a608026,AWS,Cloud & DevOps
+d6148dea7a608026,Azure,Cloud & DevOps
+d6148dea7a608026,CI/CD,Cloud & DevOps
+d6148dea7a608026,GCP,Cloud & DevOps
+d6148dea7a608026,Python,Language
+d6148dea7a608026,REST APIs,Web
+d6148dea7a608026,Shell / Bash,Language
+d6148dea7a608026,Splunk,Cloud & DevOps
+d69505794ea045f9,Linux,Cloud & DevOps
+d69505794ea045f9,Python,Language
+d6bc0fe4d2d9fcdf,Git,Cloud & DevOps
+d6bc0fe4d2d9fcdf,Salesforce,ITSM & Business
+d6cce6c283c41c46,C++,Language
+d6cce6c283c41c46,Go,Language
+d6cce6c283c41c46,Java,Language
+d6cce6c283c41c46,LLM / GenAI,AI
+d6cce6c283c41c46,Python,Language
+d6cce6c283c41c46,Scala,Language
+d70011e6f2c5b855,AWS,Cloud & DevOps
+d70011e6f2c5b855,Java,Language
+d70011e6f2c5b855,Linux,Cloud & DevOps
+d70011e6f2c5b855,Machine Learning,AI
+d70011e6f2c5b855,Pandas,Data
+d70011e6f2c5b855,Python,Language
+d70011e6f2c5b855,R,Language
+d70011e6f2c5b855,Spark,Data
+d718b5063207f2e7,SQL,Data
+d718b5063207f2e7,dbt,Data
+d78708e14d0f738a,ITIL,ITSM & Business
+d78708e14d0f738a,Jira,ITSM & Business
+d78708e14d0f738a,REST APIs,Web
+d78708e14d0f738a,SAP,ITSM & Business
+d78708e14d0f738a,SQL,Data
+d78708e14d0f738a,ServiceNow,ITSM & Business
+d972486c0a2cf743,AWS,Cloud & DevOps
+d972486c0a2cf743,Azure,Cloud & DevOps
+d972486c0a2cf743,GCP,Cloud & DevOps
+d972486c0a2cf743,LLM / GenAI,AI
+d972486c0a2cf743,Machine Learning,AI
+da83c6a6503738fc,Go,Language
+da83c6a6503738fc,Java,Language
+db18e92aeca2bcbb,CI/CD,Cloud & DevOps
+db18e92aeca2bcbb,GCP,Cloud & DevOps
+db18e92aeca2bcbb,Kubernetes,Cloud & DevOps
+db18e92aeca2bcbb,Terraform,Cloud & DevOps
+db5d0217c2d76c4f,Android,Mobile
+db5d0217c2d76c4f,Kotlin,Language
+dd3cb1fd25741a29,AWS,Cloud & DevOps
+dd3cb1fd25741a29,Azure,Cloud & DevOps
+dd3cb1fd25741a29,CI/CD,Cloud & DevOps
+dd3cb1fd25741a29,Docker,Cloud & DevOps
+dd3cb1fd25741a29,GCP,Cloud & DevOps
+dd3cb1fd25741a29,Java,Language
+dd3cb1fd25741a29,Jenkins,Cloud & DevOps
+dd3cb1fd25741a29,Kubernetes,Cloud & DevOps
+dd3cb1fd25741a29,LLM / GenAI,AI
+dd3cb1fd25741a29,Terraform,Cloud & DevOps
+de6bbd086084d2eb,Airflow,Data
+de6bbd086084d2eb,BigQuery,Data
+de6bbd086084d2eb,Django / Flask,Web
+de6bbd086084d2eb,Jira,ITSM & Business
+de6bbd086084d2eb,LLM / GenAI,AI
+de6bbd086084d2eb,Machine Learning,AI
+de6bbd086084d2eb,Python,Language
+de6bbd086084d2eb,SQL,Data
+de6bbd086084d2eb,Salesforce,ITSM & Business
+de6bbd086084d2eb,Snowflake,Data
+dea0dcec4629f13a,AWS,Cloud & DevOps
+dea0dcec4629f13a,Docker,Cloud & DevOps
+dea0dcec4629f13a,GraphQL,Web
+dea0dcec4629f13a,Kubernetes,Cloud & DevOps
+dea0dcec4629f13a,Machine Learning,AI
+dea0dcec4629f13a,MySQL,Database
+dea0dcec4629f13a,Ruby,Language
+decb89ed6132fdae,AWS,Cloud & DevOps
+decb89ed6132fdae,CI/CD,Cloud & DevOps
+decb89ed6132fdae,GCP,Cloud & DevOps
+decb89ed6132fdae,Java,Language
+decb89ed6132fdae,REST APIs,Web
+ded883d5b5c77505,Angular,Web
+ded883d5b5c77505,CI/CD,Cloud & DevOps
+ded883d5b5c77505,Django / Flask,Web
+ded883d5b5c77505,Docker,Cloud & DevOps
+ded883d5b5c77505,GCP,Cloud & DevOps
+ded883d5b5c77505,Kubernetes,Cloud & DevOps
+ded883d5b5c77505,Python,Language
+ded883d5b5c77505,REST APIs,Web
+ded883d5b5c77505,React,Web
+ded883d5b5c77505,SQL,Data
+ded883d5b5c77505,Terraform,Cloud & DevOps
+ded883d5b5c77505,Vue,Web
+ded9c8ae21df4bee,Python,Language
+ded9c8ae21df4bee,SAP,ITSM & Business
+ded9c8ae21df4bee,SQL,Data
+df1a6e0f072df800,AWS,Cloud & DevOps
+df1a6e0f072df800,BigQuery,Data
+df1a6e0f072df800,CI/CD,Cloud & DevOps
+df1a6e0f072df800,Go,Language
+df1a6e0f072df800,Java,Language
+df1a6e0f072df800,Kafka,Data
+df1a6e0f072df800,LLM / GenAI,AI
+df1a6e0f072df800,Python,Language
+df1a6e0f072df800,Spark,Data
+df31317fe12fd4b0,Jira,ITSM & Business
+df31317fe12fd4b0,REST APIs,Web
+df47ae11c0708efe,AWS,Cloud & DevOps
+df47ae11c0708efe,CI/CD,Cloud & DevOps
+df47ae11c0708efe,Java,Language
+df47ae11c0708efe,Machine Learning,AI
+df47ae11c0708efe,React,Web
+df47ae11c0708efe,Ruby,Language
+e0a05ba81fb35fcb,Airflow,Data
+e0a05ba81fb35fcb,CI/CD,Cloud & DevOps
+e0a05ba81fb35fcb,Docker,Cloud & DevOps
+e0a05ba81fb35fcb,Grafana / Prometheus,Cloud & DevOps
+e0a05ba81fb35fcb,Hadoop,Data
+e0a05ba81fb35fcb,Java,Language
+e0a05ba81fb35fcb,Kafka,Data
+e0a05ba81fb35fcb,Kubernetes,Cloud & DevOps
+e0a05ba81fb35fcb,LLM / GenAI,AI
+e0a05ba81fb35fcb,Looker,Data
+e0a05ba81fb35fcb,Machine Learning,AI
+e0a05ba81fb35fcb,Pandas,Data
+e0a05ba81fb35fcb,Python,Language
+e0a05ba81fb35fcb,SQL,Data
+e0a05ba81fb35fcb,Scala,Language
+e0a05ba81fb35fcb,Snowflake,Data
+e0a05ba81fb35fcb,Spark,Data
+e0f276b7d872dc98,AWS,Cloud & DevOps
+e0f276b7d872dc98,Azure,Cloud & DevOps
+e0f276b7d872dc98,GCP,Cloud & DevOps
+e0f276b7d872dc98,LLM / GenAI,AI
+e0f276b7d872dc98,Machine Learning,AI
+e219087159390e5c,CI/CD,Cloud & DevOps
+e219087159390e5c,GCP,Cloud & DevOps
+e219087159390e5c,Go,Language
+e219087159390e5c,Kubernetes,Cloud & DevOps
+e219087159390e5c,LLM / GenAI,AI
+e219087159390e5c,Python,Language
+e219087159390e5c,Rust,Language
+e219087159390e5c,Terraform,Cloud & DevOps
+e237c1122e0f9932,AWS,Cloud & DevOps
+e237c1122e0f9932,Azure,Cloud & DevOps
+e237c1122e0f9932,Datadog,Cloud & DevOps
+e237c1122e0f9932,GCP,Cloud & DevOps
+e237c1122e0f9932,Go,Language
+e237c1122e0f9932,GraphQL,Web
+e237c1122e0f9932,Java,Language
+e237c1122e0f9932,JavaScript,Language
+e237c1122e0f9932,Kotlin,Language
+e237c1122e0f9932,Machine Learning,AI
+e237c1122e0f9932,REST APIs,Web
+e237c1122e0f9932,React,Web
+e237c1122e0f9932,TypeScript,Language
+e2e36373204b45c2,AWS,Cloud & DevOps
+e2e36373204b45c2,Azure,Cloud & DevOps
+e2e36373204b45c2,Docker,Cloud & DevOps
+e2e36373204b45c2,GCP,Cloud & DevOps
+e2e36373204b45c2,Kubernetes,Cloud & DevOps
+e2e36373204b45c2,LLM / GenAI,AI
+e2e36373204b45c2,Machine Learning,AI
+e2e36373204b45c2,REST APIs,Web
+e2e36373204b45c2,SQL,Data
+e380d7da59db837a,Databricks,Data
+e380d7da59db837a,Snowflake,Data
+e380d7da59db837a,dbt,Data
+e39dbf0a140d906d,Machine Learning,AI
+e44246cba20064ed,AWS,Cloud & DevOps
+e44246cba20064ed,Azure,Cloud & DevOps
+e44246cba20064ed,Docker,Cloud & DevOps
+e44246cba20064ed,GCP,Cloud & DevOps
+e44246cba20064ed,Grafana / Prometheus,Cloud & DevOps
+e44246cba20064ed,Kubernetes,Cloud & DevOps
+e44246cba20064ed,Python,Language
+e4a32a49cb9acab9,AWS,Cloud & DevOps
+e4a32a49cb9acab9,Azure,Cloud & DevOps
+e4a32a49cb9acab9,GCP,Cloud & DevOps
+e4a32a49cb9acab9,Kubernetes,Cloud & DevOps
+e4a32a49cb9acab9,LLM / GenAI,AI
+e4a32a49cb9acab9,Linux,Cloud & DevOps
+e4a32a49cb9acab9,Machine Learning,AI
+e4a32a49cb9acab9,Python,Language
+e4a32a49cb9acab9,Shell / Bash,Language
+e4dbeba5dcdd63b5,.NET,Web
+e4dbeba5dcdd63b5,C#,Language
+e4dbeba5dcdd63b5,C++,Language
+e4dbeba5dcdd63b5,CI/CD,Cloud & DevOps
+e54007869ad96a18,AWS,Cloud & DevOps
+e54007869ad96a18,Azure,Cloud & DevOps
+e54007869ad96a18,Docker,Cloud & DevOps
+e54007869ad96a18,GCP,Cloud & DevOps
+e54007869ad96a18,Grafana / Prometheus,Cloud & DevOps
+e54007869ad96a18,Java,Language
+e54007869ad96a18,Kubernetes,Cloud & DevOps
+e54007869ad96a18,SQL,Data
+e54007869ad96a18,Snowflake,Data
+e5eab60c5c58b6f4,AWS,Cloud & DevOps
+e5eab60c5c58b6f4,Azure,Cloud & DevOps
+e5eab60c5c58b6f4,Databricks,Data
+e5eab60c5c58b6f4,GCP,Cloud & DevOps
+e5eab60c5c58b6f4,Jira,ITSM & Business
+e6208418e62a1286,Azure,Cloud & DevOps
+e6208418e62a1286,Okta,ITSM & Business
+e6208418e62a1286,PowerShell,Language
+e6208418e62a1286,Shell / Bash,Language
+e680f6f4d60eda21,AWS,Cloud & DevOps
+e680f6f4d60eda21,Azure,Cloud & DevOps
+e680f6f4d60eda21,CI/CD,Cloud & DevOps
+e680f6f4d60eda21,Docker,Cloud & DevOps
+e680f6f4d60eda21,GCP,Cloud & DevOps
+e680f6f4d60eda21,Jenkins,Cloud & DevOps
+e680f6f4d60eda21,Kubernetes,Cloud & DevOps
+e680f6f4d60eda21,Python,Language
+e680f6f4d60eda21,Shell / Bash,Language
+e680f6f4d60eda21,Terraform,Cloud & DevOps
+e749f1c0bdb29742,AWS,Cloud & DevOps
+e749f1c0bdb29742,Azure,Cloud & DevOps
+e749f1c0bdb29742,C#,Language
+e749f1c0bdb29742,GCP,Cloud & DevOps
+e749f1c0bdb29742,Go,Language
+e749f1c0bdb29742,Java,Language
+e7592998877760d2,AWS,Cloud & DevOps
+e7592998877760d2,Azure,Cloud & DevOps
+e7592998877760d2,C#,Language
+e7592998877760d2,C++,Language
+e7592998877760d2,GCP,Cloud & DevOps
+e7592998877760d2,Git,Cloud & DevOps
+e7592998877760d2,Go,Language
+e7592998877760d2,Java,Language
+e7592998877760d2,JavaScript,Language
+e7592998877760d2,Kubernetes,Cloud & DevOps
+e7592998877760d2,Linux,Cloud & DevOps
+e7592998877760d2,Networking (TCP/IP),ITSM & Business
+e7592998877760d2,Node.js,Web
+e7592998877760d2,Python,Language
+e7592998877760d2,Ruby,Language
+e7592998877760d2,SQL,Data
+e762ab73543e7403,Python,Language
+e762ab73543e7403,Ruby,Language
+e7710c26cc4f9479,Hadoop,Data
+e7710c26cc4f9479,Machine Learning,AI
+e7710c26cc4f9479,Python,Language
+e7710c26cc4f9479,R,Language
+e7710c26cc4f9479,SQL,Data
+e7710c26cc4f9479,Spark,Data
+e77d4ba095be400f,Jira,ITSM & Business
+e77d4ba095be400f,Python,Language
+e77d4ba095be400f,SQL,Data
+e77d4ba095be400f,Salesforce,ITSM & Business
+e7cc91a88fc85e2f,AWS,Cloud & DevOps
+e7cc91a88fc85e2f,Java,Language
+e7cc91a88fc85e2f,Kafka,Data
+e7cc91a88fc85e2f,MySQL,Database
+e7cc91a88fc85e2f,REST APIs,Web
+e7cc91a88fc85e2f,React,Web
+e7cc91a88fc85e2f,Redis,Database
+e7cc91a88fc85e2f,Salesforce,ITSM & Business
+e7cc91a88fc85e2f,ServiceNow,ITSM & Business
+e7cc91a88fc85e2f,Spring,Web
+e7e7bf61e4b3510e,BigQuery,Data
+e7e7bf61e4b3510e,CI/CD,Cloud & DevOps
+e7e7bf61e4b3510e,Databricks,Data
+e7e7bf61e4b3510e,Python,Language
+e7e7bf61e4b3510e,SQL,Data
+e7e7bf61e4b3510e,Snowflake,Data
+e7e7bf61e4b3510e,dbt,Data
+e7f5b905077904d9,Power BI,Data
+e7f5b905077904d9,Python,Language
+e7f5b905077904d9,SQL,Data
+e7f5b905077904d9,Tableau,Data
+e829fb9ac07015fe,Android,Mobile
+e829fb9ac07015fe,CI/CD,Cloud & DevOps
+e829fb9ac07015fe,GCP,Cloud & DevOps
+e829fb9ac07015fe,HTML/CSS,Web
+e829fb9ac07015fe,Java,Language
+e829fb9ac07015fe,Kafka,Data
+e829fb9ac07015fe,Kubernetes,Cloud & DevOps
+e829fb9ac07015fe,Machine Learning,AI
+e829fb9ac07015fe,Python,Language
+e829fb9ac07015fe,Spark,Data
+e829fb9ac07015fe,Spring,Web
+e874ee5d67a05212,Java,Language
+e874ee5d67a05212,JavaScript,Language
+e874ee5d67a05212,LLM / GenAI,AI
+e874ee5d67a05212,React,Web
+e874ee5d67a05212,Ruby,Language
+e874ee5d67a05212,TypeScript,Language
+e8c6d920c6f1cf4e,AWS,Cloud & DevOps
+e8c6d920c6f1cf4e,Azure,Cloud & DevOps
+e8c6d920c6f1cf4e,C++,Language
+e8c6d920c6f1cf4e,CI/CD,Cloud & DevOps
+e8c6d920c6f1cf4e,Docker,Cloud & DevOps
+e8c6d920c6f1cf4e,GCP,Cloud & DevOps
+e8c6d920c6f1cf4e,Go,Language
+e8c6d920c6f1cf4e,Jenkins,Cloud & DevOps
+e8c6d920c6f1cf4e,Kubernetes,Cloud & DevOps
+e8c6d920c6f1cf4e,Linux,Cloud & DevOps
+e8c6d920c6f1cf4e,Machine Learning,AI
+e8c6d920c6f1cf4e,Python,Language
+e8c6d920c6f1cf4e,REST APIs,Web
+e8e2ffc45b8a84f1,AWS,Cloud & DevOps
+e8e2ffc45b8a84f1,Azure,Cloud & DevOps
+e8e2ffc45b8a84f1,Docker,Cloud & DevOps
+e8e2ffc45b8a84f1,GCP,Cloud & DevOps
+e8e2ffc45b8a84f1,Go,Language
+e8e2ffc45b8a84f1,Java,Language
+e8e2ffc45b8a84f1,JavaScript,Language
+e8e2ffc45b8a84f1,Kubernetes,Cloud & DevOps
+e8e2ffc45b8a84f1,Python,Language
+e8e2ffc45b8a84f1,React,Web
+e8e868d563af17af,AWS,Cloud & DevOps
+e8e868d563af17af,Azure,Cloud & DevOps
+e8e868d563af17af,Cassandra,Database
+e8e868d563af17af,GCP,Cloud & DevOps
+e8e868d563af17af,Hadoop,Data
+e8e868d563af17af,Java,Language
+e8e868d563af17af,Machine Learning,AI
+e8e868d563af17af,Python,Language
+e8e868d563af17af,R,Language
+e8e868d563af17af,SQL,Data
+e8e868d563af17af,Scala,Language
+e8e868d563af17af,Spark,Data
+e954c789d296565a,GCP,Cloud & DevOps
+e954c789d296565a,Java,Language
+e954c789d296565a,Jira,ITSM & Business
+e954c789d296565a,Python,Language
+e954c789d296565a,REST APIs,Web
+e954c789d296565a,SQL,Data
+ea183590f8c3b422,AWS,Cloud & DevOps
+ea183590f8c3b422,Ansible,Cloud & DevOps
+ea183590f8c3b422,CI/CD,Cloud & DevOps
+ea183590f8c3b422,GCP,Cloud & DevOps
+ea183590f8c3b422,Go,Language
+ea183590f8c3b422,Grafana / Prometheus,Cloud & DevOps
+ea183590f8c3b422,Java,Language
+ea183590f8c3b422,Kubernetes,Cloud & DevOps
+ea183590f8c3b422,Linux,Cloud & DevOps
+ea183590f8c3b422,Networking (TCP/IP),ITSM & Business
+ea183590f8c3b422,Python,Language
+ea183590f8c3b422,SQL,Data
+ea2e1b4222e0b159,C++,Language
+ea2e1b4222e0b159,Linux,Cloud & DevOps
+ea2e1b4222e0b159,Python,Language
+ea2e1b4222e0b159,Shell / Bash,Language
+ea686fc8bc50d548,AWS,Cloud & DevOps
+ea686fc8bc50d548,Ansible,Cloud & DevOps
+ea686fc8bc50d548,Azure,Cloud & DevOps
+ea686fc8bc50d548,CI/CD,Cloud & DevOps
+ea686fc8bc50d548,Docker,Cloud & DevOps
+ea686fc8bc50d548,GCP,Cloud & DevOps
+ea686fc8bc50d548,Java,Language
+ea686fc8bc50d548,Jenkins,Cloud & DevOps
+ea686fc8bc50d548,Kubernetes,Cloud & DevOps
+ea686fc8bc50d548,Machine Learning,AI
+ea686fc8bc50d548,Python,Language
+ea686fc8bc50d548,SQL,Data
+ea686fc8bc50d548,Selenium,Testing
+ea686fc8bc50d548,Shell / Bash,Language
+ea686fc8bc50d548,Splunk,Cloud & DevOps
+ea686fc8bc50d548,Terraform,Cloud & DevOps
+eb6d2a389904592a,C++,Language
+eb6d2a389904592a,LLM / GenAI,AI
+eb6d2a389904592a,Linux,Cloud & DevOps
+eb6d2a389904592a,MySQL,Database
+eb6d2a389904592a,Python,Language
+eb7ae9518fc5f9da,Android,Mobile
+eb7ae9518fc5f9da,BigQuery,Data
+eb7ae9518fc5f9da,C++,Language
+eb7ae9518fc5f9da,Go,Language
+eb7ae9518fc5f9da,Java,Language
+eb7ae9518fc5f9da,Kafka,Data
+eb7ae9518fc5f9da,Machine Learning,AI
+eb7ae9518fc5f9da,Python,Language
+eb7ae9518fc5f9da,Snowflake,Data
+eb7ae9518fc5f9da,Spark,Data
+eba2fe95cc399f34,C++,Language
+ebd9fcc0bda2ae36,AWS,Cloud & DevOps
+ebd9fcc0bda2ae36,Ansible,Cloud & DevOps
+ebd9fcc0bda2ae36,Azure,Cloud & DevOps
+ebd9fcc0bda2ae36,CI/CD,Cloud & DevOps
+ebd9fcc0bda2ae36,GCP,Cloud & DevOps
+ebd9fcc0bda2ae36,Go,Language
+ebd9fcc0bda2ae36,Grafana / Prometheus,Cloud & DevOps
+ebd9fcc0bda2ae36,Java,Language
+ebd9fcc0bda2ae36,Kubernetes,Cloud & DevOps
+ebd9fcc0bda2ae36,Networking (TCP/IP),ITSM & Business
+ebd9fcc0bda2ae36,Python,Language
+ebd9fcc0bda2ae36,Terraform,Cloud & DevOps
+ecf116ef8cda46b1,C++,Language
+ed4327e75d409569,AWS,Cloud & DevOps
+ed4327e75d409569,CI/CD,Cloud & DevOps
+ed4327e75d409569,Docker,Cloud & DevOps
+ed4327e75d409569,Go,Language
+ed4327e75d409569,Java,Language
+ed4327e75d409569,Kubernetes,Cloud & DevOps
+ed4327e75d409569,PostgreSQL,Database
+ed4327e75d409569,REST APIs,Web
+ed4327e75d409569,Scala,Language
+edbc1f50f23a92d4,AWS,Cloud & DevOps
+edbc1f50f23a92d4,Azure,Cloud & DevOps
+edbc1f50f23a92d4,CI/CD,Cloud & DevOps
+edbc1f50f23a92d4,Docker,Cloud & DevOps
+edbc1f50f23a92d4,GCP,Cloud & DevOps
+edbc1f50f23a92d4,Go,Language
+edbc1f50f23a92d4,Java,Language
+edbc1f50f23a92d4,Kubernetes,Cloud & DevOps
+edbc1f50f23a92d4,LLM / GenAI,AI
+ef0e8e4384308239,Ansible,Cloud & DevOps
+ef0e8e4384308239,CI/CD,Cloud & DevOps
+ef0e8e4384308239,Docker,Cloud & DevOps
+ef0e8e4384308239,Git,Cloud & DevOps
+ef0e8e4384308239,Grafana / Prometheus,Cloud & DevOps
+ef0e8e4384308239,Kubernetes,Cloud & DevOps
+ef0e8e4384308239,LLM / GenAI,AI
+ef0e8e4384308239,Linux,Cloud & DevOps
+ef0e8e4384308239,Machine Learning,AI
+ef0e8e4384308239,Python,Language
+ef0e8e4384308239,REST APIs,Web
+ef0e8e4384308239,Splunk,Cloud & DevOps
+ef0e8e4384308239,Terraform,Cloud & DevOps
+f018f2c3de6e2241,Python,Language
+f018f2c3de6e2241,SAP,ITSM & Business
+f018f2c3de6e2241,SQL,Data
+f0ca098bcf4359c0,C++,Language
+f0ca098bcf4359c0,CI/CD,Cloud & DevOps
+f0ca098bcf4359c0,Go,Language
+f0ca098bcf4359c0,Python,Language
+f0edf89c3df2ca51,AWS,Cloud & DevOps
+f0edf89c3df2ca51,CI/CD,Cloud & DevOps
+f0edf89c3df2ca51,SQL,Data
+f0edf89c3df2ca51,Splunk,Cloud & DevOps
+f1850a10cf185e65,Python,Language
+f1850a10cf185e65,R,Language
+f1850a10cf185e65,SQL,Data
+f1850f69b1e68c44,AWS,Cloud & DevOps
+f1850f69b1e68c44,Azure,Cloud & DevOps
+f1850f69b1e68c44,Kubernetes,Cloud & DevOps
+f1850f69b1e68c44,MongoDB,Database
+f1850f69b1e68c44,Node.js,Web
+f1850f69b1e68c44,PostgreSQL,Database
+f1850f69b1e68c44,React,Web
+f1f3a0e3dfa2074d,AWS,Cloud & DevOps
+f1f3a0e3dfa2074d,Azure,Cloud & DevOps
+f1f3a0e3dfa2074d,CI/CD,Cloud & DevOps
+f1f3a0e3dfa2074d,GCP,Cloud & DevOps
+f1f3a0e3dfa2074d,Networking (TCP/IP),ITSM & Business
+f21b473d1cadec42,AWS,Cloud & DevOps
+f21b473d1cadec42,Azure,Cloud & DevOps
+f21b473d1cadec42,BigQuery,Data
+f21b473d1cadec42,GCP,Cloud & DevOps
+f21b473d1cadec42,Java,Language
+f21b473d1cadec42,LLM / GenAI,AI
+f21b473d1cadec42,Redis,Database
+f21b473d1cadec42,Spring,Web
+f23e033e5adbbb40,AWS,Cloud & DevOps
+f23e033e5adbbb40,Elasticsearch,Database
+f23e033e5adbbb40,Hadoop,Data
+f23e033e5adbbb40,Java,Language
+f23e033e5adbbb40,Kafka,Data
+f23e033e5adbbb40,Kubernetes,Cloud & DevOps
+f23e033e5adbbb40,Machine Learning,AI
+f23e033e5adbbb40,Snowflake,Data
+f23e033e5adbbb40,Spark,Data
+f26d9c7761fba7a1,AWS,Cloud & DevOps
+f26d9c7761fba7a1,Ansible,Cloud & DevOps
+f26d9c7761fba7a1,Azure,Cloud & DevOps
+f26d9c7761fba7a1,C++,Language
+f26d9c7761fba7a1,GCP,Cloud & DevOps
+f26d9c7761fba7a1,Go,Language
+f26d9c7761fba7a1,Grafana / Prometheus,Cloud & DevOps
+f26d9c7761fba7a1,ITIL,ITSM & Business
+f26d9c7761fba7a1,Linux,Cloud & DevOps
+f26d9c7761fba7a1,Machine Learning,AI
+f26d9c7761fba7a1,Networking (TCP/IP),ITSM & Business
+f26d9c7761fba7a1,Python,Language
+f26d9c7761fba7a1,Terraform,Cloud & DevOps
+f2934735e342907b,C++,Language
+f2934735e342907b,CI/CD,Cloud & DevOps
+f2934735e342907b,Go,Language
+f2934735e342907b,Linux,Cloud & DevOps
+f2934735e342907b,Networking (TCP/IP),ITSM & Business
+f2934735e342907b,Rust,Language
+f29491daa3637ffb,C++,Language
+f29491daa3637ffb,Go,Language
+f29491daa3637ffb,Java,Language
+f29491daa3637ffb,Kafka,Data
+f29491daa3637ffb,Linux,Cloud & DevOps
+f29491daa3637ffb,Python,Language
+f29491daa3637ffb,Spark,Data
+f29491daa3637ffb,Splunk,Cloud & DevOps
+f31b5945c8cabe41,AWS,Cloud & DevOps
+f31b5945c8cabe41,Azure,Cloud & DevOps
+f31b5945c8cabe41,GCP,Cloud & DevOps
+f31b5945c8cabe41,Java,Language
+f31b5945c8cabe41,LLM / GenAI,AI
+f31b5945c8cabe41,Node.js,Web
+f31b5945c8cabe41,PostgreSQL,Database
+f31b5945c8cabe41,Python,Language
+f3fd06e29d49a6b7,Databricks,Data
+f3fd06e29d49a6b7,LLM / GenAI,AI
+f3fd06e29d49a6b7,Machine Learning,AI
+f3fd06e29d49a6b7,PyTorch / TensorFlow,AI
+f3fd06e29d49a6b7,Python,Language
+f3fd06e29d49a6b7,SQL,Data
+f3fd06e29d49a6b7,Snowflake,Data
+f3fd06e29d49a6b7,Spark,Data
+f3fd06e29d49a6b7,Tableau,Data
+f50ec088836cd7a5,AWS,Cloud & DevOps
+f50ec088836cd7a5,CI/CD,Cloud & DevOps
+f50ec088836cd7a5,Docker,Cloud & DevOps
+f50ec088836cd7a5,GCP,Cloud & DevOps
+f50ec088836cd7a5,Hadoop,Data
+f50ec088836cd7a5,Jenkins,Cloud & DevOps
+f50ec088836cd7a5,Kafka,Data
+f50ec088836cd7a5,Kubernetes,Cloud & DevOps
+f50ec088836cd7a5,Linux,Cloud & DevOps
+f50ec088836cd7a5,Python,Language
+f50ec088836cd7a5,Spark,Data
+f684e6fdcd9a3ad7,CI/CD,Cloud & DevOps
+f684e6fdcd9a3ad7,Grafana / Prometheus,Cloud & DevOps
+f684e6fdcd9a3ad7,Kubernetes,Cloud & DevOps
+f684e6fdcd9a3ad7,Linux,Cloud & DevOps
+f684e6fdcd9a3ad7,Networking (TCP/IP),ITSM & Business
+f684e6fdcd9a3ad7,Python,Language
+f684e6fdcd9a3ad7,Terraform,Cloud & DevOps
+f6888b3a9d05c7c3,BigQuery,Data
+f6888b3a9d05c7c3,Java,Language
+f6888b3a9d05c7c3,JavaScript,Language
+f6888b3a9d05c7c3,Machine Learning,AI
+f6888b3a9d05c7c3,Python,Language
+f6888b3a9d05c7c3,Snowflake,Data
+f6888b3a9d05c7c3,TypeScript,Language
+f6cb392862056c4f,AWS,Cloud & DevOps
+f6cb392862056c4f,Azure,Cloud & DevOps
+f6cb392862056c4f,C#,Language
+f6cb392862056c4f,GCP,Cloud & DevOps
+f6cb392862056c4f,Go,Language
+f6cb392862056c4f,Java,Language
+f7ce5e746f1a2808,AWS,Cloud & DevOps
+f7ce5e746f1a2808,Azure,Cloud & DevOps
+f7ce5e746f1a2808,CI/CD,Cloud & DevOps
+f7ce5e746f1a2808,Django / Flask,Web
+f7ce5e746f1a2808,Docker,Cloud & DevOps
+f7ce5e746f1a2808,GCP,Cloud & DevOps
+f7ce5e746f1a2808,Git,Cloud & DevOps
+f7ce5e746f1a2808,GraphQL,Web
+f7ce5e746f1a2808,JavaScript,Language
+f7ce5e746f1a2808,LLM / GenAI,AI
+f7ce5e746f1a2808,Machine Learning,AI
+f7ce5e746f1a2808,MongoDB,Database
+f7ce5e746f1a2808,MySQL,Database
+f7ce5e746f1a2808,Pandas,Data
+f7ce5e746f1a2808,PostgreSQL,Database
+f7ce5e746f1a2808,Python,Language
+f7ce5e746f1a2808,REST APIs,Web
+f7ce5e746f1a2808,React,Web
+f7ce5e746f1a2808,SQL,Data
+f88262dfec8d932a,C++,Language
+f88262dfec8d932a,Linux,Cloud & DevOps
+f88262dfec8d932a,Python,Language
+f8bd99eaf7176013,AWS,Cloud & DevOps
+f8bd99eaf7176013,GCP,Cloud & DevOps
+f8bd99eaf7176013,Go,Language
+f8bd99eaf7176013,Kubernetes,Cloud & DevOps
+f8bd99eaf7176013,Node.js,Web
+f8bd99eaf7176013,Python,Language
+f8bd99eaf7176013,Ruby,Language
+f8dec3f6c1f620e6,Linux,Cloud & DevOps
+f8dec3f6c1f620e6,Machine Learning,AI
+f8dec3f6c1f620e6,Rust,Language
+f987ee66213aa876,C++,Language
+f987ee66213aa876,Go,Language
+f987ee66213aa876,Kafka,Data
+f987ee66213aa876,Kubernetes,Cloud & DevOps
+f987ee66213aa876,Linux,Cloud & DevOps
+f987ee66213aa876,Networking (TCP/IP),ITSM & Business
+f987ee66213aa876,Python,Language
+f987ee66213aa876,Rust,Language
+f9a2aed9cd0990a3,AWS,Cloud & DevOps
+f9a2aed9cd0990a3,Azure,Cloud & DevOps
+f9a2aed9cd0990a3,Docker,Cloud & DevOps
+f9a2aed9cd0990a3,GCP,Cloud & DevOps
+f9a2aed9cd0990a3,Kubernetes,Cloud & DevOps
+f9a2aed9cd0990a3,LLM / GenAI,AI
+f9a2aed9cd0990a3,Machine Learning,AI
+f9a2aed9cd0990a3,REST APIs,Web
+f9a2aed9cd0990a3,SQL,Data
+f9dbd6d81991ed43,AWS,Cloud & DevOps
+f9dbd6d81991ed43,Azure,Cloud & DevOps
+f9dbd6d81991ed43,GCP,Cloud & DevOps
+f9dbd6d81991ed43,LLM / GenAI,AI
+f9dbd6d81991ed43,Machine Learning,AI
+f9dbd6d81991ed43,Pandas,Data
+f9dbd6d81991ed43,PyTorch / TensorFlow,AI
+f9dbd6d81991ed43,Python,Language
+f9dbd6d81991ed43,SQL,Data
+f9dbd6d81991ed43,Spark,Data
+f9eccf4cd03b8a6c,C#,Language
+f9eccf4cd03b8a6c,C++,Language
+f9eccf4cd03b8a6c,Java,Language
+f9eccf4cd03b8a6c,Kafka,Data
+f9eccf4cd03b8a6c,Kubernetes,Cloud & DevOps
+f9eccf4cd03b8a6c,LLM / GenAI,AI
+f9eccf4cd03b8a6c,Machine Learning,AI
+f9eccf4cd03b8a6c,Node.js,Web
+f9eccf4cd03b8a6c,Python,Language
+f9eccf4cd03b8a6c,SQL,Data
+facf02bb37c0234a,AWS,Cloud & DevOps
+facf02bb37c0234a,CI/CD,Cloud & DevOps
+facf02bb37c0234a,Docker,Cloud & DevOps
+facf02bb37c0234a,GCP,Cloud & DevOps
+facf02bb37c0234a,Git,Cloud & DevOps
+facf02bb37c0234a,Grafana / Prometheus,Cloud & DevOps
+facf02bb37c0234a,Jenkins,Cloud & DevOps
+facf02bb37c0234a,Kubernetes,Cloud & DevOps
+facf02bb37c0234a,Networking (TCP/IP),ITSM & Business
+facf02bb37c0234a,Python,Language
+facf02bb37c0234a,SQL,Data
+facf02bb37c0234a,Terraform,Cloud & DevOps
+fad807b353bf9b4c,Datadog,Cloud & DevOps
+fad807b353bf9b4c,Grafana / Prometheus,Cloud & DevOps
+fad807b353bf9b4c,Java,Language
+fad807b353bf9b4c,Jenkins,Cloud & DevOps
+fad807b353bf9b4c,LLM / GenAI,AI
+fad807b353bf9b4c,MongoDB,Database
+fad807b353bf9b4c,Python,Language
+fad807b353bf9b4c,SQL,Data
+fad807b353bf9b4c,Selenium,Testing
+fae353d4fc1aa469,Machine Learning,AI
+fae7635a3f67e60c,SAP,ITSM & Business
+faf36aecf04d3c16,CI/CD,Cloud & DevOps
+faf36aecf04d3c16,Django / Flask,Web
+faf36aecf04d3c16,Docker,Cloud & DevOps
+faf36aecf04d3c16,GCP,Cloud & DevOps
+faf36aecf04d3c16,Kubernetes,Cloud & DevOps
+faf36aecf04d3c16,LLM / GenAI,AI
+faf36aecf04d3c16,Machine Learning,AI
+faf36aecf04d3c16,PostgreSQL,Database
+faf36aecf04d3c16,Python,Language
+faf36aecf04d3c16,REST APIs,Web
+faf36aecf04d3c16,Redis,Database
+faf36aecf04d3c16,SQL,Data
+faf56d03aebd0eca,SAP,ITSM & Business
+faf56d03aebd0eca,SQL,Data
+fcd10f06cf9026ca,Android,Mobile
+fcd10f06cf9026ca,CI/CD,Cloud & DevOps
+fcd10f06cf9026ca,Docker,Cloud & DevOps
+fcd10f06cf9026ca,Kubernetes,Cloud & DevOps
+fcd10f06cf9026ca,LLM / GenAI,AI
+fcd10f06cf9026ca,Machine Learning,AI
+fcd10f06cf9026ca,PowerShell,Language
+fcd10f06cf9026ca,Python,Language
+fcd10f06cf9026ca,Shell / Bash,Language
+fcd10f06cf9026ca,iOS,Mobile
+fd4acb505d8a4714,Databricks,Data
+fd4acb505d8a4714,LLM / GenAI,AI
+fd4acb505d8a4714,Machine Learning,AI
+fd4acb505d8a4714,Pandas,Data
+fd4acb505d8a4714,PyTorch / TensorFlow,AI
+fd4acb505d8a4714,Python,Language
+fd4acb505d8a4714,SAP,ITSM & Business
+fd4acb505d8a4714,SQL,Data
+fd662657daf347cf,AWS,Cloud & DevOps
+fd662657daf347cf,Azure,Cloud & DevOps
+fd662657daf347cf,Linux,Cloud & DevOps
+fd662657daf347cf,Machine Learning,AI
+fdb1fd126a74d236,AWS,Cloud & DevOps
+fdb1fd126a74d236,Airflow,Data
+fdb1fd126a74d236,CI/CD,Cloud & DevOps
+fdb1fd126a74d236,Kafka,Data
+fdb1fd126a74d236,Machine Learning,AI
+fdb1fd126a74d236,MySQL,Database
+fdb1fd126a74d236,Python,Language
+fdb1fd126a74d236,SQL,Data
+fdb1fd126a74d236,dbt,Data
+fdb711732a0b081e,AWS,Cloud & DevOps
+fdb711732a0b081e,Angular,Web
+fdb711732a0b081e,Azure,Cloud & DevOps
+fdb711732a0b081e,Go,Language
+fdb711732a0b081e,Java,Language
+fdb711732a0b081e,JavaScript,Language
+fdb711732a0b081e,LLM / GenAI,AI
+fdb711732a0b081e,Machine Learning,AI
+fdb711732a0b081e,Node.js,Web
+fdb711732a0b081e,Python,Language
+fdb711732a0b081e,React,Web
+fdb711732a0b081e,SQL,Data
+fe98299493a05baf,BigQuery,Data
+fe98299493a05baf,Databricks,Data
+fe98299493a05baf,Go,Language
+fe98299493a05baf,Kubernetes,Cloud & DevOps
+fe98299493a05baf,LLM / GenAI,AI
+fe98299493a05baf,PostgreSQL,Database
+fe98299493a05baf,Python,Language
+fe98299493a05baf,React,Web
+fe98299493a05baf,Rust,Language
+fe98299493a05baf,SQL,Data
+fe98299493a05baf,Snowflake,Data
+fe98299493a05baf,TypeScript,Language
+fe98299493a05baf,dbt,Data
