@@ -3,7 +3,9 @@
 Which skills do tech companies in India ask for, in which cities, and at what experience level?
 This project collects open jobs every day, cleans them with Python and stores them in SQLite for analysis with SQL.
 
-**Status:** data pipeline, database and daily automation are written. The Tableau dashboard comes next.
+**Status:** data pipeline, database and daily automation are written. The dashboard is designed (`dashboard/design.html`: download it and open it in a browser); building it in Tableau comes next.
+
+**Latest data:** [download the database and CSV files](https://github.com/nitishkumaraashu/it-job-market/archive/refs/heads/data.zip)
 
 ## How it works
 
@@ -23,6 +25,7 @@ Needs Python 3.11 or newer. Nothing to install.
 ```
 python run.py              # fetch today's jobs and save them
 python run.py --report     # print the answers to the questions in sql/analysis.sql
+python run.py --export     # write the CSV files for Tableau to data/tableau
 python run.py --from-raw   # apply changed cleaning rules to today's download
 python -m unittest         # run the tests
 ```
@@ -32,7 +35,7 @@ The database is `data/jobs.db`.
 ## Daily automation
 
 `.github/workflows/daily.yml` runs every morning at about 09:23 India time, or from the "Run workflow" button.
-It tests the code, runs `scripts/daily.sh` and saves the database to the `data` branch, one commit per day.
+It tests the code, runs `scripts/daily.sh` and saves the database and the CSV files for Tableau to the `data` branch, one commit per day.
 If the internet, the repository or more than half of the companies fail, nothing is saved and the history stays as it was.
 
 GitHub can start scheduled runs late or skip one when it is busy. In a public repository it also switches the

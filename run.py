@@ -3,6 +3,7 @@
 python run.py              fetch today's jobs and save them
 python run.py --from-raw   clean today's already downloaded data again (after changing the rules)
 python run.py --report     only print the results of sql/analysis.sql
+python run.py --export     only write the CSV files for Tableau to data/tableau
 """
 import argparse
 import json
@@ -12,6 +13,7 @@ from pathlib import Path
 
 from jobmarket.clean import IST
 from jobmarket.database import SQL_DIR, connect, save_day
+from jobmarket.export import export_csv
 from jobmarket.fetch import fetch_all, load_raw
 
 ROOT = Path(__file__).parent
@@ -34,6 +36,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--from-raw", action="store_true")
     ap.add_argument("--report", action="store_true")
+    ap.add_argument("--export", action="store_true")
+    ap.add_argument("--out", type=Path, default=ROOT / "data" / "tableau", help="folder for --export")
     ap.add_argument("--db", type=Path, default=ROOT / "data" / "jobs.db", help="database file")
     args = ap.parse_args()
 
@@ -41,6 +45,10 @@ def main():
     db = connect(args.db)
     if args.report:
         return report(db)
+    if args.export:
+        for name, rows in export_csv(db, args.out).items():
+            print(f"{name}: {rows} rows")
+        return
 
     companies = json.loads((ROOT / "config" / "companies.json").read_text(encoding="utf-8"))
     day = datetime.now(IST).date().isoformat()
