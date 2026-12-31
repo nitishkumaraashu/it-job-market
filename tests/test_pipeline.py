@@ -1,3 +1,4 @@
+import json
 import csv
 import tempfile
 import unittest
@@ -7,6 +8,7 @@ from jobmarket.clean import (boilerplate, categorise, clean_company, find_cities
                              find_level, find_skills, to_lines)
 from jobmarket.database import connect, save_day
 from jobmarket.export import export_csv
+from jobmarket.page import build_page
 
 LEVER = {"source": "lever", "slug": "acme", "name": "Acme"}
 
@@ -134,6 +136,22 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual([r["skill"] for r in files["job_skills"]], ["Python"])
         self.assertEqual([(r["day"], r["open_roles"]) for r in files["daily_trend"]],
                          [("2026-12-31", "1"), ("2026-12-31", "1"), ("2027-01-01", "1")])
+
+    def test_page_has_open_it_roles_and_safe_titles(self):
+        title = "Data Engineer </script><b>"
+        self.save("2026-12-31", fetched(job("1", title=title), job("2", title="Tech Recruiter")))
+        with tempfile.TemporaryDirectory() as tmp:
+            file = Path(tmp) / "site" / "index.html"
+            self.assertEqual(build_page(self.db, file), 1)
+            html = file.read_text(encoding="utf-8")
+        self.assertEqual(html.count("</script>"), 1)
+        data = json.loads(html.split("const D=")[1].split(";\n")[0])
+        self.assertEqual((data["date"], data["trend"]), ("2026-12-31", [["2026-12-31", 1]]))
+        self.assertEqual([(j["title"], j["cities"], j["skills"]) for j in data["jobs"]], [(title, ["Pune"], ["Python"])])
+
+    def test_page_is_not_built_without_jobs(self):
+        with self.assertRaises(ValueError):
+            build_page(self.db, Path("unused.html"))
 
     def test_same_day_twice(self):
         for _ in range(2):
