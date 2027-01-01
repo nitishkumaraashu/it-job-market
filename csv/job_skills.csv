@@ -68,15 +68,6 @@
 0113181af87560fd,Splunk,Cloud & DevOps
 011a6d728bf32422,LLM / GenAI,AI
 011a6d728bf32422,Machine Learning,AI
-015afd6b7fd0364b,Elasticsearch,Database
-015afd6b7fd0364b,Java,Language
-015afd6b7fd0364b,Linux,Cloud & DevOps
-015afd6b7fd0364b,MongoDB,Database
-015afd6b7fd0364b,MySQL,Database
-015afd6b7fd0364b,PostgreSQL,Database
-015afd6b7fd0364b,Python,Language
-015afd6b7fd0364b,SQL,Data
-015afd6b7fd0364b,Shell / Bash,Language
 019d8379fd658e4f,AWS,Cloud & DevOps
 019d8379fd658e4f,Azure,Cloud & DevOps
 019d8379fd658e4f,GCP,Cloud & DevOps
@@ -2691,12 +2682,6 @@ a4eb20ccbee8ddcf,Salesforce,ITSM & Business
 a58e1fc708aea294,Python,Language
 a58e1fc708aea294,SAP,ITSM & Business
 a58e1fc708aea294,SQL,Data
-a5cddbf863ad135e,AWS,Cloud & DevOps
-a5cddbf863ad135e,Azure,Cloud & DevOps
-a5cddbf863ad135e,GCP,Cloud & DevOps
-a5cddbf863ad135e,Jira,ITSM & Business
-a5cddbf863ad135e,LLM / GenAI,AI
-a5cddbf863ad135e,Okta,ITSM & Business
 a5dda1242c8708a8,AWS,Cloud & DevOps
 a5dda1242c8708a8,Docker,Cloud & DevOps
 a5dda1242c8708a8,Elasticsearch,Database
